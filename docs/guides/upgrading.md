@@ -2,10 +2,24 @@
 title: Upgrading
 section: upgrading
 order: 9
-description: "What changed between versions and what to do about it. The package is 0.x: read this before a minor version."
+description: "What changed between versions and what to do about it, and the versioning rules from 1.0.0."
 ---
 
-The package is at 0.x, so a minor version (0.21 to 0.22) may change behaviour. Each release's notes are in the [changelog](../../CHANGELOG.md); this page lists what needs your action.
+Each release's notes are in the [changelog](../../CHANGELOG.md); this page lists what needs your action.
+
+## Versions and ids
+
+From 1.0.0 the package follows semantic versioning:
+
+- Patch (1.0.1): fixes that change no id and no quotation.
+- Minor (1.1.0): new facts, quotations, sports, tags, layouts, themes, exports and options. A corrected quotation or attribution is always named in the changelog.
+- Major (2.0.0): removing an id or an export, or a breaking change to the API or to the feeds.
+
+An id is a promise: a fact's `recordId`, a tag id, a sport or league code, a display layout, a calendar theme, a caption template type and every export are not renamed so that they stop working, and an id is never given to a different fact. A fact taken out because its rights are unclear or its source was wrong is named in the changelog. To keep the data exactly as it is, pin one exact version of the package. Old versions stay on npm and on the CDN, and the package does not carry old data.
+
+## To 1.0: the first stable version
+
+Nothing you call changes. From here a minor version does not break what you call.
 
 ## To 0.22: the docs, the embed page, birth places
 

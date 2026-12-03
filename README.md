@@ -507,6 +507,20 @@ The root export provides `isDate`, `monthDayOf`, `selectRecords`, `historyOnDate
 
 The shapes of a record (`MeigenRecord`, `OnThisDayRecord`, `PersonRef`, `TeamRef`) and the 46 history tags are in [docs/record-schema.md](./docs/record-schema.md) and [docs/categories.md](./docs/categories.md): one fact is stored once and may carry several tags, and an entity label is never an identity key.
 
+## Versions
+
+From 1.0.0 the package follows [semantic versioning](https://semver.org/):
+
+| Version | What changes in it |
+| --- | --- |
+| Patch (1.0.**1**) | Fixes that change no id and no quotation. |
+| Minor (1.**1**.0) | New facts, quotations, sports, tags, layouts, themes, exports and options. Corrected quotation text or attribution, and corrected facts, are always named in the [changelog](./CHANGELOG.md). |
+| Major (**2**.0.0) | Removing an id or an export, or a breaking change to the API or to the shape of the feeds. |
+
+Ids are a promise. A fact's `recordId`, a tag id (the 46 history types), a sport or league code, a display layout, a calendar theme, a caption template type and every export of the package are never renamed so that they stop working, and an id is never reused for a different fact. A fact that has to be taken out (its rights are unclear, or the source was wrong) is named in the changelog, and its id is not given to another. The feeds' address, `data/v1/`, does not change inside a major version.
+
+If your pages need the words and facts to read exactly as they do today, pin an exact version (`"@johnmorrisdotca/meigen-sports": "1.0.0"`, or `meigen-sports@1.0.0` in a CDN address) rather than a range. Old versions stay on npm and on the CDN. The package does not keep old data inside itself.
+
 ## Limits
 
 The current feed is sparse: 224 calendar month-days have no history facts. Source coverage and eligible dates are recorded in [data-sources/coverage.json](./data-sources/coverage.json). The collection contains historical book excerpts, Wikiquote sports quotations (CC BY-SA 4.0), 88 published Wikidata event facts and 964 openfootball World Cup match results. It makes no comprehensive player, franchise or world-record claims.

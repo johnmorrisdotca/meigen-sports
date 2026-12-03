@@ -50,6 +50,20 @@ pnpm screenshots    # the README's pictures, into docs/images
 pnpm dev            # the demo on http://127.0.0.1:7400/
 ```
 
+## Versions and ids
+
+From 1.0.0 the package follows [semantic versioning](https://semver.org/):
+
+- **Patch**: fixes that change no id and no quotation.
+- **Minor**: new facts, quotations, sports, tags, layouts, themes, exports and options. A corrected quotation text or attribution, or a corrected fact, is always listed in `CHANGELOG.md`.
+- **Major**: removing an id or an export, or a breaking change to the API or to the shape of the feeds.
+
+Anyone who needs the data frozen pins an exact version. Old versions stay on npm and on the CDN, and old data is not kept inside the package.
+
+- **An id is permanent.** Never remove or rename a `recordId`, a tag id, a sport or league code, a display layout, a calendar theme, a caption template type or an export before a major version, and never give an id to a different fact. A fact taken out for rights or for a wrong source is named in the changelog.
+- **The package has no table of renamed ids**, because it does not resolve ids by itself: a loader looks up the id it is given. If an id ever has to change, keep the old one working (an alias, or both ids in the feed) and add the map in the same change.
+- **A corrected quotation or attribution is a minor**, with the old and the new wording in the changelog.
+
 ## Releasing
 
 Maintainers bump the version in `package.json` and in `src/version.ts`, move *Unreleased* to the new version in
