@@ -44,7 +44,7 @@ The embed page is made for an `<iframe>`: one card and nothing else. The address
 | `n` | 1 to 12 | 3 |
 | `scheme` | `light` or `dark` | the reader's own |
 
-An unknown theme or layout falls back to the default; a date that is not a day means today. The frame fetches only its own feed file for the day, and draws nothing while it waits.
+An unknown theme or layout uses the default. An invalid date uses today's date in the reader's time zone. A bare `02-29` shows February 29 without a year when the current year has no leap day. The frame draws the card after loading the daily feed and any requested sport or league picks.
 
 ## Notes
 

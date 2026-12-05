@@ -6,6 +6,8 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 - Docs and checks: distinguish the history starter from the daily facts feeds, update source and release references, and run JavaScript examples in nested guides.
 - Demo and coverage: choose a catalogue topic and switch between its chart and data table. The coverage notes include the seven Wikidata events tagged as draft selections and the 397 retired-number facts.
+- Builder and embeds: preserve birth and death groups, open the first populated group, handle leap day and invalid dates, and show the controls in English or Japanese.
+- Usage checks: run packed Node, TypeScript and React server examples without starting a browser. The React sample uses the reader's time zone for both the date and the year.
 
 ## [1.0.0] - 2026-12-03
 

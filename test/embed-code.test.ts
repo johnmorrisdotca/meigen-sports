@@ -1,7 +1,7 @@
 // The code the builder's embed panel writes for each way a page is made: the call runs against the package and draws the card the page draws, and the frame's address is what the embed page reads.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { calendarIcon, displayMarkup, DISPLAY_LAYOUTS, factsFor, renderRun } from "../src/index.ts";
+import { calendarIcon, displayKind, displayMarkup, DISPLAY_LAYOUTS, factsFor, renderRun } from "../src/index.ts";
 import { offline } from "../src/data/offline.ts";
 import { embedCode, frameCode, frameQuery, type Card } from "../demo/embed-code.ts";
 
@@ -15,7 +15,11 @@ function drawn(c: Card): string {
   return displayMarkup({
     layout: c.layout as (typeof DISPLAY_LAYOUTS)[number],
     icon: calendarIcon({ theme: c.theme as never, month: c.month, day: c.day, year: 2026, locale: c.lang as "en" | "ja" }),
-    items: sentences.map((sentence, i) => ({ text: sentence.text, year: facts[i]?.eventDate?.slice(0, 4) })),
+    items: sentences.map((sentence) => {
+      const fact = facts.find((row) => row.recordId === sentence.recordId)!;
+      return { text: sentence.text, year: fact.eventDate?.slice(0, 4), kind: displayKind(fact.category) };
+    }),
+    labels: c.lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : undefined,
   });
 }
 
@@ -24,7 +28,7 @@ async function run(code: string): Promise<string> {
   const start = code.indexOf("const facts = ");
   const end = code.indexOf("});", code.indexOf("const html = displayMarkup(")) + 3;
   assert.ok(start >= 0 && end > start, "the code makes the card's HTML");
-  return new AsyncFunction("calendarIcon", "displayMarkup", "factsFor", "renderRun", "offline", `${code.slice(start, end)}\nreturn html;`)(calendarIcon, displayMarkup, factsFor, renderRun, offline) as unknown as Promise<string>;
+  return new AsyncFunction("calendarIcon", "displayKind", "displayMarkup", "factsFor", "renderRun", "offline", `${code.slice(start, end)}\nreturn html;`)(calendarIcon, displayKind, displayMarkup, factsFor, renderRun, offline) as unknown as Promise<string>;
 }
 
 test("every way writes the call that draws the card the page draws, with every choice in it", async () => {
@@ -46,6 +50,7 @@ test("each way puts the card's HTML in the page the way its framework does, and 
   assert.match(embedCode("svelte", CARD)!, /\{@html html\}/);
   assert.match(embedCode("html", CARD)!, /cdn\.jsdelivr\.net\/npm\/@johnmorrisdotca\/meigen-sports@[^/]+\/\+esm/);
   assert.match(embedCode("html", CARD)!, /meigen-sports@[^/]+\/offline\/\+esm/);
+  assert.match(embedCode("html", CARD)!, /meigen-sports@[^/]+\/styles\.css/);
   assert.equal(embedCode("iframe", CARD), undefined);
 });
 
@@ -55,5 +60,11 @@ test("the frame is the embed page for the same day, theme, layout, language and 
   assert.match(copied, /src="https:\/\/johnmorrisdotca\.github\.io\/meigen-sports\/embed\.html\?date=10-20&amp;theme=desk&amp;layout=years&amp;lang=ja&amp;n=4"/);
   assert.match(copied, /width="420"/);
   assert.match(copied, /height="360"/);
+  assert.match(copied, /title="10月20日のスポーツの歴史"/);
   assert.match(frameCode(CARD, 520, true), /src="embed\.html\?date=10-20/);
+});
+
+test("the copied calendar uses a valid leap year for February 29", async () => {
+  const code = embedCode("module", { ...CARD, key: "02-29", month: 2, day: 29, layout: "calendar", lang: "en" })!;
+  assert.match(await run(code), /Thursday Feb 29 2024/);
 });

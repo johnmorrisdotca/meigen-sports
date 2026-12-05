@@ -1,15 +1,18 @@
-# Using the package: a history site, and SPXN
+[日本語](uses.ja.md) · English
 
-A design note, not an API reference. Two questions: what a sports history website can do with the package today, and how SPXN (spxn.com) could grow a database of famous people from sports outside its five major leagues, using Wikidata and this package's lists as the start. Numbers marked "estimate" were not measured.
+# Using the package on a sports history site
+
+The first section shows how to build a history page with the public feeds. Sections 2–4 preserve the original design proposal and estimates for a separate sports site.
 
 ## 1. A sports history website
 
-### What 0.14.3 gives a page
+### What the package gives a page
 
 | Need | Call | Notes |
 | --- | --- | --- |
-| Facts for today, offline | `today(offline, timeZone, nowIso)` | The bundled set: 2,369 facts, 3 to 8 for every day. No network. |
-| All facts for a day | `loadFactDay("10-20", options)`, `loadFactPeopleDay`, `loadFactEventsDay` | One small static file each. `options` is `{ baseUrl, dataVersion, fetch }`. |
+| Facts for today, offline | `today(offline, timeZone, nowIso)` | The bundled set has 2,369 facts across all 366 days. |
+| Daily samples | `loadFactDay("10-20", options)`, `loadFactPeopleDay`, `loadFactEventsDay` | One static file each. `options` is `{ baseUrl, dataVersion, fetch }`. |
+| All facts of a calendar day | `queryFactIds({ day: "10-20" }, options)`, then `loadFactsById(ids, options)` | Pass a slice of the IDs to load a page of results. |
 | Facts for one thing | `queryFacts({ country: "RO", sport: "handball", day: "03-04" }, options)` | Static id indexes, intersected in the browser. `tag`, `award`, `decade`, `team`, `league` too. |
 | Find a person | `findPeopleByName("wayne gr", options)` | One file per first letter. Returns the Q id; a name is a label, never identity. |
 | Words | `captionFromFact(fact, "en" \| "ja")`, `render`, `renderRun` | Neighbours in a list never share a template. |
@@ -17,12 +20,12 @@ A design note, not an API reference. Two questions: what a sports history websit
 | Layouts | `displayMarkup({ layout, icon, items })` | `calendar`, `years`, `compact`, `featured`. Returns HTML; `styles.css` is optional. |
 | Links, flags | `wikipediaUrl`, `flagOf`, `countriesOf`, `tagsOf` | A flag only when one country is unambiguous. |
 
-The facts are not in the npm package (about 1 MB packed) but on Pages (about 200 MB): a site loads them and falls back to the offline set, and says that it did.
+Load the static feeds for broader coverage. The demo shows how to fall back to the offline set when it cannot reach the feeds.
 
 ### What a day page would do
 
 ```js no-run
-import { calendarIcon, captionFromFact, displayKind, displayMarkup } from "@johnmorrisdotca/meigen-sports";
+import { captionFromFact, displayKind, displayMarkup } from "@johnmorrisdotca/meigen-sports";
 import { loadFactPeopleDay } from "@johnmorrisdotca/meigen-sports/load";
 import "@johnmorrisdotca/meigen-sports/styles.css";
 
@@ -33,15 +36,14 @@ const items = records.map((fact) => ({
   year: fact.eventDate?.slice(0, 4),
   kind: displayKind(fact.category),
 }));
-const icon = calendarIcon({ theme: "pins", month: 10, day: 20 });
-document.querySelector("#today").innerHTML = displayMarkup({ layout: "years", icon, items });
+document.querySelector("#today").innerHTML = displayMarkup({ layout: "years", items });
 ```
 
-The loaders are in the `/load` subpath. The data version is the one `data/v1/latest.json` names (`0.1.0` today).
+The loaders are in the `/load` subpath. Read `dataVersion` from the feed's `data/v1/latest.json`. See the [usage guides](guides/getting-started.md) for copyable examples.
 
 ### What is missing
 
-- **An example integration.** The demo is a showcase, not something to copy. A small `examples/history-site/` (one static page, no framework) with today, a sport page and a person page, built by `pnpm test:readme`-style checks, would close this. It should show the offline fallback.
+- **A full example history site.** The repository has [working card examples](../examples). A larger example could connect a daily page to sport and person pages and show the offline fallback.
 - **A person page.** The package has the person's facts (`loadEntity`, `loadPlayerBucket`) but nothing that composes a page from them: name, dates, sport tags, honours, Wikipedia links in the reader's language.
 - **A sport index and a country index** as pages: the vocabulary is there (`loadVocabulary`) with counts, but no layout draws it.
 - **Paging a long list.** `queryFacts` keeps the first `limit` ids; a "show more" pattern is left to the site.

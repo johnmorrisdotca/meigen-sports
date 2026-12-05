@@ -147,14 +147,16 @@ function calendar(items: readonly DisplayItem[], icon: string | undefined): stri
 function years(items: readonly DisplayItem[], labels: DisplayLabels, name: string): string {
   const groups: Record<DisplayKind, DisplayItem[]> = { event: [], birth: [], death: [] };
   for (const item of items) groups[item.kind ?? "event"].push(item);
-  for (const kind of ["event", "birth", "death"] as const) groups[kind].sort((a, b) => yearOf(b) - yearOf(a));
-  const tabs = (["event", "birth", "death"] as const).map((kind, index) => {
+  const kinds = ["event", "birth", "death"] as const;
+  for (const kind of kinds) groups[kind].sort((a, b) => yearOf(b) - yearOf(a));
+  const selected = kinds.find((kind) => groups[kind].length > 0) ?? "event";
+  const tabs = kinds.map((kind) => {
     const id = `${slug(name)}-${kind}`;
     const label = kind === "event" ? labels.events : kind === "birth" ? labels.births : labels.deaths;
-    return `<input class="meigen-tab-input" type="radio" name="${esc(name)}" id="${esc(id)}"${index === 0 ? " checked" : ""}>` +
+    return `<input class="meigen-tab-input" type="radio" name="${esc(name)}" id="${esc(id)}"${kind === selected ? " checked" : ""}>` +
       `<label class="meigen-tab" for="${esc(id)}">${esc(label)} <span class="meigen-count">${groups[kind].length}</span></label>`;
   }).join("");
-  const panels = (["event", "birth", "death"] as const).map((kind) => {
+  const panels = kinds.map((kind) => {
     const rows = groups[kind].map((item) =>
       `<div class="meigen-year-row"><div class="meigen-year">${esc(item.year ?? "")}</div><p class="meigen-fact">${esc(item.text)}</p></div>`,
     ).join("");

@@ -64,8 +64,10 @@ const serve = async (page: Page, origin: string, folder: string, prefix = ""): P
   });
 };
 
-const opened = async (browser: Browser, run: (page: Page, errors: string[]) => Promise<void>): Promise<void> => {
-  const context = await browser.newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
+let browser: Promise<Browser> | undefined;
+const opened = async (run: (page: Page, errors: string[]) => Promise<void>): Promise<void> => {
+  const running = await (browser ??= chromium.launch());
+  const context = await running.newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
@@ -117,7 +119,6 @@ const unpkgAnswer = async (pathname: string): Promise<string | null> => {
 };
 
 const pageOf = (file: string) => readFileSync(file, "utf8");
-const browser = await chromium.launch();
 
 await step("node", () => {
   const out = execFileSync(process.execPath, [join(examples("node"), "server.mjs")], { cwd: usage, encoding: "utf8" }).trim();
@@ -133,7 +134,7 @@ await step("typescript", () => {
 });
 
 await step("cdn-jsdelivr", async () => {
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await page.route("https://cdn.jsdelivr.net/**", async (route) => {
       const { pathname } = new URL(route.request().url());
       if (pathname === "/npm/@johnmorrisdotca/meigen-sports/+esm") return route.fulfill({ body: await bundleOf(modules("index.js")), contentType: "text/javascript" });
@@ -147,7 +148,7 @@ await step("cdn-jsdelivr", async () => {
 });
 
 await step("cdn-unpkg", async () => {
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await page.route("https://unpkg.com/**", async (route) => {
       const { pathname, searchParams } = new URL(route.request().url());
       if (!searchParams.has("module")) return route.fulfill({ status: 404, body: "" });
@@ -162,7 +163,7 @@ await step("cdn-unpkg", async () => {
 
 await step("iframe", async () => {
   if (!existsSync(at("site", "embed.html"))) throw new Error("site/ is not built: `pnpm test:usage` builds it");
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://johnmorrisdotca.github.io", at("site"), "/meigen-sports");
     await page.route("https://page.test/**", (route) => route.fulfill({ body: pageOf(join(examples(""), "iframe.html")), contentType: "text/html" }));
     await page.goto("https://page.test/");
@@ -176,7 +177,7 @@ const viteApp = async (name: string, plugins: unknown[] = []): Promise<void> => 
   const dir = examples(name);
   const out = join(usage, "out", name);
   await viteBuild({ root: dir, plugins: plugins as never[], logLevel: "warn", build: { outDir: out, emptyOutDir: true }, base: "./", configFile: false });
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesCard(page);
@@ -190,7 +191,7 @@ await step("svelte", async () => viteApp("svelte", [(await import("@sveltejs/vit
 
 await step("react-ssr", async () => {
   const script = join(usage, "ssr-react.tsx");
-  writeFileSync(script, `import { renderToString } from "react-dom/server";\nimport { TodayCard } from "./examples/react/TodayCard";\nconst html = renderToString(<TodayCard />);\nif (!html.includes("meigen-fact")) throw new Error("no fact in " + html);\nconsole.log(html);\n`);
+  writeFileSync(script, `import { renderToString } from "react-dom/server";\nimport { TodayCard } from "./examples/react/TodayCard";\nconst html = renderToString(<TodayCard now="2027-01-01T01:00:00Z" timeZone="America/Toronto" />);\nif (!html.includes("meigen-fact") || !html.includes("Dec 31 2026")) throw new Error("incorrect Toronto card: " + html);\nconsole.log(html);\n`);
   const out = join(usage, "ssr-react.mjs");
   await esbuild({ entryPoints: [script], outfile: out, bundle: true, platform: "node", format: "esm", jsx: "automatic", absWorkingDir: root, logLevel: "silent", external: ["react", "react-dom"], splitting: false });
   const html = execFileSync(process.execPath, [out], { cwd: root, encoding: "utf8" });
@@ -207,7 +208,7 @@ await step("webpack", async () => {
   if (stats.hasErrors()) throw new Error(stats.toString({ colors: false, errors: true }));
   const out = join(usage, "out", "webpack");
   writeFileSync(join(out, "index.html"), `<!doctype html><html><body><script src="main.js"></script></body></html>`);
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesCard(page);
@@ -220,14 +221,15 @@ await step("angular", async () => {
   writeFileSync(join(dir, "tsconfig.json"), JSON.stringify({ compilerOptions: { target: "ES2022", module: "esnext", experimentalDecorators: true, useDefineForClassFields: false } }));
   await esbuild({ entryPoints: [join(dir, "main.ts")], outdir: out, bundle: true, splitting: true, format: "esm", tsconfig: join(dir, "tsconfig.json"), absWorkingDir: root, logLevel: "silent", minify: true });
   writeFileSync(join(out, "index.html"), readFileSync(join(dir, "index.html")));
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesCard(page);
   });
 });
 
-await browser.close();
+const running = await browser?.catch(() => undefined);
+await running?.close();
 
 // 4. The guides and the README hold what was tested, word for word.
 const everything = only.length === 0;

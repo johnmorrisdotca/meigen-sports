@@ -183,7 +183,7 @@ One build ships both places. The package and the GitHub Pages site are made from
 | Quotations | 30 (22 Gutenberg excerpts, 8 Wikiquote sports lines tagged `famous-quotes`) | the same 30 in `quotes.json` |
 | History starter | 1,052 dated rows on 142 days (`@johnmorrisdotca/meigen-sports/history`; World Cup matches and Wikidata events), kept for compatibility | `all.json`, `days/`, `sports/`, `entities/` |
 
-`today(offline, timeZone, nowIso)` always answers from the package. **The rest of the facts are not in the package: Pages must be reachable for them** (the package is about 1 MB packed; the full facts are about 200 MB). A site should load the feeds and fall back to the offline set when they cannot be reached, and say that it did; the demo does exactly that. `data/v1/latest.json` names the current build (`package`, `build`, `offlineRecords`, `factRecords`) and its manifests, so a site can check that the feeds it reads are the build its package was made with.
+`today(offline, timeZone, nowIso)` always answers from the package. The packed package is about 1 MB. GitHub Pages serves the full facts in static shards, about 270 MB in total. The demo uses the bundled data when the feeds are unreachable and shows that it did. `data/v1/latest.json` names the current build (`package`, `build`, `offlineRecords`, `factRecords`) and its manifests so a site can verify that the feeds match its installed package.
 
 This is a sourced collection with coverage gaps, not a complete daily almanac: [docs/golden-facts.md](./docs/golden-facts.md) lists the famous facts the data must hold, and those it is known not to hold yet. Quotes have unknown utterance dates and are never assigned invented anniversaries.
 
@@ -382,9 +382,11 @@ import { calendarDayInZone, calendarIcon, displayMarkup, renderRun, today } from
 import offline from "@johnmorrisdotca/meigen-sports/offline";
 
 export function TodayCard({ now = "2026-10-20T15:00:00Z", timeZone = "America/Toronto" }: { now?: string; timeZone?: string }) {
-  const [month, day] = calendarDayInZone(timeZone, now).split("-").map(Number);
-  const facts = renderRun(today(offline, timeZone, now).slice(0, 3), { seed: "card", locale: "en", asOf: now.slice(0, 10) });
-  const html = displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month, day, year: 2026 }), items: facts.map((fact) => ({ text: fact.text })) });
+  const calendarDay = calendarDayInZone(timeZone, now);
+  const [month, day] = calendarDay.split("-").map(Number);
+  const year = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric" }).format(new Date(now)).padStart(4, "0");
+  const facts = renderRun(today(offline, timeZone, now).slice(0, 3), { seed: "card", locale: "en", asOf: `${year}-${calendarDay}` });
+  const html = displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month, day, year: Number(year) }), items: facts.map((fact) => ({ text: fact.text })) });
   // displayMarkup escapes every fact's text, so its string is safe to set as HTML.
   return <div dangerouslySetInnerHTML={{ __html: html }} />;
 }

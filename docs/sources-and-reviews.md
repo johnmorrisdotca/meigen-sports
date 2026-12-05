@@ -1,6 +1,6 @@
 # Sources, licences and site reviews
 
-English only. A licence is listed before a source is used. Nothing here is a new grant of rights.
+This page records the starter collection and earlier source reviews. [Source notices](../NOTICE.md) give the attribution and terms. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) lists the sources and licences in the full feed.
 
 ## In the public seed (reviewed, redistributable)
 
@@ -13,15 +13,15 @@ English only. A licence is listed before a source is used. Nothing here is a new
 | Pindar, Myers translation (1904 ed.), Gutenberg 10717 | Public domain in US, Canada and UK | quotations | Territorial; Gutenberg notices kept |
 | English Wikiquote sports and athlete pages | CC BY-SA 4.0 (page compilation) | 8 quotations (`famous-quotes`) | Title, revision, URL and per-row `rightsReasoning`; quoted words stay with the speaker; no movie dialogue |
 
-## Listed, not in the public seed yet
+## Sources considered for the full feed
 
 | Source | Licence | Use |
 | --- | --- | --- |
-| Wikidata player births and deaths (P569 / P570, precision 11) | CC0 1.0 | Extractor SQL ready; John runs it |
-| Wikidata P647 draft dates (precision 11) | CC0 1.0 | Extractor SQL ready |
-| Wikidata venue `opened_on` (precision 11) | CC0 1.0 | Extractor SQL ready |
-| Retrosheet | Copyright Retrosheet; required credit notice | Already in Dropbox; credit must travel with any row |
-| nflverse schedules and player statistics | CC BY 4.0 | Already in Dropbox; credit nflverse |
+| Wikidata player births and deaths (P569 / P570, precision 11) | CC0 1.0 | Included in the full feed |
+| Wikidata draft events | CC0 1.0 | The full feed includes seven tagged events |
+| Wikidata venue openings | CC0 1.0 | The feed includes venue openings with exact dates |
+| Retrosheet | Copyright Retrosheet, required credit notice | Included in the full feed with the required notice |
+| nflverse | CC BY 4.0 | Included in the full feed with attribution |
 | openfootball all competitions (not only World Cup) | CC0 1.0 | Dropbox collection present |
 | Olympic facts | Wikidata CC0 is the verified path | Olympedia has no clear redistributable dump; do not scrape it |
 
@@ -41,7 +41,7 @@ Copyrighted editorial sites are not sources of wording. Quotes are ingested only
 | iHeart sports-history podcasts | Allows `/podcast/` | Copyrighted audio, no dump. Checklist only. |
 | Associated Press / AP sport hub | robots allow the hub; fetch timed out | News copyright. Checklist only. |
 
-## Per-category seed (this package, 2026-10-16)
+## Coverage of the starter and full feed
 
 | Category | Records | Days (MM-DD) | Licence |
 | --- | --- | --- | --- |

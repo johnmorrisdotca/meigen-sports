@@ -17,17 +17,23 @@ export interface Card {
   lang: string;
 }
 
-const IMPORTS = `import { calendarIcon, displayMarkup, factsFor, renderRun } from "${PACKAGE}";\nimport offline from "${PACKAGE}/offline";`;
+const IMPORTS = `import { calendarIcon, displayKind, displayMarkup, factsFor, renderRun } from "${PACKAGE}";\nimport offline from "${PACKAGE}/offline";`;
 
 /** The statements that make the card's HTML, in `html`. */
 function make(c: Card, indent = ""): string {
+  const year = c.key === "02-29" ? 2024 : 2026;
+  const labels = c.lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : { events: "Events", births: "Births", deaths: "Deaths" };
   const lines = [
     `const facts = factsFor(offline, { date: "${c.key}" }).slice(0, ${c.count});`,
-    `const sentences = renderRun(facts, { seed: "${c.key}", locale: "${c.lang}", asOf: "2026-${c.key}" });`,
+    `const sentences = renderRun(facts, { seed: "${c.key}", locale: "${c.lang}", asOf: "${year}-${c.key}" });`,
     `const html = displayMarkup({`,
     `  layout: "${c.layout}",`,
-    `  icon: calendarIcon({ theme: "${c.theme}", month: ${c.month}, day: ${c.day}, year: 2026, locale: "${c.lang}" }),`,
-    `  items: sentences.map((sentence, i) => ({ text: sentence.text, year: facts[i]?.eventDate?.slice(0, 4) })),`,
+    `  icon: calendarIcon({ theme: "${c.theme}", month: ${c.month}, day: ${c.day}, year: ${year}, locale: "${c.lang}" }),`,
+    `  items: sentences.flatMap((sentence) => {`,
+    `    const fact = facts.find((row) => row.recordId === sentence.recordId);`,
+    `    return fact ? [{ text: sentence.text, year: fact.eventDate?.slice(0, 4), kind: displayKind(fact.category) }] : [];`,
+    `  }),`,
+    `  labels: ${JSON.stringify(labels)},`,
     `});`,
   ];
   return lines.map((line) => `${indent}${line}`).join("\n");
@@ -45,7 +51,7 @@ export function embedCode(kind: string, c: Card): string | undefined {
     case "module":
       return `${IMPORTS}\n\n${make(c)}\ndocument.querySelector("#card").innerHTML = html;`;
     case "html":
-      return `<div id="card"></div>\n<script type="module">\n  import { calendarIcon, displayMarkup, factsFor, renderRun } from "${cdn()}/+esm";\n  import offline from "${cdn()}/offline/+esm";\n\n${make(c, "  ")}\n  document.querySelector("#card").innerHTML = html;\n</script>`;
+      return `<link rel="stylesheet" href="${cdn()}/styles.css">\n<div id="card"></div>\n<script type="module">\n  import { calendarIcon, displayKind, displayMarkup, factsFor, renderRun } from "${cdn()}/+esm";\n  import offline from "${cdn()}/offline/+esm";\n\n${make(c, "  ")}\n  document.querySelector("#card").innerHTML = html;\n</script>`;
     case "react":
       return `${IMPORTS}\n\nexport function Card() {\n${make(c, "  ")}\n  return <div dangerouslySetInnerHTML={{ __html: html }} />;\n}`;
     case "vue":
@@ -59,7 +65,7 @@ export function embedCode(kind: string, c: Card): string | undefined {
   }
 }
 
-/** The frame's address: the embed page reads these. `root` is `""` for the copied code (the published demo) or the way to the demo for the picture. */
+/** The frame's query string, used by the preview, link and copied iframe. */
 export function frameQuery(c: Card): string {
   return `date=${c.key}&theme=${c.theme}&layout=${c.layout}&lang=${c.lang}&n=${c.count}`;
 }
@@ -67,5 +73,6 @@ export function frameQuery(c: Card): string {
 /** The `iframe` way, at a width: its height is six sevenths of it (420 by 360, as before). */
 export function frameCode(c: Card, width: number, preview: boolean): string {
   const src = `${preview ? "" : SITE}embed.html?${frameQuery(c)}`.replaceAll("&", "&amp;");
-  return `<iframe\n  src="${src}"\n  title="Sports history for ${c.key}"\n  width="${width}"\n  height="${Math.round((width * 6) / 7)}"\n  loading="lazy"\n  style="border: 0"\n></iframe>`;
+  const title = c.lang === "ja" ? `${c.month}月${c.day}日のスポーツの歴史` : `Sports history for ${c.key}`;
+  return `<iframe\n  src="${src}"\n  title="${title}"\n  width="${width}"\n  height="${Math.round((width * 6) / 7)}"\n  loading="lazy"\n  style="border: 0"\n></iframe>`;
 }

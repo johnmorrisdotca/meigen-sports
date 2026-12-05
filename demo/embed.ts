@@ -10,7 +10,7 @@
 //   &seed=abc                   random and mixed: the same seed shows the same facts (a fresh seed on every load without one)
 //   &n=3                        how many facts (1 to 12; 3 by default)
 //   &scheme=light|dark          the page's colours (the reader's own by default)
-import { calendarDayInZone, calendarIcon, calendarThemeOf, displayLayoutOf, displayMarkup, factsFor, monthDayOf, PICK_MODES, pickFacts, renderRun } from "../src/index.ts";
+import { calendarDayInZone, calendarIcon, calendarThemeOf, displayKind, displayLayoutOf, displayMarkup, factsFor, isDate, monthDayOf, PICK_MODES, pickFacts, renderRun } from "../src/index.ts";
 import type { FactFilters, OnThisDayRecord, PickMode } from "../src/index.ts";
 import { loadFactDay, loadFactPicks } from "../src/load.ts";
 
@@ -18,15 +18,17 @@ const query = new URLSearchParams(location.search);
 const card = document.getElementById("card")!;
 const lang = query.get("lang") === "ja" ? "ja" : "en";
 document.documentElement.lang = lang;
+if (lang === "ja") document.title = "Meigen Sports の埋め込み";
 
 const asked = query.get("date") ?? "";
-const parts = /^(\d{4})-(\d{2})-(\d{2})$/.exec(asked);
 const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 const nowIso = new Date().toISOString();
 const fallback = calendarDayInZone(zone, nowIso);
 let day = fallback;
 try { day = monthDayOf(asked || fallback); } catch { day = fallback; }
-const year = parts ? Number(parts[1]) : Number(new Intl.DateTimeFormat("en-CA", { timeZone: zone, year: "numeric" }).format(new Date(nowIso)));
+const yearText = isDate(asked) ? asked.slice(0, 4) : new Intl.DateTimeFormat("en-CA", { timeZone: zone, year: "numeric" }).format(new Date(nowIso)).padStart(4, "0");
+const asOf = `${yearText}-${day}`;
+const year = isDate(asOf) ? Number(yearText) : undefined;
 const [month, dayOfMonth] = day.split("-").map(Number) as [number, number];
 const count = Math.min(12, Math.max(1, Number.parseInt(query.get("n") ?? "3", 10) || 3));
 const scheme = query.get("scheme") === "dark" || query.get("scheme") === "light" ? (query.get("scheme") as "light" | "dark") : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -48,11 +50,14 @@ try {
   const fixed = query.has("fixed") ? Math.min(count, Math.max(0, Number.parseInt(query.get("fixed")!, 10) || 0)) : undefined;
   const seed = query.get("seed") || Math.random().toString(36).slice(2, 10);
   const facts = pickFacts(pool, { date: day, filters, n: count, mode, ...(fixed !== undefined ? { fixed } : {}), seed });
-  const sentences = renderRun(facts, { seed: day, locale: lang, asOf: `${year}-${day}` });
+  const sentences = renderRun(facts, { seed: day, locale: lang, asOf: year === undefined ? undefined : asOf });
   card.innerHTML = displayMarkup({
     layout: displayLayoutOf(query.get("layout")) ?? "calendar",
     icon: calendarIcon({ theme: calendarThemeOf(query.get("theme")) ?? "pins", month, day: dayOfMonth, year, locale: lang, scheme, size: 96 }),
-    items: sentences.map((sentence, index) => ({ text: sentence.text, year: facts[index]?.eventDate?.slice(0, 4) })),
+    items: sentences.flatMap((sentence) => {
+      const fact = facts.find((row) => row.recordId === sentence.recordId);
+      return fact ? [{ text: sentence.text, year: fact.eventDate?.slice(0, 4), kind: displayKind(fact.category) }] : [];
+    }),
     labels: lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : { events: "Events", births: "Births", deaths: "Deaths" },
   });
   card.dataset.state = sentences.length > 0 ? "ready" : "empty";

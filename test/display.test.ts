@@ -42,6 +42,9 @@ test("the year list groups by kind, newest first, with a tab per group", () => {
   assert.ok(html.includes('data-kind="death"'));
   assert.ok(html.includes('name="day"'));
   assert.ok(!html.includes("<1990>"));
+  assert.match(html, /id="day-event" checked/);
+  assert.match(displayMarkup({ layout: "years", items: [items[1]], name: "day" }), /id="day-birth" checked/);
+  assert.match(displayMarkup({ layout: "years", items: [items[2]], name: "day" }), /id="day-death" checked/);
 });
 
 test("compact lists the facts newest first, and a fact with no year goes last", () => {

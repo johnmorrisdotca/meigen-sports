@@ -23,11 +23,11 @@
     .row { margin: 0 0 8px; }
     .row b { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 3px; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chips button { font: inherit; font-size: .88rem; font-weight: 700; min-height: 44px; padding: 0 12px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+    .chips button { font: inherit; font-size: .88rem; font-weight: 700; min-height: 48px; padding: 0 12px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
     .chips button[aria-pressed="true"] { border-color: var(--tab); background: var(--tab); color: var(--tab-ink); }
     .fields { display: flex; gap: 8px; }
     .fields label { display: grid; gap: 2px; font-size: .8rem; color: var(--muted); flex: 1; }
-    .fields input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; min-height: 44px; width: 100%; }
+    .fields input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; min-height: 48px; width: 100%; }
     .stage { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; min-height: 240px; overflow-x: auto; }
     .stage .meigen-calendar .meigen-cal svg { width: 6rem; }
     kazoku-embed-panel { margin-top: 12px; --kazoku-ink: var(--ink); --kazoku-surface: var(--card); --kazoku-line: var(--line); --kazoku-accent: var(--accent); --kazoku-preview-width: 300px; }
@@ -35,15 +35,15 @@
 </head>
 <body>
   <main>
-    <p><a href="./">← The demo</a></p>
-    <h1>Build a card, copy the code</h1>
-    <p class="lede">Choose what you want and the card is drawn here by the package, from the facts bundled in it. The code under it makes the same card in your page.</p>
+    <p><a href="./" data-copy="demo">← The demo</a></p>
+    <h1 data-copy="heading">Build a card, copy the code</h1>
+    <p class="lede" data-copy="lede"></p>
     <div class="layout">
       <div class="controls" id="controls" data-testid="controls"></div>
       <div>
         <div class="stage" id="stage" data-testid="stage"></div>
         <kazoku-embed-panel id="embed-panel" sizes="320 420 520" size="420" aspect="0.857" docs-href="docs/index.html" data-testid="embed-panel"></kazoku-embed-panel>
-        <p class="note" style="margin-top:12px"><a href="https://github.com/johnmorrisdotca/meigen-sports/blob/main/docs/guides/getting-started.md">Getting started</a> · <a href="https://github.com/johnmorrisdotca/meigen-sports/blob/main/docs/guides/architecture.md">Architecture</a> · <a href="./embed.html">The embed page</a> · <a href="./catalogue.html">What is inside</a></p>
+        <p class="note" style="margin-top:12px"><a id="builder-start" data-copy="gettingStarted">Getting started</a> · <a id="builder-architecture" data-copy="architecture">Architecture</a> · <a id="builder-embed" href="./embed.html" data-copy="embed">The embed page</a> · <a id="builder-catalogue" href="./catalogue.html" data-copy="catalogue">What is inside</a></p>
       </div>
     </div>
   </main>

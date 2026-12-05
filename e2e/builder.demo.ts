@@ -11,6 +11,8 @@ test("a choice redraws the card and rewrites the code", async ({ page }) => {
   await page.locator('[data-choice="theme"] button[data-value="desk"]').click();
   await expect(page.locator('#embed-panel [part="code"]')).toContainText('theme: "desk"');
   await page.locator('[data-choice="lang"] button[data-value="ja"]').click();
+  await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+  await expect(page.getByRole("heading", { name: "カードを作ってコードをコピー" })).toBeVisible();
   expect(await page.locator('[data-testid="stage"]').innerText()).toMatch(/[぀-ヿ一-鿿]/);
   await page.locator('[data-testid="month"]').fill("3");
   await page.locator('[data-testid="day"]').fill("20");
