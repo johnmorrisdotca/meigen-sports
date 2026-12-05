@@ -1,6 +1,6 @@
 # Sources, licences and site reviews
 
-This page records the starter collection and earlier source reviews. [Source notices](../NOTICE.md) give the attribution and terms. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) lists the sources and licences in the full feed.
+A licence is listed before a source is used. Nothing here is a new grant of rights. This page records the starter collection and earlier source reviews. [Source notices](../NOTICE.md) give the attribution and terms. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) lists the sources and licences in the full feed.
 
 ## In the public seed (reviewed, redistributable)
 

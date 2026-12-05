@@ -13,14 +13,14 @@ const WORDS = {
     demo: "← The demo", heading: "Build a card, copy the code", lede: "Choose a day and see its card drawn from the bundled facts. Copy the code to put the card on your page.",
     layout: "Layout", theme: "Calendar page", lang: "Language", month: "Month", day: "Day", n: "Facts",
     gettingStarted: "Getting started", architecture: "Architecture", embed: "The embed page", catalogue: "What is inside",
-    module: "Module", frame: "Frame", credit: "Meigen Sports by John Morris (MIT code). Each fact names its source and licence.",
+    module: "Module", frame: "Frame", credit: "Meigen Sports by John Morris (MIT code). Facts from Wikidata and openfootball (CC0) and English Wikipedia's lists (CC BY-SA 4.0); each fact names its own source and licence (NOTICE.md).",
     calendar: "calendar", years: "years", compact: "compact", featured: "featured", events: "Events", births: "Births", deaths: "Deaths",
   },
   ja: {
     demo: "← デモに戻る", heading: "カードを作ってコードをコピー", lede: "日付を選ぶと、同梱の事実からカードを表示します。コードをコピーすると、自分のページに載せられます。",
     layout: "並べ方", theme: "カレンダーページ", lang: "言語", month: "月", day: "日", n: "件数",
     gettingStarted: "はじめに", architecture: "設計", embed: "埋め込みページ", catalogue: "収録内容",
-    module: "モジュール", frame: "フレーム", credit: "Meigen Sports（John Morris、コードは MIT ライセンス）。各事実に出典と利用条件を記載しています。",
+    module: "モジュール", frame: "フレーム", credit: "Meigen Sports（John Morris、コードは MIT ライセンス）。事実の出典は Wikidata と openfootball（CC0）、英語版 Wikipedia の一覧（CC BY-SA 4.0）。各事実に出典と利用条件を記載しています（NOTICE.md）。",
     calendar: "カレンダー", years: "年別", compact: "簡易一覧", featured: "注目の事実", events: "出来事", births: "誕生", deaths: "死去",
   },
 } as const;
