@@ -52,7 +52,7 @@
 | `age-at-event` | 誕生日と出来事日から出した年齢 | 死去と誕生日の結合 | 一部 | 死去 4,028 |
 | `player-career-boundary` | デビューまたは最後に確認した出場 | 欠けることのない出場 | 予定 | 0 |
 | `player-retirement` | 日付のある引退。最終試合ではない | 取引 | 予定 | 0 |
-| `draft-selection` | 年、巡、順位、クラブ、人物 | `core.draft_pick` / 収穫 | 一部 | 0（SQL は修正済み、未再実行） |
+| `draft-selection` | 年、巡、順位、クラブ、人物 | Wikidata の出来事、個別指名は `core.draft_pick` | 一部 | タグ付きの出来事7件 |
 | `award-honour` | 賞の回と受賞者 | 賞の抽出 | 収録 | 5,181（日付があるのは 160） |
 | `season-stat-milestone` | 入力が揃ったシーズン統計 | 選手のシーズン統計 | 予定 | 0 |
 | `career-stat-milestone` | 入力が揃った通算統計 | 通算と到達日 | 予定 | 0 |

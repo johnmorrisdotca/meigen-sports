@@ -52,7 +52,7 @@ Status: **collected** = convert can attach this tag from extracts already on dis
 | `age-at-event` | Age from birth date and event date | death + birthday join | partly | deaths 4,028 |
 | `player-career-boundary` | Debut or last known appearance | complete appearances | planned | 0 |
 | `player-retirement` | Dated retirement, not last game | transactions | planned | 0 |
-| `draft-selection` | Draft year, round, pick, club, person | `core.draft_pick` / harvest | partly | 0 (SQL fixed, not rerun) |
+| `draft-selection` | Draft year, round, pick, club, person | Wikidata events, `core.draft_pick` for individual picks | partly | 7 tagged events |
 | `award-honour` | Award edition and recipient | `extract_awards_season` | collected | 5,181 (160 with a day) |
 | `season-stat-milestone` | Season statistic with complete inputs | player season stats | planned | 0 |
 | `career-stat-milestone` | Career statistic with complete inputs | career totals + crossing date | planned | 0 |

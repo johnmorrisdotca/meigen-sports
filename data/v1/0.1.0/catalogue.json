@@ -2468,9 +2468,9 @@
    },
    {
     "id": "drafts",
-    "status": "waiting",
-    "en": "No draft facts: the SPX database holds no draft rows yet.",
-    "ja": "ドラフトの事実はありません。SPXのデータベースに、ドラフトのデータがまだないためです。"
+    "status": "partial",
+    "en": "Seven Wikidata events carry the draft selection tag. Individual picks by round, club and player still need source records.",
+    "ja": "Wikidata のドラフト関連の出来事7件にドラフト指名のタグがあります。巡目、所属クラブ、選手ごとの指名には出典データが必要です。"
    },
    {
     "id": "awards",

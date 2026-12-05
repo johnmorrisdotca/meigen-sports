@@ -5,6 +5,7 @@ Changes to the package are recorded here. Dates use ISO 8601.
 ## [Unreleased]
 
 - Docs and checks: distinguish the history starter from the daily facts feeds, update source and release references, and run JavaScript examples in nested guides.
+- Demo and coverage: choose a catalogue topic and switch between its chart and data table. The coverage notes include the seven Wikidata events tagged as draft selections and the 397 retired-number facts.
 
 ## [1.0.0] - 2026-12-03
 

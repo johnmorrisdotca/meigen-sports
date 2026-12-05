@@ -1,6 +1,6 @@
-# Status of meigen-sports, 2026-11-02
+# Meigen Sports audit history through 0.27.0
 
-Version 1.0.0 on `main`. The work of ticket cmvfh0kqd0000i90665rmo7sw (SPX-610) and the tickets that followed it is finished in this repository: what is left is elsewhere, and is listed at the end. Tags v0.15.1 to v0.19.1 are the coordinating session's to push (v0.12.0, v0.14.4 and v0.14.5 were also never tagged). `pnpm check` is green (285 tests), and so are `pnpm test:readme` and `pnpm test:demo`.
+This page records the work after the 0.15.0 audit. See the [changelog](../CHANGELOG.md) for later releases and the [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) for current coverage.
 
 ## What changed since the 0.15.0 audit
 
@@ -28,7 +28,7 @@ Version 1.0.0 on `main`. The work of ticket cmvfh0kqd0000i90665rmo7sw (SPX-610) 
 
 "One wording" (the Python converter's own sentences) was already finished in 0.6.0: `test/captions.test.ts` holds every stored sentence to the library's templates. The 0.4.0 audit's other open items are done or have a ticket below.
 
-## What is left, and where
+## Open work recorded during the audit
 
 - **DS1 and production (machine1).** The people hand-off (project spx-stats, ticket cmvfh0kqd0000i90665rmo7sw: migrations 190 and 191, builds 215, 217 and 239, the two loaders, the release) and archiving the raw files (Dropbox hand-off `meigenarchiverawfilesfords1`). Nothing here writes DS1.
 - **Data not in the shards.** NHL and NBA milestones from Wikipedia's lists (SPX-858); cycles, 3-home-run games and NFL 400-yard games, which need play-by-play and nflverse weekly files archived first (SPX-859); the wider top tier of 20,000 to 40,000 people (`MEIGEN_SEARCH_PAGES`, a higher `TARGET_TOTAL`); Paralympic medallists and wheelchair sports, which wait for John's decision in the 0.16.0 hand-off; club colours for the banners (the data holds none); 114 people of the list with no fact (30 have no Wikidata id; the others are wrong Wikidata items among the first list, stunt performers, para sports and days on 1 January).

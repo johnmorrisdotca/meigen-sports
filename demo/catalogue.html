@@ -4,14 +4,35 @@
 <section class="panel lead"><h2 data-say="catTitle"></h2><p data-say="catIntro"></p><p id="cat-built" class="status"></p><p id="cat-status" class="status" role="status" aria-live="polite" data-say="catLoading"></p><p><a href="data/v1/0.1.0/catalogue.json" data-say="catJson"></a> · <a href="index.html" data-say="catBack"></a></p></section>
 <div id="cat-root" data-testid="catalogue" hidden>
 <section class="panel" aria-labelledby="cat-totals-h"><h2 id="cat-totals-h" data-say="catTotals"></h2><ul id="cat-totals" class="cat-totals"></ul></section>
-<section class="panel" data-chart="kinds"></section>
-<section class="panel" data-chart="sports"></section>
-<section class="panel" data-chart="decades"></section>
-<section class="panel" data-chart="years"></section>
-<section class="panel" data-chart="days"></section>
-<section class="panel" data-chart="people"></section>
-<section class="panel" data-chart="sources"></section>
-<section class="panel" data-chart="offline"></section>
+<section class="panel" aria-labelledby="cat-charts-h">
+  <h2 id="cat-charts-h" data-say="catCharts"></h2>
+  <div id="cat-chart-controls">
+    <div class="cat-chart-controls" id="cat-topics" role="group" aria-labelledby="cat-charts-h">
+      <button type="button" data-topic="kinds" data-say="catByKind" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="sports" data-say="colSport" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="decades" data-say="colDecade" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="years" data-say="colYear" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="days" data-say="colDay" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="people" data-say="colPeople" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="sources" data-say="catSources" aria-controls="cat-chart-content"></button>
+      <button type="button" data-topic="offline" data-say="offlineSet" aria-controls="cat-chart-content"></button>
+    </div>
+    <div class="cat-chart-controls" id="cat-formats" role="group">
+      <button type="button" data-format="chart" data-say="catChart" aria-controls="cat-chart-content"></button>
+      <button type="button" data-format="table" data-say="catTable" aria-controls="cat-chart-content"></button>
+    </div>
+  </div>
+  <div id="cat-chart-content">
+    <section class="cat-chart-view" data-chart="kinds"></section>
+    <section class="cat-chart-view" data-chart="sports" hidden></section>
+    <section class="cat-chart-view" data-chart="decades" hidden></section>
+    <section class="cat-chart-view" data-chart="years" hidden></section>
+    <section class="cat-chart-view" data-chart="days" hidden></section>
+    <section class="cat-chart-view" data-chart="people" hidden></section>
+    <section class="cat-chart-view" data-chart="sources" hidden></section>
+    <section class="cat-chart-view" data-chart="offline" hidden></section>
+  </div>
+</section>
 <section class="panel" id="cat-fame" data-testid="fame" aria-labelledby="cat-fame-h"><h2 id="cat-fame-h" data-say="fameTitle"></h2><p data-say="fameIntro"></p><p id="cat-fame-sum"></p><div id="cat-fame-body" class="cat-scroll" tabindex="0" role="region" aria-labelledby="cat-fame-h"></div><p><a href="data/v1/0.1.0/catalogue.json" data-say="fameJson"></a></p></section>
 <section class="panel" id="cat-gaps" data-testid="gaps" aria-labelledby="cat-gaps-h"><h2 id="cat-gaps-h" data-say="gapsTitle"></h2><div id="cat-gaps-body"></div></section>
 <section class="panel" id="cat-rules" aria-labelledby="cat-rules-h"><h2 id="cat-rules-h" data-say="rulesTitle"></h2><ul id="cat-rules-body"></ul></section>

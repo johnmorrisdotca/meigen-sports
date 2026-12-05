@@ -6,19 +6,30 @@ import type { Catalogue } from "../src/catalogue.ts";
 const catalogue = JSON.parse(readFileSync("data/v1/0.1.0/catalogue.json", "utf8")) as Catalogue;
 const charts = ["kinds", "sports", "decades", "years", "days", "people", "sources", "offline"] as const;
 
-test("every chart is drawn from the current catalogue, with its numbers in a table behind it", async ({ page }) => {
+test("every chart and its numeric table can be selected without opening an accordion", async ({ page }) => {
   await page.goto("/catalogue.html?lang=en");
   await expect(page.locator('[data-testid="catalogue"]')).toHaveAttribute("data-state", "ready");
   for (const key of charts) {
+    const topic = page.locator(`[data-topic="${key}"]`);
+    await topic.click();
+    await expect(topic).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator("[data-chart]:visible")).toHaveCount(1);
     const figure = page.locator(`[data-testid="chart-${key}"]`);
     const svg = figure.locator("svg.chart");
-    await expect(svg, key).toHaveCount(1);
+    await expect(svg, key).toBeVisible();
     const box = await svg.boundingBox();
     expect(box!.width, key).toBeGreaterThan(200);
     expect(box!.height, key).toBeGreaterThan(10);
     expect(await svg.getAttribute("aria-label"), key).toBeTruthy();
-    expect(await page.locator(`[data-chart="${key}"] details table tbody tr`).count(), `${key} table`).toBeGreaterThan(1);
+    await page.getByRole("button", { name: "Data table", exact: true }).focus();
+    await page.keyboard.press("Enter");
+    const table = page.locator(`[data-chart="${key}"] table`);
+    await expect(table).toBeVisible();
+    await expect(figure).toBeHidden();
+    expect(await table.locator("tbody tr").count(), `${key} table`).toBeGreaterThan(1);
+    await page.getByRole("button", { name: "Chart", exact: true }).click();
   }
+  await expect(page.locator("#cat-chart-content details")).toHaveCount(0);
   await expect(page.locator('[data-testid="chart-days"] rect.ch-cell')).toHaveCount(366);
   expect(await page.locator('[data-testid="chart-days"] rect.ch-thin').count()).toBe(catalogue.days.thin.length);
   expect(await page.locator('[data-testid="chart-kinds"] rect.ch-bar').count()).toBe(Object.keys(catalogue.byKind).length);
@@ -55,7 +66,8 @@ test("Japanese: the same charts with Japanese words, in dark colours, with nothi
   await page.goto("/catalogue.html?lang=ja");
   await expect(page.locator('[data-testid="catalogue"]')).toHaveAttribute("data-state", "ready");
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
-  await expect(page.locator('[data-chart="kinds"] h2')).toContainText("種類");
+  await expect(page.locator('[data-chart="kinds"] h3')).toContainText("種類");
+  await expect(page.getByRole("button", { name: "数値の表" })).toBeVisible();
   await expect(page.locator('[data-testid="gaps"]')).toContainText(catalogue.gaps.notes[0]!.ja.slice(0, 12));
   for (const key of charts) await expect(page.locator(`[data-testid="chart-${key}"] svg.chart`)).toHaveCount(1);
   const [scroll, client] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);

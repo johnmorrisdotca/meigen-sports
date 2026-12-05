@@ -16,10 +16,35 @@ const labels: Labels = {
 };
 const section = (key: string, heading: string, figure: string, summary: string): void => {
   const el = document.querySelector<HTMLElement>(`[data-chart="${key}"]`)!;
-  el.innerHTML = `<h2>${heading}</h2><figure data-testid="chart-${key}">${figure}</figure><details class="cat-table"><summary>${say("tableOf")}</summary>${summary}</details>`;
+  const id = `cat-heading-${key}`;
+  el.setAttribute("aria-labelledby", id);
+  el.innerHTML = `<h3 id="${id}">${heading}</h3><figure data-testid="chart-${key}">${figure}</figure><div class="cat-table cat-scroll" tabindex="0" role="region" aria-labelledby="${id}">${summary}</div>`;
 };
 const percent = (share: number): string => `${(share * 100).toFixed(1)}%`;
 const list = (items: readonly string[]): string => (items.length ? `<ul class="cat-list">${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : `<p>${say("gapsNone")}</p>`);
+
+let topic = "kinds";
+let format = "chart";
+const controls = document.querySelector<HTMLElement>("#cat-chart-controls")!;
+const views = document.querySelectorAll<HTMLElement>("[data-chart]");
+function showChart(): void {
+  for (const button of controls.querySelectorAll("button")) {
+    const selected = button.dataset["topic"] === topic || button.dataset["format"] === format;
+    button.setAttribute("aria-pressed", String(selected));
+  }
+  for (const view of views) {
+    view.hidden = view.dataset["chart"] !== topic;
+    view.querySelector("figure")!.hidden = format === "table";
+    view.querySelector<HTMLElement>(".cat-table")!.hidden = format === "chart";
+  }
+}
+controls.addEventListener("click", (event) => {
+  const button = (event.target as HTMLElement).closest("button");
+  if (!button) return;
+  topic = button.dataset["topic"] ?? topic;
+  format = button.dataset["format"] ?? format;
+  showChart();
+});
 
 function draw(c: Catalogue): void {
   const name = labels.name;
@@ -57,6 +82,8 @@ function draw(c: Catalogue): void {
   const bars = [{ key: "offline", label: say("offlineSet"), value: c.offline.records }, { key: "full", label: say("fullSet"), value: c.totals.facts }];
   section("offline", say("chOffline"), `${barChart(bars, say("chOffline"))}<p>${say("offlinePerDay", { min: c.offline.minPerDay, max: c.offline.maxPerDay })} (${percent(c.offline.shareOfFacts)})</p>`,
     table([say("colSet"), say("colRecords"), say("colDaysCovered")], [[say("offlineSet"), c.offline.records, c.offline.days], [say("fullSet"), c.totals.facts, 366 - c.days.empty.length]]));
+  document.querySelector("#cat-formats")!.setAttribute("aria-label", say("catFormat"));
+  showChart();
 
   const t = c.gaps.thresholds, ja = familyLang.lang === "ja";
   const counted = (counts: Readonly<Record<string, number>>, kind: "sport" | "league"): string[] => Object.entries(counts).map(([key, n]) => `${name(kind, key)}: ${fmt(n)}`);
