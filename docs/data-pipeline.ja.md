@@ -68,7 +68,33 @@ python3 pipeline/manual.py turso-export --out reviewed-export.json --apply
 
 2026年10月15日、DS1 への初回アーカイブと候補データの読み込みが完了しました。取得履歴99件、異なる原資料ハッシュ95件、候補レコード184件を保存し、保存されたバイト列のハッシュと全件の読み戻しを検証しました。既存のローカル Dropbox 原資料フォルダーにもハッシュ確認済みのコピーがありますが、リモートへの同期完了は独立に確認していません。Turso への読み込み、審査、エクスポートは未実施で、実サーバーでの動作も未検証です。アーカイブ保存だけでは公開承認になりません。詳しい環境設定、SQL、審査条件は[手動パイプライン手順書](../pipeline/README.md)と[原資料一覧](../data-sources/README.md)を参照してください。
 
-## 5. パラ競技（同じダンプから）
+## 5. Wikidata ダンプから人物を取り込む
+
+`MEIGEN_WIKIDATA_DUMP_DIR` は絞り込み済みのファイルの場所、`MEIGEN_WIKIDATA_OCCUPATIONS` は職業一覧の場所です。抽出には生没日、Wikidata の項目 ID、競技、国籍コード、人物を表す短い語句が入ります。変換時にダンプの名前、日付、ハッシュ、追加件数を `facts/manifest.json` の `sources.wikidataDump` に記録します。
+
+```sh
+python3 -I pipeline/wikidata_dump_people.py --report
+python3 -I pipeline/wikidata_dump_people.py
+python3 -I pipeline/convert_extract.py
+pnpm data && python3 -I pipeline/coverage_people.py
+```
+
+収録規則は `pipeline/wikidata_dump_people.py` の先頭にあります。競技ごと、日ごとの件数は[人物の収録範囲](coverage-people.md)を参照してください。
+
+## 6. 同じダンプから大会や試合を取り込む
+
+`pipeline/wikidata_dump_events.py` は同じ入力から `extract_wikidata_dump_events.json` を作ります。開始日と終了日はそれぞれ1件、1日で開催された行事は1件です。開催地と勝者は項目に根拠がある場合に記録します。ダンプの出典は `facts/manifest.json` の `sources.wikidataDumpEvents` に記録します。
+
+```sh
+python3 -I pipeline/wikidata_dump_events.py --report
+python3 -I pipeline/wikidata_dump_events.py
+python3 -I pipeline/test_wikidata_dump_events.py
+python3 -I pipeline/coverage_events.py
+```
+
+競技ごと、日ごとの件数は[出来事の収録範囲](coverage-events.md)を参照してください。
+
+## 7. パラ競技（同じダンプから）
 
 2026-11-02 の John の決定で、車いす競技、ゴールボール、ボッチャ、ほかのパラ競技、パラリンピック大会は、競技の名前だけで載せます。`pipeline/wikidata_dump_para.py` が、これまでと同じ絞り込み済みのファイルと `data-sources/para-sports.json`（競技の一覧。Wikidata の項目で指定）を読み、`extract_wikidata_dump_para.json` を書きます。`convert_extract.py` が、人と出来事をほかと同じように加えます（`facts/manifest.json` の `sources.wikidataDumpPara`）。国と Wikipedia の題名のために `wikidata_links.py` も新しい抽出を読むので、抽出のあと、`pnpm data:facts` の前に実行します。
 

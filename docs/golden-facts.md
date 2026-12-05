@@ -22,4 +22,4 @@ Each must entry is looked for in five places: the full dataset (`store/`), the b
 
 ## From the README
 
-This is a sourced collection with coverage gaps, not a complete daily almanac. `test/golden/golden-facts.json` lists 353 famous, source-checked facts the data must hold (and those it is known not to hold yet), with rules for what must never appear; see [docs/golden-facts.md](./docs/golden-facts.md). Quotes have unknown utterance dates and are never assigned invented anniversaries.
+The [README](../README.md) describes how to use the published feeds. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) shows coverage by sport and day.

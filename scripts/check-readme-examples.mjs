@@ -6,7 +6,7 @@
 // named in the README. A block that fails is named by its page and line.
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, relative } from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
@@ -16,7 +16,11 @@ rmSync(work, { recursive: true, force: true });
 mkdirSync(work, { recursive: true });
 
 const pages = [["README.md", readFileSync(join(root, "README.md"), "utf8")]];
-for (const name of readdirSync(join(root, "docs")).filter((n) => n.endsWith(".md"))) pages.push([`docs/${name}`, readFileSync(join(root, "docs", name), "utf8")]);
+for (const entry of readdirSync(join(root, "docs"), { recursive: true, withFileTypes: true })) {
+  if (!entry.isFile() || !entry.name.endsWith(".md")) continue;
+  const file = join(entry.parentPath, entry.name);
+  pages.push([relative(root, file).replaceAll("\\", "/"), readFileSync(file, "utf8")]);
+}
 
 let failed = 0;
 let ran = 0;
@@ -63,7 +67,7 @@ for (const [file, text] of pages) {
 }
 console.log(`${ran} examples run, ${failed} failed`);
 
-// Every export of the package is in the README.
+// Every runtime export of the package root is in the README. The API site checks all typed entries.
 const readme = pages[0][1];
 const lib = await import(new URL("../dist/index.js", import.meta.url).href);
 const missing = Object.keys(lib).filter((name) => !readme.includes(`\`${name}`) && !new RegExp(`\\b${name}\\b`).test(readme));

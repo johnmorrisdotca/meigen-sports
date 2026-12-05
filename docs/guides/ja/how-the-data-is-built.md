@@ -21,7 +21,7 @@ description: 事実や名言の出どころ、すべてに出典を付ける理�
 
 ## 同梱とフィード
 
-オフライン版は、毎日の事実を3〜8件ずつ入れたもので、ネットワークなしで「今日」が動きます。全データは GitHub Pages の静的 JSON です。[日ごと](api:loadFactDay)、[競技ごと](api:loadSport)、[国ごと](api:loadCountry)のファイルがあり、[索引](api:queryFacts)を使えば「10月20日のルーマニアの事実」も取れます。読む人に鍵は要らず、読む人ごとにデータベースを呼ぶこともありません。
+オフライン版には一年のすべての日の事実があり、ネットワークなしで「今日」を表示できます。GitHub Pages の公開静的 JSON には、[日別の上位](api:loadFactDay)、[リーグ・競技ごとの日別上位](api:loadFactPicks)、[国別の上位](api:loadCountry)があります。[索引](api:queryFacts)を使えば「10月20日のルーマニアの事実」も取得できます。
 
 ## 何も失わない作り直し
 
@@ -33,5 +33,5 @@ description: 事実や名言の出どころ、すべてに出典を付ける理�
 
 ## もっと
 
-- リポジトリの [データパイプライン](../../data-pipeline.md)、[レコードの形](../../record-schema.md)、[歴史データの考え方](../../history-model.md)。
-- [使うデータと使わないデータ](../../open-sources.md)。
+- リポジトリの [データパイプライン](../../data-pipeline.ja.md)、[レコードの形](../../record-schema.ja.md)、[歴史データの考え方](../../history-model.ja.md)。
+- [使うデータと使わないデータ](../../open-sources.ja.md)。

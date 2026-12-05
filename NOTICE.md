@@ -27,7 +27,7 @@ Eight sports quotations are extracted from English Wikiquote athlete, coach and 
 - **Player feats (NHL and NBA):** 130 facts say the day, the player, the club and the number: 64 games of five or more goals in the NHL, the 50 players' 500th NHL goal, and 16 NBA games of 70 or more points. They are read from English Wikipedia's complete lists "List of players with five or more goals in an NHL game", "List of NHL players with 500 goals" and "List of NBA single-game scoring leaders" (CC BY-SA 4.0 for the compilation, attribution "Wikipedia contributors"; the wording is original; `pipeline/extract_milestones.py`). "His 3rd game of..." is counted from the whole list. A name is a label, never an identity. The 600th goal and the four-goal games have no complete list on Wikipedia and are not published.
 - **openfootball contributors:** all 964 results in the 22 FIFA World Cup edition files (1930–2022) are included under its CC0-1.0 dedication. The source commit and original dedication are recorded in [LICENSES/OPENFOOTBALL-CC0.txt](./LICENSES/OPENFOOTBALL-CC0.txt).
 
-These notices describe the included seed only. They do not grant rights to future sources, uncollected records or third-party material beyond the terms of those sources. The archive, curation and public release workflow is not yet complete; see [docs/RESUME.md](./docs/RESUME.md).
+See the [data pipeline](./docs/data-pipeline.md) for source archiving and publication. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) lists the sources and licences in the full on-this-day feed.
 
 ## The demo's flags and trophies
 

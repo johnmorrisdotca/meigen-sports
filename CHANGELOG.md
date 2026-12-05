@@ -4,6 +4,8 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Docs and checks: distinguish the history starter from the daily facts feeds, update source and release references, and run JavaScript examples in nested guides.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing an id or a quotation, a minor adds facts, quotations, sports, tags, layouts, themes, exports and options (and any corrected quotation, attribution or fact is always listed here), and a major removes an id or an export or breaks the API or the feeds. Ids are permanent: a fact's `recordId`, a tag id, a sport or league code, a display layout, a calendar theme, a caption template type and every export are not renamed so that they stop working. To keep the data exactly as it is, pin an exact version: old versions stay on npm and on the CDN.

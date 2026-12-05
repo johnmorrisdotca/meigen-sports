@@ -11,12 +11,12 @@ This guide is the map for someone who wants to change the package or to know why
 
 ```text
 src/            the code: pure functions, typed, no data of their own
-src/data/       what ships in the package: 1,525 offline facts, 30 quotations, a history starter
+src/data/       what ships in the package: 2,369 offline facts, 30 quotations, a history starter
 data/v1/<v>/    what is published on GitHub Pages: 126,810 facts in static JSON, with a catalogue
 ```
 
 - **The code** (`src/`) reads records and returns records or strings. It reads no file and no network unless you hand it a `fetch`.
-- **The package's data** (`src/data/`) is small on purpose: about 1 MB packed. The `offline` entry is the best three to five facts of each of the 366 days, chosen by significance and fame and varied by kind, sport, person and club.
+- **The package's data** (`src/data/`) is about 1 MB packed. The `offline` entry provides facts for each of the 366 days, chosen by significance and fame and varied by kind, sport, person and club.
 - **The feed** (`data/v1/<version>/`) is every fact, in shards by day, sport and entity, validated by the `load*` functions. A site reads it when it can, and falls back to the offline set when it cannot, and says that it did.
 
 One build makes both, and `node scripts/check-build.ts` fails a release when the package and the Pages site are not the same build: it compares the package version, the data folder and a SHA-256 of the facts manifest.

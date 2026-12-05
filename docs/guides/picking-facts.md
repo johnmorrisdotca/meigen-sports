@@ -36,9 +36,16 @@ The same facts, options and seed always give the same picks, in whatever order t
 
 The pool is narrowed by `filters` (a sport, a league, a club, a person, a country ...) before anything is ranked. A fact that is far down the overall ranking of the day, such as a CFL legend, is first in the CFL's own pick. Never cut a day's best and filter what is left. A person who played in several leagues (Gordie Howe: the NHL and the WHA) belongs to each of them.
 
-## From the Pages feeds
+## Choosing a feed
 
-A day's feed (`days/MM-DD.json`) holds the sixteen best facts of the day, so it cannot answer a filter. [loadFactPicks](api:loadFactPicks) loads the best twenty-four of a league or of a larger sport for a day, already filtered and ranked, and you hand them to `pickFacts`:
+The loaders in `@johnmorrisdotca/meigen-sports/load` read two collections:
+
+| Collection | Loaders |
+|---|---|
+| History starter (`MeigenRecord`) | [loadDay](api:loadDay) for a calendar day, [loadSport](api:loadSport) for a sport, [loadEntity](api:loadEntity) for a stable ID, and [loadShard](api:loadShard) for a known starter shard |
+| Full on-this-day feed (`OnThisDayRecord`) | [loadFactDay](api:loadFactDay) for the top daily facts, [loadFactPeopleDay](api:loadFactPeopleDay) and [loadFactEventsDay](api:loadFactEventsDay) for separate daily lists, [loadFactPicks](api:loadFactPicks) for a league or sport's daily ranking, and [queryFacts](api:queryFacts) for combinations of filters |
+
+The full feed's daily sample (`facts/days/MM-DD.json`) holds up to sixteen facts. [loadFactPicks](api:loadFactPicks) loads up to twenty-four of a league or larger sport for a day. Pass the result to `pickFacts`:
 
 ```ts no-run
 import { pickFacts } from "@johnmorrisdotca/meigen-sports";
@@ -49,7 +56,7 @@ const best = await loadFactPicks({ league: "cfl" }, "07-29", options);
 console.log(pickFacts(best, { n: 3 }).map((fact) => fact.text));
 ```
 
-A sport with fewer than 1,500 facts has no list of its own; read the day's feed and filter it.
+For a sport with fewer than 1,500 facts, use [queryFacts](api:queryFacts) with `{ sport, day }` to search the full index. Use [queryFactIds](api:queryFactIds) followed by [loadFactsById](api:loadFactsById) when you want to choose which IDs to load.
 
 ## In the demo and the embed
 

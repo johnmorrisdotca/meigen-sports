@@ -114,6 +114,4 @@ A fixed old edition or historical corpus is a valid snapshot when its rights and
 
 Choose source providers independently from history categories: `includeSources` and `excludeSources` use source IDs; `types` and `excludeTypes` choose record types. No library rule automatically drops an inactive source. Source lifecycle, underlying text/data rights and human publication approval remain three separate facts.
 
-## From the README's Architecture section
-
-The package separates TypeScript code, bundled JSON and source material. Raw source bytes are stored in the permanent DS1 archive; the 99 retrievals and 95 unique archive hashes have been verified against stored bytes, and local Dropbox backup copies have been verified. Turso curation and public release remain pending, and remote Dropbox sync is unconfirmed. Public readers use versioned static JSON. See [docs/history-model.md](./docs/history-model.md), [data-sources/README.md](./data-sources/README.md) and [pipeline/README.md](./pipeline/README.md).
+See the [history model](history-model.md), [reviewed source data](../data-sources/README.md) and [manual pipeline](../pipeline/README.md).

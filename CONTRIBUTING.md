@@ -6,8 +6,8 @@ Bug reports and ideas go in the
 
 ## The rules
 
-- **No runtime dependencies.** The package is a few modules of plain TypeScript plus reviewed static JSON; a dependency is not
-  added for convenience.
+- **One runtime dependency.** `koyomi-calendars` draws the calendar pages. The selectors and sentence templates use plain
+  TypeScript and reviewed static data.
 - **The core is pure.** Every function returns new values and never changes what it was given. Dates and context are explicit
   arguments. Selectors do not read the clock, use randomness, mutate input records or perform I/O.
 - **Anything from outside is made safe.** A shard URL is a public HTTPS (or loopback) base plus a versioned path; a malformed
@@ -66,7 +66,7 @@ Anyone who needs the data frozen pins an exact version. Old versions stay on npm
 
 ## Releasing
 
-Maintainers bump the version in `package.json` and in `src/version.ts`, move *Unreleased* to the new version in
-`CHANGELOG.md`, dated, push, wait for CI and tag `vX.Y.Z`, the same as `package.json`'s version. The Release workflow
-(`.github/workflows/release.yml`) checks and builds the package, attaches the tarball to a GitHub release and publishes it to
-npm by trusted publishing, with provenance and no token. A version already on npm is not published again.
+Follow the release steps in [AGENTS.md](./AGENTS.md#checks-release-hand-off). After the release commit passes CI on
+`main`, John starts the Release workflow from Actions. The workflow checks the build, creates the matching
+`vX.Y.Z` tag, attaches the tarball to a GitHub release and publishes to npm by trusted publishing. It skips a
+version already on npm.

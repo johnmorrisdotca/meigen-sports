@@ -292,7 +292,7 @@ const day = await loadDay("11-20", {
 day.records.length; // 2
 ```
 
-The network example is not run by the README check; [docs/status.md](./docs/status.md) says what is published and what is still being completed.
+The network example loads the history starter. For the larger on-this-day feed, use `loadFactDay` or one of the [full-feed loaders](./docs/guides/picking-facts.md).
 
 A sentence is worded for the day it is read on. Give `render` the day being shown (`asOf`, never read from the clock): on the fact's own day it may say "today" and "on this day" and keeps the year; on any other day, and with no `asOf`, it says the full date at the precision the record holds.
 
@@ -501,8 +501,10 @@ The root export provides `isDate`, `monthDayOf`, `selectRecords`, `historyOnDate
 | `@johnmorrisdotca/meigen-sports/quotes` | Bundled quotation records |
 | `@johnmorrisdotca/meigen-sports/history` | Bundled dated history records (the starter) |
 | `@johnmorrisdotca/meigen-sports/offline` | `offline`, the best three to eight facts for every calendar day, and `OFFLINE_BUILD`, the build they were chosen from |
-| `@johnmorrisdotca/meigen-sports/load` | `loadShard`, `loadDay`, `loadSport`, `loadEntity`, the facts loaders (`loadFactDay`, `loadCountry`, `queryFacts`, `queryFactIds`, `loadFactsById`, `findPeopleByName`, `loadVocabulary`, `loadTeamPicker`) and loader types |
+| `@johnmorrisdotca/meigen-sports/load` | History starter loaders (`loadShard`, `loadDay`, `loadSport`, `loadEntity`), full-feed loaders and indexes, and loader types. See [choosing a feed](./docs/guides/picking-facts.md#choosing-a-feed). |
 | `@johnmorrisdotca/meigen-sports/categories` | `HISTORY_TYPES` and its evidence/readiness descriptions |
+| `@johnmorrisdotca/meigen-sports/catalogue.json` | Counts, coverage and gaps, typed as `Catalogue` |
+| `@johnmorrisdotca/meigen-sports/package.json` | Package metadata |
 | `@johnmorrisdotca/meigen-sports/styles.css` | Optional rules for a `calendarIcon` SVG (`.meigen-cal`) and the four fact layouts |
 
 The shapes of a record (`MeigenRecord`, `OnThisDayRecord`, `PersonRef`, `TeamRef`) and the 46 history tags are in [docs/record-schema.md](./docs/record-schema.md) and [docs/categories.md](./docs/categories.md): one fact is stored once and may carry several tags, and an entity label is never an identity key.
@@ -523,9 +525,7 @@ If your pages need the words and facts to read exactly as they do today, pin an 
 
 ## Limits
 
-The current feed is sparse: 224 calendar month-days have no history facts. Source coverage and eligible dates are recorded in [data-sources/coverage.json](./data-sources/coverage.json). The collection contains historical book excerpts, Wikiquote sports quotations (CC BY-SA 4.0), 88 published Wikidata event facts and 964 openfootball World Cup match results. It makes no comprehensive player, franchise or world-record claims.
-
-What the current API does not yet expose (the record progression, all source evidence, automatic population from the sports database) is in [docs/coverage.md](./docs/coverage.md).
+The 1,052-row history starter leaves 224 calendar days empty. Its exact coverage is in [data-sources/coverage.json](./data-sources/coverage.json). The full on-this-day feed covers all 366 days, with uneven coverage by sport, league and year. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) shows those gaps. The [history model](./docs/history-model.md) describes the evidence needed for player timelines and record progression.
 
 ## Theming
 
@@ -537,22 +537,21 @@ Quotations are in a `blockquote`. Each record's source is a real link with its l
 
 ## Browser and runtime support
 
-Any current browser, and Node 22 or later; also Deno, Bun, a worker and an edge function. Static loading takes the caller's `fetch`. [docs/status.md](./docs/status.md) has the CI matrix.
+Any current browser, and Node 22 or later; also Deno, Bun, a worker and an edge function. Static loading takes the caller's `fetch`. The [CI workflow](./.github/workflows/ci.yml) lists the tested Node versions and platforms.
 
 ## Languages
 
-The package data and source quotations are in English. The demo and data/history documentation are available in English and Japanese; the public library labels and historical text remain in their source language.
+Quotations keep their original English text. The demo, the guides, calendar labels and sentence templates are available in English and Japanese. Source titles and record citations retain their original wording.
 
 ## Roadmap
 
-- Complete raw archive backup, review and curated static-feed publication.
-- Expand history coverage from evidence-backed sources and validated database extracts.
-- Finish review of the demo, then complete package, README and browser checks.
-- Add a versioned schema before publishing richer player or record-progression fields.
+- Expand coverage using reviewed, archived sources with evidence for the exact dates.
+- Fill eligible high-priority gaps listed in [golden facts](./docs/golden-facts.md) and the [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html).
+- Version the schema before publishing richer player timelines or record progression.
 
 ## Architecture
 
-The package keeps TypeScript code, bundled JSON and source material apart; raw source bytes live in the permanent archive, and curation and public release are still pending. [docs/data-pipeline.md](./docs/data-pipeline.md) has the whole account.
+The package keeps TypeScript code, bundled data and original source material apart. Readers use the bundled data or GitHub Pages' versioned static files. [Data pipeline](./docs/data-pipeline.md) describes the archive and review steps.
 
 ## The name
 

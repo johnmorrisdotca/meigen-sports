@@ -36,9 +36,16 @@ console.log(famous.length, hockey.length, mixed.length);
 
 順位をつける前に、`filters` (競技・リーグ・チーム・人物・国など) で候補を絞ります。その日の全体では下の方にある事実 (たとえば CFL の伝説) も、CFL だけの選びでは先頭に来ます。その日の上位だけを取ってから絞ってはいけません。複数のリーグでプレーした人 (ゴーディ・ハウは NHL と WHA) は、そのどれにも入ります。
 
-## Pages のフィードから
+## フィードを選ぶ
 
-その日のフィード (`days/MM-DD.json`) には、その日の上位16件しか入っていないので、絞り込みには使えません。[loadFactPicks](api:loadFactPicks) は、リーグまたは大きな競技の、その日の上位24件を、絞り込み・順位づけ済みで読み込みます。それを `pickFacts` に渡します。
+`@johnmorrisdotca/meigen-sports/load` の関数で、2つのデータを読み込めます。
+
+| データ | 読み込み関数 |
+|---|---|
+| 入門用の履歴（`MeigenRecord`） | 日付は [loadDay](api:loadDay)、競技は [loadSport](api:loadSport)、固定 ID は [loadEntity](api:loadEntity)、ファイル名が分かっている場合は [loadShard](api:loadShard) |
+| 全件の「過去の今日」（`OnThisDayRecord`） | 日ごとの上位は [loadFactDay](api:loadFactDay)、人物と出来事の日別一覧は [loadFactPeopleDay](api:loadFactPeopleDay) と [loadFactEventsDay](api:loadFactEventsDay)、リーグ・競技の日別上位は [loadFactPicks](api:loadFactPicks)、複数の条件は [queryFacts](api:queryFacts) |
+
+全件フィードの日別ファイル（`facts/days/MM-DD.json`）には上位16件まで入っています。[loadFactPicks](api:loadFactPicks) は、リーグや収録件数の多い競技の日別上位を24件まで読み込みます。その結果を `pickFacts` に渡します。
 
 ```ts no-run
 import { pickFacts } from "@johnmorrisdotca/meigen-sports";
@@ -49,7 +56,7 @@ const best = await loadFactPicks({ league: "cfl" }, "07-29", options);
 console.log(pickFacts(best, { n: 3 }).map((fact) => fact.text));
 ```
 
-事実が1,500件に満たない競技には、専用の一覧がありません。その日のフィードを読んで絞り込んでください。
+事実が1,500件未満の競技は、`{ sport, day }` を [queryFacts](api:queryFacts) に渡して全件の索引を検索します。読み込む ID を選びたいときは [queryFactIds](api:queryFactIds) で取得し、[loadFactsById](api:loadFactsById) に渡します。
 
 ## デモと埋め込みページ
 

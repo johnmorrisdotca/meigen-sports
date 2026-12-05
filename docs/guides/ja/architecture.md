@@ -10,13 +10,13 @@ description: コード、パッケージ同梱のデータ、公開フィード�
 ## 3つに分けて置く
 
 ```text
-src/            the code: pure functions, typed, no data of their own
-src/data/       what ships in the package: 1,525 offline facts, 30 quotations, a history starter
-data/v1/<v>/    what is published on GitHub Pages: 126,810 facts in static JSON, with a catalogue
+src/            型付きの純粋関数
+src/data/       パッケージに同梱するオフラインの事実2,369件、引用30件、入門用の履歴
+data/v1/<v>/    GitHub Pages で公開する126,810件の静的 JSON と収録一覧
 ```
 
 - **コード**（`src/`）はレコードを読み、レコードか文字列を返します。`fetch` を渡さない限り、ファイルは読まず、ネットワークにも接続しません。
-- **パッケージのデータ**（`src/data/`）はあえて小さくしてあり、パックして約 1 MB です。`offline` エントリーポイントは、366日それぞれについて、重要度と知名度で選んだ上位3〜5件の事実を収めています。種類、競技、人物、クラブが偏らないようにしてあります。
+- **パッケージのデータ**（`src/data/`）は、パックして約 1 MB です。`offline` には、366日それぞれについて、重要度と知名度で選んだ事実が入っています。種類、競技、人物、クラブが偏らないようにしてあります。
 - **フィード**（`data/v1/<version>/`）はすべての事実を収め、日、競技、エンティティごとのシャードに分かれています。`load*` 関数が検証してから読み込みます。サイトは、読み込めるときはフィードを使い、読み込めないときは offline のセットに切り替え、そのことも表示します。
 
 1回のビルドが両方を作ります。`node scripts/check-build.ts` は、パッケージと GitHub Pages のサイトが同じビルドでないとき、リリースを失敗させます。パッケージのバージョン、データのフォルダ、事実のマニフェストの SHA-256 を比べます。
