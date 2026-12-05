@@ -14,7 +14,7 @@ A person's birth or death on January 1 is allowed in the list only when Wikidata
 
 The full feed includes Riggs against Court on May 13, 1973, under the generic label “Battle of the Sexes”. The golden check uses the event's Wikidata ID (Q1187909) and exact date. King against Riggs at the Houston Astrodome on September 20, 1973, remains a separate gap. [International Tennis Hall of Fame profile confirming both dates](https://www.tennisfame.com/hall-of-famers/inductees/bobby-riggs/)
 
-The builder (`pipeline/golden/build_golden.py`) checks dates, names and winners against Wikidata (CC0) and English Wikipedia (CC BY-SA 4.0). Each entry names its source and how it was checked. The seed (`pipeline/golden/seed.json`) identifies the people and events to cover. Run the builder by hand when the list changes. It makes one request at a time to the documented APIs.
+Every date, name and winner in the list was fetched from Wikidata (CC0) or read from the infobox of the English Wikipedia article (CC BY-SA 4.0) by `pipeline/golden/build_golden.py`, and a value Wikidata and Wikipedia disagree on stops the build. Each entry names its source and how it was checked. The seed, `pipeline/golden/seed.json`, only says who and what to cover. Run the builder by hand when the list changes; it makes one polite request at a time to the documented APIs.
 
 `pipeline/golden/check_finals.py` does the same for every World Series and NBA Finals the extract holds (201 seasons) and writes `pipeline/golden/finals-check.json`; the converter says a game "won the title" only when its date agrees with it.
 

@@ -4,11 +4,10 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
-- Golden facts: require the published May 1973 Riggs–Court match. Keep the September King–Riggs match on the gap list with its separate date and source.
-- Source guide: document the openly licensed inputs for MLB batting feats and NFL passing games.
-
 ## [1.0.1] - 2026-12-06
 
+- Golden facts: require the published May 1973 Riggs–Court match. Keep the September King–Riggs match on the gap list with its separate date and source.
+- Source guide: document the openly licensed inputs for MLB batting feats and NFL passing games.
 - Docs and checks: distinguish the history starter from the daily facts feeds, update source and release references, and run JavaScript examples in nested guides.
 - Demo and coverage: choose a catalogue topic and switch between its chart and data table. The coverage notes include the seven Wikidata events tagged as draft selections and the 397 retired-number facts.
 - Builder and embeds: preserve birth and death groups, open the first populated group, handle leap day and invalid dates, and show the controls in English or Japanese.
