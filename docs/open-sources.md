@@ -22,6 +22,11 @@ UFC official stats are not an open dataset (**skip**). Boxing, MMA, golf majors,
 
 WNBA.com, NWSL, PWHL official sites: not open datasets (**skip**). Wikidata: league and competition membership plus sport (WNBA, NWSL, PWHL, Women’s World Cup). People are never selected by sex (P21); the older `fetch_wikidata_open.py`, which did, is retired. Women’s World Cup matches already sit in `extract_soccer_on_day` from openfootball (CC0).
 
+## MLB batting feats and NFL passing games
+
+- Retrosheet’s per-game batting file (`batting.csv`) gives hits, doubles, triples and home runs by game and player ID. The game file (`gameinfo.csv`) supplies the date. These files can support cycles and games with at least three home runs. Retrosheet flags discrepancies with official statistics and supplies bounds for uncertain values. Keep the Retrosheet notice and archive both files before rebuilding. [Download terms](https://www.retrosheet.org/downloads/csvdownloads.html) · [Field reference](https://www.retrosheet.org/downloads/csvcontents.html)
+- The nflverse weekly player statistics give passing yards and a stable player ID. The schedule gives the game date. Match a stats row to one schedule game by season, week, team and opponent before counting a 400-yard passing game. Archive the matching releases with their attribution. [Licence](https://github.com/nflverse#licensing) · [Player statistics](https://nflreadr.nflverse.com/articles/dictionary_player_stats.html) · [Schedule](https://nflreadr.nflverse.com/articles/dictionary_schedules.html)
+
 ## Quotations
 
 English Wikiquote sports pages are CC BY-SA 4.0. Fetch the official API, pin title + revision + URL, sports-related lines only. See [famous-quotes.md](famous-quotes.md). Kaggle datasets: read the stated licence before download; unknown licence or Goodreads/BrainyQuote scrapes are checklists, not ingest. quotes.toscrape.com is a GoodReads tutorial scrape: checklist only.

@@ -31,8 +31,12 @@ class BuildGoldenTests(unittest.TestCase):
 
     def test_the_battle_of_the_sexes_is_two_dated_matches(self):
         golden = json.loads((HERE.parent.parent / "test/golden/golden-facts.json").read_text(encoding="utf-8"))
-        dates = {e["id"]: e["date"] for e in golden["gaps"] if e["id"].startswith("gap-battle-sexes")}
-        self.assertEqual(dates, {"gap-battle-sexes": "1973-09-20", "gap-battle-sexes-court": "1973-05-13"})
+        may = next(e for e in golden["must"] if e["id"] == "gap-battle-sexes-court")
+        september = next(e for e in golden["gaps"] if e["id"] == "gap-battle-sexes")
+        self.assertEqual(may["date"], "1973-05-13")
+        self.assertEqual(may["match"], {"category": "sport-event", "qid": "Q1187909"})
+        self.assertEqual(september["date"], "1973-09-20")
+        self.assertIsNone(september["source"]["wikidata"])
 
 
 if __name__ == "__main__":

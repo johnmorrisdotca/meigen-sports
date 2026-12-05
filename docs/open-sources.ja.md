@@ -18,6 +18,11 @@ UFC の公式統計は公開データセットではありません。ボクシ�
 
 WNBA、NWSL、PWHL の公式サイトは公開データセットではありません。Wikidata の競技と大会の所属（WNBA、NWSL、PWHL、女子ワールドカップ）で取ります。性別では選びません。女子ワールドカップの試合は openfootball（CC0）の抽出にすでにあります。
 
+## MLB の打撃記録と NFL のパス記録
+
+- Retrosheet の試合別打撃データ（`batting.csv`）には、試合と選手の ID ごとに安打、二塁打、三塁打、本塁打があり、試合データ（`gameinfo.csv`）には開催日があります。サイクル安打と1試合3本塁打以上の確認に使えます。Retrosheet は集計値、公式記録との相違、不確かな値の範囲を区別しています。再生成の前に、Retrosheet の利用表示を残して両方のファイルを保存します。[ダウンロード条件](https://www.retrosheet.org/downloads/csvdownloads.html) · [項目の説明](https://www.retrosheet.org/downloads/csvcontents.html)
+- nflverse の週別選手データにはパス獲得ヤードと選手 ID があり、日程データには開催日があります。1試合400パスヤード以上の記録を数える前に、シーズン、週、所属チーム、対戦相手で日程上の1試合に照合します。対応する版を出典表示とともに保存します。[ライセンス](https://github.com/nflverse#licensing) · [選手データ](https://nflreadr.nflverse.com/articles/dictionary_player_stats.html) · [日程データ](https://nflreadr.nflverse.com/articles/dictionary_schedules.html)
+
 ## 引用
 
 英語 Wikiquote のスポーツページは CC BY-SA 4.0 です。公式 API で取得し、題名・版・URL を残し、スポーツに関する行だけを入れます。[有名な引用](famous-quotes.ja.md) を見てください。Kaggle はダウンロード前に記載のライセンスを読みます。不明なライセンスや Goodreads / BrainyQuote の収集物は照合だけです。quotes.toscrape.com は GoodReads の教材用収集で、照合だけです。

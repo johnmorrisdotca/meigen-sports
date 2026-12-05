@@ -931,6 +931,16 @@
   ],
   "events": [
     {
+      "id": "gap-battle-sexes-court",
+      "kind": "event",
+      "sport": "tennis",
+      "qid": "Q1187909",
+      "wikipedia": "Battle of the Sexes (tennis)",
+      "label": "Battle of the Sexes I (Riggs v Court)",
+      "date": "1973-05-13",
+      "fame": "icon"
+    },
+    {
       "id": "mlb-1903",
       "kind": "final",
       "sport": "baseball",
@@ -1673,22 +1683,13 @@
       },
       {
         "id": "gap-battle-sexes",
-        "kind": "final",
+        "kind": "event",
         "sport": "tennis",
+        "qid": null,
         "wikipedia": "Battle of the Sexes (tennis)",
         "label": "Battle of the Sexes II (King v Riggs)",
         "needle": "September 20, 1973",
         "date": "1973-09-20",
-        "women": true
-      },
-      {
-        "id": "gap-battle-sexes-court",
-        "kind": "final",
-        "sport": "tennis",
-        "wikipedia": "Battle of the Sexes (tennis)",
-        "label": "Battle of the Sexes I (Riggs v Court)",
-        "needle": "May 13, 1973",
-        "date": "1973-05-13",
         "women": true
       },
       {

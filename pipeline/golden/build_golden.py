@@ -331,6 +331,23 @@ def main() -> int:
     person_entries(gap_people, gaps, True)
 
     for e in seed["events"]:
+        if e["kind"] == "event":
+            ent = ents.get(e["qid"], {})
+            when, precision = claim_time(ent, "P585")
+            if when != e["date"] or (precision or 0) < 11:
+                problems.append(f"{e['label']}: expected {e['date']} at day precision in Wikidata P585, got {when}")
+                continue
+            text = wiki_text(e["wikipedia"], False)
+            if not (mentions(text, when) or mentions_loose(text, when)):
+                problems.append(f"{e['wikipedia']}: the article does not state {when}")
+                continue
+            must.append({
+                "id": e["id"], "kind": "event", "sport": e["sport"], "league": None, "fame": e["fame"],
+                "label": e["label"], "date": when, "era": era_of(int(when[:4])),
+                "match": {"category": "sport-event", "qid": e["qid"]},
+                "source": {"wikidata": e["qid"], "property": "P585", "wikipedia": e["wikipedia"], "verifiedBy": "wikidata + wikipedia article", "checkedOn": checked},
+            })
+            continue
         if "qid" in e:  # venue
             ent = ents.get(e["qid"], {})
             when = None
@@ -389,7 +406,7 @@ def main() -> int:
         must.append(entry)
 
     for e in seed["gaps"]["events"]:
-        qid = title_qid.get(e["wikipedia"])
+        qid = e.get("qid", title_qid.get(e["wikipedia"]))
         ent = ents.get(qid, {}) if qid else {}
         text = wiki_text(e["wikipedia"], False)
         if e.get("needle"):

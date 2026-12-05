@@ -4,6 +4,9 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Golden facts: require the published May 1973 Riggs–Court match. Keep the September King–Riggs match on the gap list with its separate date and source.
+- Source guide: document the openly licensed inputs for MLB batting feats and NFL passing games.
+
 ## [1.0.1] - 2026-12-06
 
 - Docs and checks: distinguish the history starter from the daily facts feeds, update source and release references, and run JavaScript examples in nested guides.

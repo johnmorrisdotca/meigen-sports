@@ -6842,6 +6842,27 @@
     "verifiedBy": "wikidata dump 2026-10-12 (CC0): day-precision Gregorian date",
     "checkedOn": "2026-10-20"
    }
+  },
+  {
+   "id": "gap-battle-sexes-court",
+   "kind": "event",
+   "sport": "tennis",
+   "league": null,
+   "fame": "icon",
+   "label": "Battle of the Sexes I (Riggs v Court)",
+   "date": "1973-05-13",
+   "era": "1970-",
+   "match": {
+    "category": "sport-event",
+    "qid": "Q1187909"
+   },
+   "source": {
+    "wikidata": "Q1187909",
+    "property": "P585",
+    "wikipedia": "Battle of the Sexes (tennis)",
+    "verifiedBy": "wikidata + wikipedia article",
+    "checkedOn": "2026-12-06"
+   }
   }
  ],
  "gaps": [
@@ -7539,27 +7560,8 @@
    }
   },
   {
-   "id": "gap-battle-sexes-court",
-   "kind": "final",
-   "sport": "tennis",
-   "league": null,
-   "fame": "icon",
-   "label": "Battle of the Sexes I (Riggs v Court)",
-   "date": "1973-05-13",
-   "era": "1970-",
-   "women": true,
-   "para": false,
-   "reason": "its sport or event is not in the dataset yet",
-   "source": {
-    "wikidata": "Q1187909",
-    "wikipedia": "Battle of the Sexes (tennis)",
-    "verifiedBy": "wikipedia article",
-    "checkedOn": "2026-10-20"
-   }
-  },
-  {
    "id": "gap-battle-sexes",
-   "kind": "final",
+   "kind": "event",
    "sport": "tennis",
    "league": null,
    "fame": "icon",
@@ -7570,10 +7572,10 @@
    "para": false,
    "reason": "its sport or event is not in the dataset yet",
    "source": {
-    "wikidata": "Q1187909",
+    "wikidata": null,
     "wikipedia": "Battle of the Sexes (tennis)",
     "verifiedBy": "wikipedia article",
-    "checkedOn": "2026-10-20"
+    "checkedOn": "2026-12-06"
    }
   }
  ]
