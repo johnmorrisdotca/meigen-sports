@@ -15,7 +15,7 @@ const work = join(root, ".readme-examples");
 rmSync(work, { recursive: true, force: true });
 mkdirSync(work, { recursive: true });
 
-const pages = [["README.md", readFileSync(join(root, "README.md"), "utf8")]];
+const pages: [file: string, text: string][] = [["README.md", readFileSync(join(root, "README.md"), "utf8")]];
 for (const entry of readdirSync(join(root, "docs"), { recursive: true, withFileTypes: true })) {
   if (!entry.isFile() || !entry.name.endsWith(".md")) continue;
   const file = join(entry.parentPath, entry.name);
@@ -69,7 +69,7 @@ console.log(`${ran} examples run, ${failed} failed`);
 
 // Every runtime export of the package root is in the README. The API site checks all typed entries.
 const readme = pages[0][1];
-const lib = await import(new URL("../dist/index.js", import.meta.url).href);
+const lib: typeof import("../src/index.ts") = await import(new URL("../dist/index.js", import.meta.url).href);
 const missing = Object.keys(lib).filter((name) => !readme.includes(`\`${name}`) && !new RegExp(`\\b${name}\\b`).test(readme));
 if (missing.length > 0) {
   failed++;
@@ -77,7 +77,7 @@ if (missing.length > 0) {
 } else console.log(`ok   the README names every export (${Object.keys(lib).length})`);
 
 // Every picture the README and the docs name is in docs/images (`pnpm images` makes them all).
-const pictures = new Set();
+const pictures = new Set<string>();
 for (const [file, text] of pages) {
   for (const m of text.matchAll(/(?:docs\/images\/|\.\/images\/|\(images\/)([\w.-]+\.(?:png|jpe?g|webp|gif|svg))/g)) pictures.add(`${file}: ${m[1]}`);
 }
