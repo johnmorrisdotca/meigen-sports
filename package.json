@@ -111,7 +111,7 @@
     "docs:check": "pnpm build && kazoku-docs-site check",
     "size": "kazoku-docs-site size",
     "check:standard": "node scripts/check-standard.mjs",
-    "check:lines": "node scripts/check-max-lines.mjs",
+    "check:lines": "node scripts/check-max-lines.ts",
     "prepublishOnly": "pnpm check",
     "family:readme": "kazoku-family-readme",
     "data": "node scripts/data.ts",
