@@ -104,7 +104,7 @@
     "check": "pnpm shards && pnpm lint && pnpm typecheck && pnpm check:lines && pnpm test && pnpm build && node scripts/check-package.ts",
     "test:package": "pnpm build && node scripts/check-package.ts",
     "test:golden": "node scripts/check-golden.ts",
-    "test:readme": "pnpm build && node scripts/check-readme-examples.mjs",
+    "test:readme": "pnpm build && node scripts/check-readme-examples.ts",
     "test:demo": "pnpm site && kazoku-docs-site build && playwright test",
     "test:usage": "pnpm site && node scripts/check-usage.ts",
     "docs:site": "pnpm build && kazoku-docs-site build",

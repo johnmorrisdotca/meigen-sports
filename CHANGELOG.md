@@ -5,6 +5,7 @@ Changes to the package are recorded here. Dates use ISO 8601.
 ## [Unreleased]
 
 - Demo pages have a shared header and credits link, and use kazoku-ui 1.3.0 for the family stylesheet and docs generator.
+- The line-count and README example checks now run as TypeScript with Node's built-in type stripping.
 
 ## [1.0.1] - 2026-12-06
 
@@ -24,7 +25,7 @@ This is the first stable version. From here the package follows semantic version
 - Test only (MODULES-382): `e2e/marks.demo.ts` pins the day (3 November 2026, with the browser clock) for the check that the card's switches are in the first screen. The card grows with the day's facts (4 November's are longer, which put the switches at y=810 on a 390 x 844 phone), so the check failed on that day alone. What it checks is unchanged.
 - The demo's builder (`builder.html`): its code section is kazoku-ui's `<kazoku-embed-panel>` (kazoku-ui ^0.15.1; MODULES-368). Nothing it had is gone, and a test counts it: the layout, calendar page and language rows and the month, day and facts fields, the two tabs Module and Frame (the same module code as before; the frame now in the family's iframe form, at 320, 420 or 520 wide, 420 by 360 as before), Copy (now "Copy code") and the four links. Added by the panel: HTML (from jsDelivr), React, Vue, Angular and Svelte tabs, the embed page as the picture beside the code, Open the embed page, Read the docs and the credit line. The code is written by `demo/embed-code.ts`, and `test/embed-code.test.ts` runs the call of every way against the package. No change to the package. `scripts/check-standard.mjs` is kazoku-ui 0.15's (the `embed-panel` item).
 - The demo's header takes `@johnmorrisdotca/kazoku-ui` ^0.12 (a dev dependency, used by the demo only): the language picker and theme switch, with the zoom slider and Centre button of 0.11 and 0.12 not used here (no turnable view). Nothing in the package changes.
-- Source files over 500 lines are being split by what they do (the sentence renderer first), with the same exports and no change to the package. `pnpm check` now runs `scripts/check-max-lines.mjs`, which fails a file over 500 lines and lists the ones not yet split.
+- Source files over 500 lines are being split by what they do (the sentence renderer first), with the same exports and no change to the package. `pnpm check` now runs `pnpm check:lines`, which fails a file over 500 lines and lists the ones not yet split.
 
 ## [0.27.0] - 2026-11-03
 
