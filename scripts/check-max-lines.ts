@@ -1,6 +1,6 @@
 // Fails when a hand-written source file has more than 500 lines.
 //
-//   node scripts/check-max-lines.mjs
+//   node scripts/check-max-lines.ts
 //
 // Counts every line of each tracked file (blank lines and comments included), so a long file is split by what it does
 // rather than squeezed. Not counted: generated and vendored files, data tables (`*.data.*`), and the lock file.
@@ -23,7 +23,7 @@ const NOT_COUNTED = [
   /^scripts\/family-template\.mjs$/,
 ];
 // File path -> its line count when it was listed. Why each is listed is in the board ticket named beside it.
-const KNOWN_OVER = {
+const KNOWN_OVER: Partial<Record<string, number>> = {
   // Family files, copied from johnmorrisdotca/.github; split there and synced (MODULES-276, MODULES-277, MODULES-325).
   "scripts/docs-site.mjs": 1577,
   "src/family-backgrounds.ts": 554,
@@ -55,7 +55,7 @@ for (const file of files) {
 for (const file of Object.keys(KNOWN_OVER)) if (!files.includes(file)) listedAndFixed.push(file);
 
 if (listedAndFixed.length) {
-  console.error(`Take off KNOWN_OVER in scripts/check-max-lines.mjs (no longer over the limit): ${listedAndFixed.join(", ")}`);
+  console.error(`Take off KNOWN_OVER in scripts/check-max-lines.ts (no longer over the limit): ${listedAndFixed.join(", ")}`);
   process.exit(1);
 }
 if (problems.length) {
