@@ -19,13 +19,10 @@ const NOT_COUNTED = [
   /(^|\/)__snapshots__\//,
   // Written by scripts/data.ts and scripts/offline.ts: the generators are the place to fix their size.
   /^src\/data\/(history|offline|quotes)\.ts$/,
-  // The family's shared copy, identical in every package, so it is not split here.
-  /^scripts\/family-template\.mjs$/,
 ];
 // File path -> its line count when it was listed. Why each is listed is in the board ticket named beside it.
 const KNOWN_OVER = {
   // Family files, copied from johnmorrisdotca/.github; split there and synced (MODULES-276, MODULES-277, MODULES-325).
-  "scripts/docs-site.mjs": 1577,
   "src/family-backgrounds.ts": 554,
   // Changed by another session today (MODULES-318 to MODULES-321).
   "src/facts.ts": 613,

@@ -73,8 +73,11 @@ test("each drawing is named once, and the switches match the buttons", async ({ 
 test("the header's language picker and theme switch answer, and keep their choice in the address", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  const menu = page.locator("header kazoku-menu.fam-menu button.opener");
+  await menu.click();
   await page.locator('kazoku-language-picker [data-v="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+  await expect(page.locator("kazoku-page-header")).toContainText("スポーツの引用と過去の今日の出来事");
   await expect(page.locator("#unreviewed")).toBeVisible();
   await expect(page).toHaveURL(/lang=ja/);
   await page.locator('kazoku-theme-switch [data-v="dark"]').click();
@@ -83,6 +86,7 @@ test("the header's language picker and theme switch answer, and keep their choic
   await page.goto(page.url());
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await menu.click();
   await page.locator('kazoku-language-picker [data-v="en"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator("#unreviewed")).toBeHidden();

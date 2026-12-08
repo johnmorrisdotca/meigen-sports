@@ -6,6 +6,11 @@ const PACKAGE = "@johnmorrisdotca/meigen-sports";
 const SITE = "https://johnmorrisdotca.github.io/meigen-sports/";
 const cdn = (): string => `https://cdn.jsdelivr.net/npm/${PACKAGE}@${typeof __MEIGEN_VERSION__ === "string" ? __MEIGEN_VERSION__ : "latest"}`;
 
+export const EMBED_PAGE = {
+  en: { name: "Meigen Sports", what: "Sports history card", description: "Show a day in sports history in an embeddable calendar card." },
+  ja: { name: "名言 Meigen Sports", what: "スポーツの歴史カード", description: "スポーツの歴史を日付ごとに表示する埋め込み用のカレンダーカードです。" },
+};
+
 /** What the builder's rows chose. */
 export interface Card {
   key: string;

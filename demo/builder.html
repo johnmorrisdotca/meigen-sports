@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Meigen Sports: build a card and copy the code</title>
-  <meta name="description" content="Choose the day, the calendar page, the layout, the language and how many facts, see the card, and copy the code that puts it in a page: a module, a frame or the card's HTML." />
+  <!--frame:head-->
   <link rel="stylesheet" href="styles.css" />
   <style>
     :root { color-scheme: light dark; --bg: #f6f4ee; --ink: #1b2a24; --muted: #4a5a53; --card: #fff; --line: #b9b3a3; --accent: #2f5d4a; --tab: #1b2a24; --tab-ink: #fff; }
@@ -30,11 +29,13 @@
     .fields input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; min-height: 48px; width: 100%; }
     .stage { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; min-height: 240px; overflow-x: auto; }
     .stage .meigen-calendar .meigen-cal svg { width: 6rem; }
-    kazoku-embed-panel { margin-top: 12px; --kazoku-ink: var(--ink); --kazoku-surface: var(--card); --kazoku-line: var(--line); --kazoku-accent: var(--accent); --kazoku-preview-width: 300px; }
+    kazoku-page-header, kazoku-page-credits, kazoku-embed-panel { --kazoku-ink: var(--ink); --kazoku-surface: var(--card); --kazoku-line: var(--line); --kazoku-accent: var(--accent); }
+    kazoku-embed-panel { margin-top: 12px; --kazoku-preview-width: 300px; }
   </style>
 </head>
 <body>
   <main>
+    <!--frame:header-->
     <p><a href="./" data-copy="demo">← The demo</a></p>
     <h1 data-copy="heading">Build a card, copy the code</h1>
     <p class="lede" data-copy="lede"></p>
@@ -46,7 +47,9 @@
         <p class="note" style="margin-top:12px"><a id="builder-start" data-copy="gettingStarted">Getting started</a> · <a id="builder-architecture" data-copy="architecture">Architecture</a> · <a id="builder-embed" href="./embed.html" data-copy="embed">The embed page</a> · <a id="builder-catalogue" href="./catalogue.html" data-copy="catalogue">What is inside</a></p>
       </div>
     </div>
+    <!--frame:credits-->
   </main>
+  <script type="module" src="kazoku-parts.js"></script>
   <script type="module" src="builder.js"></script>
 </body>
 </html>
