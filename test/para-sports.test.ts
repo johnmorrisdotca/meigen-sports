@@ -6,7 +6,7 @@ import { CLASS_CODE, HEALTH, PARA, isParaSport, paraWords } from "../scripts/par
 import { WORDS as PAGE_WORDS } from "../scripts/page.ts";
 
 /**
- * Para sports (John, 2026-11-02): wheelchair sports, goalball, boccia, the Paralympic Games and the rest of `data-sources/para-sports.json`, as births, deaths and
+ * Para sports (decided 2026-11-02): wheelchair sports, goalball, boccia, the Paralympic Games and the rest of `data-sources/para-sports.json`, as births, deaths and
  * events from the Wikidata dump (CC0). The sport may be named; nothing else about the body is stored: no class code, no impairment, no health word.
  */
 const root = "data/v1/0.1.0/facts";
@@ -79,7 +79,7 @@ test("the fame rule: the listed, the medallists, the deceased with an article, f
   for (const r of living) assert.ok((r.sitelinks ?? 0) >= 1, `${r.recordId}: a living person has an article`);
   const byQid = new Map(people.map((r) => [r.person?.qid, r]));
   const vergeer = byQid.get("Q259606");
-  assert.ok(vergeer, "Esther Vergeer (on John's priority list) is published");
+  assert.ok(vergeer, "Esther Vergeer (on the priority list) is published");
   assert.equal(vergeer.eventDate, "1981-07-18");
   assert.equal(vergeer.sport, "wheelchair-tennis");
   assert.match(vergeer.text ?? "", /^Esther Vergeer, .*wheelchair tennis player, was born on July 18, 1981\.$/);

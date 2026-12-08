@@ -28,7 +28,7 @@ python3 pipeline/manual.py ds1-load --raw-root "$MEIGEN_RAW_DIR"
 
 このコマンドは初期状態ではドライランです。原資料99ファイルを確認し、接続や書き込みを行わずに予定 SQL を作成します。認可済みの DS1 接続情報は `MEIGEN_DS1_*` 環境変数で渡します。認証情報をファイルに保存したり、表示したりしません。
 
-John が認可済み接続と承認済み Dropbox 保存先を指定した後、バックアップと追加保存を行うコマンドは次のとおりです。
+認可済み接続と承認済み Dropbox 保存先を指定した後、バックアップと追加保存を行うコマンドは次のとおりです。
 
 ```sh
 python3 pipeline/manual.py ds1-load --raw-root "$MEIGEN_RAW_DIR" --backup-root "$MEIGEN_BACKUP_DIR" --apply
@@ -96,7 +96,7 @@ python3 -I pipeline/coverage_events.py
 
 ## 7. パラ競技（同じダンプから）
 
-2026-11-02 の John の決定で、車いす競技、ゴールボール、ボッチャ、ほかのパラ競技、パラリンピック大会は、競技の名前だけで載せます。`pipeline/wikidata_dump_para.py` が、これまでと同じ絞り込み済みのファイルと `data-sources/para-sports.json`（競技の一覧。Wikidata の項目で指定）を読み、`extract_wikidata_dump_para.json` を書きます。`convert_extract.py` が、人と出来事をほかと同じように加えます（`facts/manifest.json` の `sources.wikidataDumpPara`）。国と Wikipedia の題名のために `wikidata_links.py` も新しい抽出を読むので、抽出のあと、`pnpm data:facts` の前に実行します。
+2026-11-02 の決定で、車いす競技、ゴールボール、ボッチャ、ほかのパラ競技、パラリンピック大会は、競技の名前だけで載せます。`pipeline/wikidata_dump_para.py` が、これまでと同じ絞り込み済みのファイルと `data-sources/para-sports.json`（競技の一覧。Wikidata の項目で指定）を読み、`extract_wikidata_dump_para.json` を書きます。`convert_extract.py` が、人と出来事をほかと同じように加えます（`facts/manifest.json` の `sources.wikidataDumpPara`）。国と Wikipedia の題名のために `wikidata_links.py` も新しい抽出を読むので、抽出のあと、`pnpm data:facts` の前に実行します。
 
 ```sh
 python3 -I pipeline/wikidata_dump_para.py --report

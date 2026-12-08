@@ -14,7 +14,7 @@ Public feeds still drop `nhl_api` and “Owned by SPX”. Allowed licences: CC0,
 
 **Count** is extract-on-disk rows that can evidence the tag (2026-10-16 join at `1f8f0d7`), not the public shard size after licence and richness filters. `0` means no extract yet. Drafts are `0` because the previous SQL timed out; the page-first query is fixed and waiting on DS1.
 
-## John’s priorities
+## Priorities
 
 | Tag | Why it is first | DS1 now | Extractor |
 | --- | --- | --- | --- |

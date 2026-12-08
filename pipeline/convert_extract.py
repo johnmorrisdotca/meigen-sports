@@ -766,7 +766,7 @@ def write_shard(rel: str, records: list[dict], files: dict, allow_empty: bool = 
 
 
 def load_first_list_qids() -> set[str]:
-    """The 999 people of John's first list (`priority` 1 in data-sources/priority-people.csv), whose rows are kept even when DS1 holds no club or league for them."""
+    """The 999 people of the first list (`priority` 1 in data-sources/priority-people.csv), whose rows are kept even when DS1 holds no club or league for them."""
     path = ROOT / "data-sources/priority-people.csv"
     if not path.exists():
         return set()
@@ -1037,7 +1037,7 @@ def priority_rows(taken: dict[tuple[str, str, str], str]) -> list[dict]:
     as converter rows. The file's own sentences are not used: the library words every fact. What it adds is people DS1 has no club season for
     (boxing, tennis, athletics, wrestling, golf, soccer, cricket and the rest) and fame (sitelinks, a Wikidata description, a Hall of Fame year).
 
-    Left out: a fact the extract already holds (same person, kind and day: the DS1 row keeps its clubs), a para or deaflympic sport (John's rule),
+    Left out: a fact the extract already holds (same person, kind and day: the DS1 row keeps its clubs), a para or deaflympic sport (the rule),
     a sport that is not one (stunts, entertainment), a person with nothing sayable beyond name and year, and a birth or death on 1 January that
     English Wikipedia's lead does not state in words (Wikidata alone cannot tell a real 1 January from a year-only date written as one)."""
     path = ROOT / "data-sources/priority-facts.jsonl"
@@ -1827,7 +1827,7 @@ def build_facts() -> tuple[list[dict], dict]:
     para_rows, para_meta = load_dump_para()
     para_added = add_dump_people(chosen, [r for r in para_rows if r["category"] in ("player-birthday", "player-death")], para=True)
     para_events_added = add_dump_events(chosen, [r for r in para_rows if r["category"] in EVENT_CATEGORIES])
-    # A person DS1 holds in a para sport is published only when the para pass chose him (its fame rule, John's decision of 2026-11-02): DS1 holds many more.
+    # A person DS1 holds in a para sport is published only when the para pass chose him (its fame rule, decided 2026-11-02): DS1 holds many more.
     para_people = {(row["category"], (row.get("person") or {}).get("qid")) for row in para_rows if row["category"] in ("player-birthday", "player-death")}
     for record_id in [i for i, rec in chosen.items() if rec.get("category") in ("player-birthday", "player-death") and rec.get("sport") in PARA_SLUGS and (rec["category"], (rec.get("person") or {}).get("qid")) not in para_people]:
         del chosen[record_id]

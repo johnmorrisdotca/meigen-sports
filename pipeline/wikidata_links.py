@@ -55,7 +55,7 @@ WIKIS = (("en", "enwiki"), ("fr", "frwiki"), ("ja", "jawiki"))
 
 
 def wanted(extract_dir: Path, priority_csv: Path | None) -> tuple[set[str], set[str]]:
-    """(person Q ids, event Q ids) named by the extracts and the first list (`priority` 1 in data-sources/priority-people.csv: the 999 names John chose, which no extract need hold).
+    """(person Q ids, event Q ids) named by the extracts and the first list (`priority` 1 in data-sources/priority-people.csv: the 999 names chosen by hand, which no extract need hold).
     The 1,001 people added after it carry their own country and Wikipedia titles in the list (`add_list_people`)."""
     persons: set[str] = set()
     events: set[str] = set()

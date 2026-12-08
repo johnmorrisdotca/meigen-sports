@@ -1,6 +1,6 @@
 # DS1 extractor SQL
 
-Read-only, paged, `statement_timeout` 8 seconds, rolled back. John runs these against DS1. This package does not connect.
+Read-only, paged, `statement_timeout` 8 seconds, rolled back. The maintainer runs these against DS1. This package does not connect.
 
 Each paged file returns one JSON object: `scannedCount`, `nextCursor`, `records`. Re-run with the cursor until `nextCursor` is null. Print the commands:
 
