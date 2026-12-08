@@ -72,7 +72,7 @@ test("balanced by country and sport, not United States heavy", () => {
   }
 });
 
-test("The given examples are there, found by Wikidata id", () => {
+test("John's examples are there, found by Wikidata id", () => {
   const gill = people.find((row) => row.qid === "Q3277632");
   const deguchi = people.find((row) => row.qid === "Q52133654");
   for (const person of [gill, deguchi]) {

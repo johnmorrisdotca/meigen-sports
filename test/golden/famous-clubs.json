@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "checkedOn": "2026-10-21",
- "why": "The demo showed 'Wayne Gretzky, the Winnipeg Jets, was born' (2026-10-20). 0.8.1's data says the Edmonton Oilers; this list holds 38 famous people to the club each is best known for, by Wikidata id (a name is never identity: there are two Larry Birds and two Jackie Robinsons).",
+ "why": "John saw 'Wayne Gretzky, the Winnipeg Jets, was born' on the demo (2026-10-20). 0.8.1's data says the Edmonton Oilers; this list holds 38 famous people to the club each is best known for, by Wikidata id (a name is never identity: there are two Larry Birds and two Jackie Robinsons).",
  "clubs": {
   "Q209518": ["Wayne Gretzky", "Edmonton Oilers"],
   "Q348017": ["Bobby Orr", "Boston Bruins"],

@@ -2,7 +2,7 @@
 
 # Priority people: 2,000 by country and sport, ranked by fame
 
-[`data-sources/priority-people.csv`](../data-sources/priority-people.csv) is the one list of people the package builds its facts around, ranked 1 to 2000 by world fame ([how: fame.md](fame.md)). It is the first list, chosen by hand (1,000 rows, 999 people: one person was listed twice; the file `priority-athletes.csv`, retired in 0.27.0 and folded into this one), then 1,001 more added so that a reader from any of 46 countries finds people they know in most sports, not only in the United States. A person is a Wikidata item (QID); names never identify anyone, and each person is listed once.
+[`data-sources/priority-people.csv`](../data-sources/priority-people.csv) is the one list of people the package builds its facts around, ranked 1 to 2000 by world fame ([how: fame.md](fame.md)). It is the first list John chose (1,000 rows, 999 people: one person was listed twice; the file `priority-athletes.csv`, retired in 0.27.0 and folded into this one), then 1,001 more added so that a reader from any of 46 countries finds people they know in most sports, not only in the United States. A person is a Wikidata item (QID); names never identify anyone, and each person is listed once.
 
 | Column | Meaning |
 | --- | --- |
@@ -16,7 +16,7 @@
 | `olympic_medals` | Medal entries found in the Olympic medallist lists for that country and sport |
 | `enwiki_title` | English Wikipedia article |
 | `birth_on`, `death_on` | Full date, only where Wikidata gives the day; empty otherwise |
-| `source` | Where the person comes from: the Wikidata item and the English Wikipedia article ("first list" for the hand-picked names) |
+| `source` | Where the person comes from: the Wikidata item and the English Wikipedia article ("first list" for John's own names) |
 | `old_rank` | Place in the first list (1 to 999), kept only as the tie-break of the fame rank; empty for the added people |
 | `editions`, `plays_for`, `world_titles`, `hall_of_fame` | What the fame score is made of, read from Wikidata on 3 November 2026 ([fame.md](fame.md)) |
 | `fame_score`, `fame_rank`, `fame_note` | The score, the place from 1 to 2000, and why a person was not scored or was moved |
@@ -43,7 +43,7 @@ The script is `pipeline/people/select_people.py`; run on the same evidence it gi
 
 ## Verified, not remembered
 
-Every sport and country item is read back from Wikidata and compared with its name (`fetch_people.py verify`); an earlier fetch used items that were not the sports they were named after. Two names given as examples were checked in the same way: Nicolas Gill (Q3277632, judo, Canada, medal entries in the lists) and Christa Deguchi (Q52133654, judo, Canada; Wikidata spells the first name with a C).
+Every sport and country item is read back from Wikidata and compared with its name (`fetch_people.py verify`); an earlier fetch used items that were not the sports they were named after. Two names John gave as examples were checked in the same way: Nicolas Gill (Q3277632, judo, Canada, medal entries in the lists) and Christa Deguchi (Q52133654, judo, Canada; Wikidata spells the first name with a C).
 
 ## What came out
 

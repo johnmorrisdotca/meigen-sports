@@ -101,7 +101,7 @@ python3 -I pipeline/golden/add_from_dump.py [--write]   # golden facts for famou
 
 ## Para sports (wheelchair sports, goalball, boccia and the rest)
 
-Decided 2026-11-02. Does not contact DS1 or the network: it reads the same filtered dump files as the two passes above and `data-sources/para-sports.json`, and writes `extract_wikidata_dump_para.json` to `MEIGEN_EXTRACT_DIR`. The rules, the fame test and the counts are in the header of `wikidata_dump_para.py` and in [docs/para-sports.md](../docs/para-sports.md); the sport's name is stored, never a class code, an impairment or a health word, and a person's own description is never used.
+John's decision of 2026-11-02. Does not contact DS1 or the network: it reads the same filtered dump files as the two passes above and `data-sources/para-sports.json`, and writes `extract_wikidata_dump_para.json` to `MEIGEN_EXTRACT_DIR`. The rules, the fame test and the counts are in the header of `wikidata_dump_para.py` and in [docs/para-sports.md](../docs/para-sports.md); the sport's name is stored, never a class code, an impairment or a health word, and a person's own description is never used.
 
 ```sh
 python3 -I pipeline/wikidata_dump_para.py --report
@@ -139,7 +139,7 @@ python3 -I pipeline/test_disputed_dates.py                                      
 
 ## Credentials
 
-The maintainer supplies an authorized environment when ready. Never put values into this repository or command history:
+John supplies an authorized environment when ready. Never put values into this repository or command history:
 
 - `MEIGEN_DS1_HOST`, `MEIGEN_DS1_PORT`, `MEIGEN_DS1_DATABASE`, `MEIGEN_DS1_USER`, `MEIGEN_DS1_PASSWORD` — the existing DS1 connection. `psql` receives credentials through its environment, not process arguments.
 - `MEIGEN_TURSO_URL`, `MEIGEN_TURSO_AUTH_TOKEN` — the existing Turso database, not a newly provisioned server. Only HTTPS hosts beneath `turso.io` are accepted; `libsql://` and `turso://` schemes are converted to HTTPS. Credentials and provider error bodies are never printed.
@@ -154,7 +154,7 @@ python3 pipeline/manual.py ds1-load --raw-root "$MEIGEN_RAW_DIR"
 
 That dry-run verifies all 99 source files and the 184 curated record references. The raw manifest has 95 distinct content hashes because identical downloads share bytes; all 99 retrievals are registered and their provenance retained. It constructs the SQL in memory and prints only counts; no database or backup is changed.
 
-After the maintainer provides the authorized connection and backup location, `--apply --backup-root "$MEIGEN_BACKUP_DIR"` enables that specific operation. Backups are create-only and hash checked before curated loading; a different existing file is never overwritten. The backup destination must be the approved Dropbox archive/export location, not an arbitrary temporary directory.
+After John provides the authorized connection and backup location, `--apply --backup-root "$MEIGEN_BACKUP_DIR"` enables that specific operation. Backups are create-only and hash checked before curated loading; a different existing file is never overwritten. The backup destination must be the approved Dropbox archive/export location, not an arbitrary temporary directory.
 
 `db/ds1.sql` creates only isolated `legacy_meigen` and `meigen` schemas. Original bytes are registered in the existing `legacy_files.raw_archive` with immutable deterministic names `meigen/<sha256>/<filename>` so the existing raw-export/backup monitoring sees them. Existing names are never overwritten; insert collisions are checked against both the stored hash and the actual bytes. `legacy_meigen.raw_source` is only a SHA-256-to-central-name mapping, and `raw_download` preserves every retrieval's metadata. No parallel raw byte archive is created. All 99 manifest members are accounted for, including research material that must remain private and never enter public feeds. Existing sports tables, roles, releases and other archives are unchanged. Curated records refer to archived raw hashes. Versioned records and dataset snapshots are immutable and loading the same snapshot is idempotent. A changed version hash fails. Inserts run in one transaction.
 
