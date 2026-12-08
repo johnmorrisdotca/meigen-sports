@@ -6,7 +6,7 @@ Everything above the marker is the same in every package repo: change it here, t
 Everything below the marker belongs to the repo. Public repo: no private hosts, addresses, home paths, logins or keys.
 -->
 
-This repo is one of the family of John Morris's npm packages. The rules every package repo shares are below; what differs is in the **Facts** table under the marker.
+This repo is one of the family of npm packages. The rules every package repo shares are below; what differs is in the **Facts** table under the marker.
 
 ## Read first
 
@@ -21,15 +21,15 @@ This repo is one of the family of John Morris's npm packages. The rules every pa
 - **One agent per repo**, in a new git worktree from `origin/main`. Never work in the main checkout or in another agent's worktree.
 - **Ports.** Only the block in Facts. Check `lsof -iTCP:<port> -sTCP:LISTEN` first, stop only your own process by its PID, never `pkill`.
 - **Commits.** As John Morris <john@johnmorris.ca>, Conventional Commits, subject 50 characters or less, no AI attribution, files added by name (never `git add -A`). Push fast-forward to `main` after `git fetch` and a rebase.
-- **Never.** GitHub issues, pull requests, discussions or comments; a token, key or private address in any file, commit or ticket; John's SPX, SPXN or SPXIS marks in an MIT package; anything that bills; a new package name, first publish, major version, deprecation or licence change without John's yes.
-- **Japanese.** Whatever you write for John, give the English beside it. A docs page is in one language.
+- **Never.** GitHub issues, pull requests, discussions or comments; a token, key or private address in any file, commit or ticket; the maintainer's SPX, SPXN or SPXIS marks in an MIT package; anything that bills; a new package name, first publish, major version, deprecation or licence change without the maintainer's yes.
+- **Japanese.** Whatever you write for the maintainer, give the English beside it. A docs page is in one language.
 
 ## Checks, release, hand-off
 
 - **Before every push** run the checks in Facts. Green locally, then green in CI after the push (`gh run watch`).
-- **Release.** Make a release commit (bump `package.json`, move the CHANGELOG's Unreleased block under the version), push it, wait for CI. **Do not tag and do not publish.** John runs the Release workflow (Actions → Release → Run workflow, from `main`). It checks the tag against `package.json`, runs the repo's check script, skips a version already on npm, tags `v<version>`, and publishes by trusted publishing. The repo's `release.yml` should call kazoku-ui's `reusable-release.yml` (kazoku-ui `docs/release-workflow.md`); the trusted-publisher entry on npmjs.com names `release.yml`.
+- **Release.** Make a release commit (bump `package.json`, move the CHANGELOG's Unreleased block under the version), push it, wait for CI. **Do not tag and do not publish.** The maintainer runs the Release workflow (Actions → Release → Run workflow, from `main`). It checks the tag against `package.json`, runs the repo's check script, skips a version already on npm, tags `v<version>`, and publishes by trusted publishing. The repo's `release.yml` should call kazoku-ui's `reusable-release.yml` (kazoku-ui `docs/release-workflow.md`); the trusted-publisher entry on npmjs.com names `release.yml`.
 - **Hand-off** for every finished ticket: write `<ticket-id>.json` and run `SPX_HANDOFF_PROJECT=<hand-off project> python3 -I scripts/handoff/handoff.py check|write <file>` from the spx-stats checkout (the variable on the same command line; the id is the ticket's whole id). Read the replies at the start and before you finish. Then release your hold: `pnpm task --board <board> release <id> --by "<who>"`.
-- **Report** in under 12 lines, first line `<your name>, ticket <id> (<title>)` (`subagent of <name>` for a subagent): what changed, shas, CI, anything John must decide, new tickets, and last `HAND-OFF WRITTEN: <path>`. If you stop for any reason, say so at once.
+- **Report** in under 12 lines, first line `<your name>, ticket <id> (<title>)` (`subagent of <name>` for a subagent): what changed, shas, CI, anything the maintainer must decide, new tickets, and last `HAND-OFF WRITTEN: <path>`. If you stop for any reason, say so at once.
 
 <!-- repo-specific: everything below this line belongs to this repo. A template update never touches it. -->
 
@@ -55,4 +55,4 @@ Open sports quotations and calendar facts, published as static data and a typed 
 - Public readers use GitHub static files: no database writes and no per-reader database calls from the demo or the package. Raw bytes are archived and backed up before curated data is loaded.
 - New code and tools use erasable TypeScript, Node 22.18 or later, pnpm.
 - The family template (`scripts/family-template.mjs`) and `demo/family.css` are shared files: change them the same way in every repo that carries them, with the hash recorded in `test/family.test.ts`; a change to the family list needs an approved family sweep.
-- First npm publication and trusted publisher setup are John's.
+- First npm publication and trusted publisher setup are the maintainer's.

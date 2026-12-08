@@ -67,6 +67,6 @@ Anyone who needs the data frozen pins an exact version. Old versions stay on npm
 ## Releasing
 
 Follow the release steps in [AGENTS.md](./AGENTS.md#checks-release-hand-off). After the release commit passes CI on
-`main`, John starts the Release workflow from Actions. The workflow checks the build, creates the matching
+`main`, the maintainer starts the Release workflow from Actions. The workflow checks the build, creates the matching
 `vX.Y.Z` tag, attaches the tarball to a GitHub release and publishes to npm by trusted publishing. It skips a
 version already on npm.

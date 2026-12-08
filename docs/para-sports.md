@@ -10,7 +10,7 @@ The package holds **961 facts of para sports** in 29 sports: 533 births and 116 
 
 ## What is stored: the sport's name and nothing else about the body
 
-John's decision of 2026-11-02: the sport itself may be named (`wheelchair-basketball`, `goalball`, `boccia`, `para-swimming`, `paralympics`). Never stored, in any field, sentence, tag or name:
+Decided 2026-11-02: the sport itself may be named (`wheelchair-basketball`, `goalball`, `boccia`, `para-swimming`, `paralympics`). Never stored, in any field, sentence, tag or name:
 
 - a class code (T54, F42, S9, SB5, BC1, SH6, PR2, WH1 and the like), or the word for a class, a category or a classification;
 - an impairment, a diagnosis or any other statement about health or the body;
@@ -22,7 +22,7 @@ An event whose name holds a class code or a word for the body is left out. So ar
 
 The dump rule (30 Wikipedia editions) would publish nobody here: the best-linked player has 28. A person is published when any one of these is true (the counts are of people with a birth or death fact: 551 people):
 
-- **listed** (17): he is on John's priority list or the 2,000 list;
+- **listed** (17): he is on the priority list or the 2,000 list;
 - **medallist** (170): a Paralympic medal (a medal statement, or a first, second or third place at a Paralympic Games), a world or Paralympic champion title or any Hall of Fame, with at least 1 Wikipedia edition (an article);
 - **deceased** (115): Wikidata holds a death and he has an English Wikipedia article;
 - **veteran** (192): he took part in 4 or more Paralympic Games and has 3 or more editions (an exceptional career);

@@ -5,7 +5,7 @@ import type { OnThisDayRecord } from "../src/schema.ts";
 import { render } from "../src/templates/index.ts";
 import { publicClubName } from "../src/templates/clubs.ts";
 
-/** Wording John met on the demo: 'Wayne Gretzky, the Winnipeg Jets, was born', 'Charlie Gardiner, Winner of the Vezina Trophy, died at the age of 29'. */
+/** Wording met on the demo: 'Wayne Gretzky, the Winnipeg Jets, was born', 'Charlie Gardiner, Winner of the Vezina Trophy, died at the age of 29'. */
 const facts: OnThisDayRecord[] = [];
 for (const name of readdirSync("data/v1/0.1.0/facts/store")) facts.push(...(JSON.parse(readFileSync(`data/v1/0.1.0/facts/store/${name}`, "utf8")) as { records: OnThisDayRecord[] }).records);
 const golden = JSON.parse(readFileSync("test/golden/famous-clubs.json", "utf8")) as { clubs: Record<string, [string, string]> };

@@ -41,7 +41,7 @@ def main() -> int:
         "which reads the same filtered files as the dump of people and events and writes one extract. Nothing is fetched, so the pass makes no request.", "",
         '<p align="center"><img alt="The favourites for the sport wheelchair tennis: births and deaths of famous people, each with a flag and the phrase wheelchair tennis player and nothing else about the body." src="images/para-desktop.png" width="720"><br><em>A para sport in the demo (<code>?sport=wheelchair-tennis</code>).</em></p>', "",
         "## What is stored: the sport's name and nothing else about the body", "",
-        "John's decision of 2026-11-02: the sport itself may be named (`wheelchair-basketball`, `goalball`, `boccia`, `para-swimming`, `paralympics`). Never stored, in any field, sentence, tag or name:", "",
+        "Decided 2026-11-02: the sport itself may be named (`wheelchair-basketball`, `goalball`, `boccia`, `para-swimming`, `paralympics`). Never stored, in any field, sentence, tag or name:", "",
         "- a class code (T54, F42, S9, SB5, BC1, SH6, PR2, WH1 and the like), or the word for a class, a category or a classification;",
         "- an impairment, a diagnosis or any other statement about health or the body;",
         "- the person's own Wikidata description (free text): a person is called by a phrase of a fixed table, a nationality word and the sport (\"Dutch wheelchair tennis player\", \"goalball player\").", "",
@@ -50,7 +50,7 @@ def main() -> int:
         "## Who is published", "",
         "The dump rule (30 Wikipedia editions) would publish nobody here: the best-linked player has 28. A person is published when any one of these is true "
         f"(the counts are of people with a birth or death fact: {report.get('peoplePublished', '?')} people):", "",
-        f"- **listed** ({fame.get('listed', 0)}): he is on John's priority list or the 2,000 list;",
+        f"- **listed** ({fame.get('listed', 0)}): he is on the priority list or the 2,000 list;",
         f"- **medallist** ({fame.get('medallist', 0)}): a Paralympic medal (a medal statement, or a first, second or third place at a Paralympic Games), a world or Paralympic champion title or any Hall of Fame, with at least {options.get('medallistEditions', 1)} Wikipedia edition (an article);",
         f"- **deceased** ({fame.get('deceased', 0)}): Wikidata holds a death and he has an English Wikipedia article;",
         f"- **veteran** ({fame.get('veteran', 0)}): he took part in {options.get('veteranGames', 4)} or more Paralympic Games and has {options.get('veteranEditions', 3)} or more editions (an exceptional career);",

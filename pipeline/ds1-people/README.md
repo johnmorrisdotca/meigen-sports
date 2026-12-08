@@ -26,7 +26,7 @@ cp pipeline/ds1-people/215_meigen_people.sql            db/build/
 ```
 
 A copy-ready tree is also at `pipeline/ds1-people/spx-stats/db/...`.
-The optional worktree is `/Users/john/Projects/spx-stats-worktrees/meigen-people`.
+The optional worktree is `~/Projects/spx-stats-worktrees/meigen-people`.
 
 `bash scripts/check_migration_numbers.sh` must print next free **122** after 121 is added.
 

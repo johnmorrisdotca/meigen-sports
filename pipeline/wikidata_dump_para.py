@@ -2,7 +2,7 @@
 """Para sport people and events from the filtered Wikidata dump (CC0), as converter extract rows. Sibling of wikidata_dump_people.py and wikidata_dump_events.py.
 
 Reads the same filtered files (read only) and `data-sources/para-sports.json`, and writes ONE extract, `extract_wikidata_dump_para.json`, to `MEIGEN_EXTRACT_DIR`.
-No network, no DS1, no production. John's decision of 2026-11-02: the sport itself may be named; nothing else about the body is stored.
+No network, no DS1, no production. Decided 2026-11-02: the sport itself may be named; nothing else about the body is stored.
 
 What is published, and what is left out, is the whole of this file; each rule has a count in the report:
 
@@ -13,7 +13,7 @@ What is published, and what is left out, is the whole of this file; each rule ha
     the person's name, the sport, the nationality (an ISO code) and a phrase made from a fixed table ("Dutch wheelchair tennis player"). The person's own
     Wikidata description is never used (it is free text). An event whose name carries a class code or a health word is left out.
   * Fame of a person, adapted from the dump rule (30 editions) because para sports have far fewer Wikipedia editions. A person is published when ANY of:
-      listed      he is on John's priority list or the 2,000 list;
+      listed      he is on the priority list or the 2,000 list;
       medallist   a Paralympic medal (a medal statement or a first, second or third place at a Paralympic Games), a world or Paralympic champion title or any
                   Hall of Fame, with at least 1 edition (a Wikipedia article);
       deceased    Wikidata holds a death and he has an English Wikipedia article;

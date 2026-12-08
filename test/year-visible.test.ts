@@ -7,7 +7,7 @@ import { prepare, sentenceFrom } from "../src/templates/render.ts";
 import { render, TEMPLATES } from "../src/templates/index.ts";
 import type { TemplateLocale } from "../src/templates/index.ts";
 
-/** John, 2026-10-20: "was born 95 years ago today" made the reader do the sum. Any sentence a fact says on its own day states the year. */
+/** Decided 2026-10-20: the sentence "was born 95 years ago today" made the reader do the sum. Any sentence a fact says on its own day states the year. */
 const FACTS = "data/v1/0.1.0/facts";
 const source = { sourceId: "wikidata", licence: "CC0 1.0", attribution: "Wikidata contributors, CC0.", url: null };
 
