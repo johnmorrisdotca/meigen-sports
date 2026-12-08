@@ -22,7 +22,8 @@ test("the address chooses the day, the page and the language", async ({ page }) 
 test("the embed holds nothing but the card, fits its frame and draws in the reader's colours", async ({ page }) => {
   await page.goto("/embed.html?date=07-04&scheme=dark");
   await expect(page.locator('[data-testid="card"]')).toHaveAttribute("data-state", "ready");
-  expect(await page.locator("body > *:not(script)").count()).toBe(1);
+  await expect(page.locator("body > *:not(script)")).toHaveCount(2);
+  await expect(page.locator("body > kazoku-page-credits")).toHaveCount(1);
   const [scroll, client] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
   expect(scroll).toBeLessThanOrEqual(client);
   await expect(page.locator("html")).toHaveCSS("color-scheme", "dark");
