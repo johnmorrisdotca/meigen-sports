@@ -30,7 +30,10 @@ const askedTheme = CALENDAR_THEMES.find((one) => one === query.get("theme"));
 if (askedTheme) state.theme = askedTheme;
 const askedLayout = DISPLAY_LAYOUTS.find((one) => one === query.get("layout"));
 if (askedLayout) state.layout = askedLayout;
-if (query.get("lang") === "ja") state.lang = "ja";
+if (query.get("lang") === "ja") {
+  state.lang = "ja";
+  document.documentElement.lang = "ja";
+}
 const panel = document.getElementById("embed-panel") as EmbedPanelElement;
 const KINDS = ["module", "html", "react", "vue", "angular", "svelte", "iframe"];
 panel.kinds = KINDS;
@@ -60,7 +63,9 @@ function draw(): void {
   const year = key === "02-29" ? 2024 : 2026;
   const facts = factsFor(offline, { date: key }).slice(0, count);
   const sentences = renderRun(facts, { seed: key, locale: state.lang, asOf: `${year}-${key}` });
-  $("stage").innerHTML = displayMarkup({
+  const stage = $("stage");
+  stage.lang = state.lang;
+  stage.innerHTML = displayMarkup({
     layout: state.layout,
     icon: calendarIcon({ theme: state.theme, month, day, year, locale: state.lang }),
     items: sentences.flatMap((sentence) => {

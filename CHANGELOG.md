@@ -4,6 +4,8 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Demo pages have a shared header and credits link, and use kazoku-ui 1.3.0 for the family stylesheet and docs generator.
+
 ## [1.0.1] - 2026-12-06
 
 - Golden facts: require the published May 1973 Riggs–Court match. Keep the September King–Riggs match on the gap list with its separate date and source.

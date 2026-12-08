@@ -34,8 +34,8 @@ importers:
         specifier: 1.7.2
         version: 1.7.2
       '@johnmorrisdotca/kazoku-ui':
-        specifier: ^0.15.1
-        version: 0.15.1
+        specifier: ^1.3.0
+        version: 1.3.0(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)
       '@johnmorrisdotca/senshu-jerseys':
         specifier: 0.33.1
         version: 0.33.1
@@ -380,13 +380,26 @@ packages:
     resolution: {integrity: sha512-ULxtLeW1n+GekfILrfFAaDbEegqFpmbc70rI1AzNksmftZvha95lthNmHZdgl6csrACUVZH5Kvqq5VixqYgiog==}
     engines: {node: '>=24'}
 
-  '@johnmorrisdotca/kazoku-ui@0.15.1':
-    resolution: {integrity: sha512-vRsEPyrvJEattAkumncfifHpGo0pd0/KnmJXo0F9RRgc1l0qzdmAYjZYLln7hQWgrlk1tft6B2Umw3Z0llLatA==}
+  '@johnmorrisdotca/kazoku-ui@1.3.0':
+    resolution: {integrity: sha512-HUO6W4CUGsRyIvrGmZ8hRLgcMB/77/CfbbhzvgLGcsUGVrXQX0j4SSCXPJFpgf5qP3mNe5/dIwWcZpieezk2Vw==}
     engines: {node: '>=22'}
+    hasBin: true
     peerDependencies:
+      esbuild: '>=0.25.0'
+      marked: '>=15.0.0'
+      pagefind: '>=1.0.0'
       three: '>=0.160.0'
+      typescript: '>=5.0.0'
     peerDependenciesMeta:
+      esbuild:
+        optional: true
+      marked:
+        optional: true
+      pagefind:
+        optional: true
       three:
+        optional: true
+      typescript:
         optional: true
 
   '@johnmorrisdotca/koyomi-calendars@0.1.0':
@@ -1778,7 +1791,12 @@ snapshots:
 
   '@johnmorrisdotca/hata@1.7.2': {}
 
-  '@johnmorrisdotca/kazoku-ui@0.15.1': {}
+  '@johnmorrisdotca/kazoku-ui@1.3.0(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)':
+    optionalDependencies:
+      esbuild: 0.25.12
+      marked: 18.1.3
+      pagefind: 1.6.0
+      typescript: 5.9.3
 
   '@johnmorrisdotca/koyomi-calendars@0.1.0': {}
 

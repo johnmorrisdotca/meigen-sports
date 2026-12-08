@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Meigen Sports embed</title>
+    <!--frame:head-->
     <meta name="robots" content="noindex" />
     <link rel="stylesheet" href="styles.css" />
     <style>
@@ -13,10 +13,12 @@
       body { padding: 12px; font: 16px/1.45 system-ui, sans-serif; color: var(--ink); }
       #card[data-state="loading"], #card[data-state="failed"] { color: var(--muted); }
       .meigen-calendar .meigen-cal svg { width: 6rem; }
+      kazoku-page-credits { --kazoku-ink: var(--ink); --kazoku-muted: var(--muted); --kazoku-accent: var(--accent); }
     </style>
   </head>
   <body>
     <main id="card" data-testid="card" data-state="loading" aria-live="polite"></main>
+    <!--frame:credits-->
     <script type="module" src="embed.js"></script>
   </body>
 </html>

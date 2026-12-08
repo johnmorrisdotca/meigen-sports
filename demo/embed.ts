@@ -10,15 +10,18 @@
 //   &seed=abc                   random and mixed: the same seed shows the same facts (a fresh seed on every load without one)
 //   &n=3                        how many facts (1 to 12; 3 by default)
 //   &scheme=light|dark          the page's colours (the reader's own by default)
+import { applyPageMeta } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import "@johnmorrisdotca/kazoku-ui/page-frame/define";
 import { calendarDayInZone, calendarIcon, calendarThemeOf, displayKind, displayLayoutOf, displayMarkup, factsFor, isDate, monthDayOf, PICK_MODES, pickFacts, renderRun } from "../src/index.ts";
 import type { FactFilters, OnThisDayRecord, PickMode } from "../src/index.ts";
 import { loadFactDay, loadFactPicks } from "../src/load.ts";
+import { EMBED_PAGE } from "./embed-code.ts";
 
 const query = new URLSearchParams(location.search);
 const card = document.getElementById("card")!;
 const lang = query.get("lang") === "ja" ? "ja" : "en";
 document.documentElement.lang = lang;
-if (lang === "ja") document.title = "Meigen Sports の埋め込み";
+applyPageMeta(document, EMBED_PAGE, lang);
 
 const asked = query.get("date") ?? "";
 const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;

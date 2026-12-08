@@ -196,7 +196,7 @@ export function generate(check = false): { records: number; files: number; merge
   for (const [name, contents] of files) outputs.set(`data/v1/${DATA_VERSION}/${name}`, contents);
   const offline = buildOffline(DATA_VERSION);
   const packageVersion = (json("package.json") as { version: string }).version;
-  // The doc comments the docs site reads (scripts/docs-site.mjs): every export of the data entries has a summary and an @example.
+  // The docs site reads these comments: every export of the data entries has a summary and an @example.
   const DOCS: Record<string, string> = {
     build: "/**\n * The facts dataset this set was chosen from: `factsManifestSha256` must equal the one on GitHub Pages (scripts/check-build.ts).\n * @example\n * ```ts\n * import { OFFLINE_BUILD } from \"@johnmorrisdotca/meigen-sports/offline\";\n * console.log(OFFLINE_BUILD.dataVersion, OFFLINE_BUILD.days);\n * ```\n */\n",
     offline: "/**\n * The best three to eight facts for every calendar day, oldest first within a day.\n * @example\n * ```ts\n * import { offline } from \"@johnmorrisdotca/meigen-sports/offline\";\n * console.log(offline.length > 1000);\n * ```\n */\n",

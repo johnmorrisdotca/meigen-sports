@@ -11,7 +11,7 @@ import process from "node:process";
  *   node scripts/images-stamp.ts           print the current stamp
  *   node scripts/images-stamp.ts --write   write docs/images/stamp.json
  */
-const ROOTS = ["demo", "src", "scripts/page.ts", "scripts/site.ts", "scripts/screenshots.ts", "scripts/animations.ts", "scripts/showcase-images.ts", "scripts/calendar-pictures.ts", "scripts/family-template.mjs", "data/v1/0.1.0/offline.json"];
+const ROOTS = ["demo", "src", "scripts/page.ts", "scripts/site.ts", "scripts/screenshots.ts", "scripts/animations.ts", "scripts/showcase-images.ts", "scripts/calendar-pictures.ts", "data/v1/0.1.0/offline.json"];
 const LEFT_OUT = new Set(["src/version.ts"]);
 
 function files(path: string, out: string[] = []): string[] {
@@ -24,6 +24,8 @@ export function imagesStamp(): { inputs: number; sha256: string } {
   const hash = createHash("sha256");
   const list = ROOTS.flatMap((root) => files(root));
   for (const path of list) hash.update(`${path}\n${readFileSync(path, "utf8").replace(/\r\n/g, "\n")}\n`);
+  const { version } = JSON.parse(readFileSync("node_modules/@johnmorrisdotca/kazoku-ui/package.json", "utf8")) as { version: string };
+  hash.update(`@johnmorrisdotca/kazoku-ui\n${version}\n`);
   return { inputs: list.length, sha256: hash.digest("hex") };
 }
 
