@@ -28,7 +28,7 @@ python3 pipeline/manual.py ds1-load --raw-root "$MEIGEN_RAW_DIR"
 
 This is a dry-run: it checks 99 raw source files and constructs the planned SQL without opening a database connection. Set only the authorized `MEIGEN_DS1_*` connection environment; credentials are never read from a file or printed.
 
-The maintainer supplies the authorized DS1 connection and approved Dropbox archive/export location. Once supplied, this one command enables verified backup and additive archival/loading:
+John supplies the authorized DS1 connection and approved Dropbox archive/export location. Once supplied, this one command enables verified backup and additive archival/loading:
 
 ```sh
 python3 pipeline/manual.py ds1-load --raw-root "$MEIGEN_RAW_DIR" --backup-root "$MEIGEN_BACKUP_DIR" --apply
@@ -96,7 +96,7 @@ An edition with a start and an end is two facts (`competition-start`, `competiti
 
 ## 7. Para sports, from the same dump
 
-Decided 2026-11-02: wheelchair sports, goalball, boccia, the other para sports and the Paralympic Games are published, by the sport's name only. `pipeline/wikidata_dump_para.py` reads the same filtered files and `data-sources/para-sports.json` (the sports, by Wikidata item) and writes `extract_wikidata_dump_para.json`; `convert_extract.py` adds its people and events like the others (`sources.wikidataDumpPara` in `facts/manifest.json`). `wikidata_links.py` reads the new extract too, for countries and Wikipedia titles, so run it after the extract and before `pnpm data:facts`.
+John's decision of 2026-11-02: wheelchair sports, goalball, boccia, the other para sports and the Paralympic Games are published, by the sport's name only. `pipeline/wikidata_dump_para.py` reads the same filtered files and `data-sources/para-sports.json` (the sports, by Wikidata item) and writes `extract_wikidata_dump_para.json`; `convert_extract.py` adds its people and events like the others (`sources.wikidataDumpPara` in `facts/manifest.json`). `wikidata_links.py` reads the new extract too, for countries and Wikipedia titles, so run it after the extract and before `pnpm data:facts`.
 
 ```sh
 python3 -I pipeline/wikidata_dump_para.py --report

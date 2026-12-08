@@ -39,7 +39,7 @@ The ranking is checked for crowding by country and sport (the country is the one
 | 1-500 | United States 151, Canada 31, Germany 23, Russia 22, United Kingdom 21 | soccer 69, athletics 61, tennis 50, basketball 49, professional wrestling 34 | 46 / 52 |
 | 1-2000 | United States 414, Canada 192, Japan 102, United Kingdom 89, France 86 | ice hockey 163, basketball 121, baseball 121, athletics 102, soccer 77 | 46 / 171 |
 
-The top of the list is the world's: soccer and tennis lead because they are known in the most languages, and the United States is about a third of the first hundred and a fifth of all 2,000. Four of the first hundred have a country outside the list's 46 (Portugal, for one). The list is the first 999 names chosen by hand plus 1,001 chosen by country and sport; people who were not picked and who are not in it (a famous cricketer of a country with no quota) are not ranked at all.
+The top of the list is the world's: soccer and tennis lead because they are known in the most languages, and the United States is about a third of the first hundred and a fifth of all 2,000. Four of the first hundred have a country outside the list's 46 (Portugal, for one). The list is John's first 999 names plus 1,001 chosen by country and sport; people he did not pick and who are not in it (a famous cricketer of a country with no quota) are not ranked at all.
 
 ## The first twenty
 
@@ -66,7 +66,7 @@ The top of the list is the world's: soccer and tennis lead because they are know
 | 19 | Franz Beckenbauer | soccer | 115 |
 | 20 | The Rock | professional wrestling | 112 |
 
-Jackie Chan, Buster Keaton and Harry Houdini are in the first list under a stunt sport; the facts do not publish stunts or entertainment, so they rank but have no birthday fact.
+Jackie Chan, Buster Keaton and Harry Houdini are in John's first list under a stunt sport; the facts do not publish stunts or entertainment, so they rank but have no birthday fact.
 
 ## How the rank is used
 

@@ -55,7 +55,7 @@ MIN_WORD_DF = 30  # a word of a shown description is one that at least this many
 DECORATED_FLOOR = 5  # editions that suffice for a person with an Olympic medal or a Hall of Fame behind him
 
 # ---- sports --------------------------------------------------------------------------------------------------------------------------
-# A sport label that carries a sex marker is reduced to its sport (never stored); one that names a sport the package does not publish is skipped.
+# A sport label that carries a sex marker is reduced to its sport (never stored); one that names a sport John does not publish is skipped.
 SEX_PREFIX = re.compile(r"^(?:women'?s|womens|men'?s|mens|female|male|girls'?|boys'?|ladies'?)\s+", re.I)
 EXCLUDED_SPORT = re.compile(
     r"\b(?:para|paralympic|paralympics|deaf|deaflympic|deaflympics|wheelchair|blind|visually|special olympics|disabled|intellectual|sitting|goalball|"
@@ -63,7 +63,7 @@ EXCLUDED_SPORT = re.compile(
     r"|^(?:esports?|electronic sports?|poker|contract bridge|bridge|video game|gambling|dog walking|hunting|fishing|bullfighting|bullfighter|speedcubing)$",
     re.I,
 )
-# Para and wheelchair sport, in a sport name or an occupation name: the person is not published (the rule: no para label, no health).
+# Para and wheelchair sport, in a sport name or an occupation name: the person is not published (John's rule: no para label, no health).
 PARA = re.compile(r"\b(?:para\w*|paralympic\w*|wheelchair|deaf\w*|blind|visually|sitting|goalball|boccia|amputee|powerchair|disabled|special olympics)\b", re.I)
 # The sport codes the published facts already use (feeds/sports/*.json) keep their name; the rest are the label in kebab case.
 SPORT_SLUG = {
@@ -131,7 +131,7 @@ def slug_of(label: str) -> str | None:
 
 
 # ---- words ---------------------------------------------------------------------------------------------------------------------------
-# A person whose description holds one of these is not published at all: crime, and para sport or health (the rule: no para label, no health).
+# A person whose description holds one of these is not published at all: crime, and para sport or health (John's rule: no para label, no health).
 DESC_SKIP_PERSON = re.compile(
     r"\b(?:convicted|criminal|murder\w*|killer|terror\w*|assassin\w*|nazi|fascist|rape\w*|abus\w*|executed|prisoner|fugitive|hostage|victim|doping|"
     r"banned|scandal|disgraced|suspended|cheat\w*|fraud\w*|gangster|mafia|drug\w*|smuggl\w*|"
