@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import { HISTORY_TYPES } from "../src/categories.ts";
-import { factsFor, kindTagsOf, randomFacts, rankFeed, uniqueRecordIds } from "../src/facts.ts";
+import { factsFor, kindTagsOf, uniqueRecordIds } from "../src/facts.ts";
+import { rankFeed } from "../src/rank.ts";
+import { randomFacts } from "../src/pick.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 
 const root = "data/v1/0.1.0/facts";

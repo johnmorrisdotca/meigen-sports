@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
 import type { Catalogue } from "../src/catalogue.ts";
-import { significance } from "../src/facts.ts";
+import { significance } from "../src/rank.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 
 function rows(path: string): Record<string, string>[] {

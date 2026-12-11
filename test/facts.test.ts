@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { calendarDayInZone, factsFor, kindTagsOf, randomFacts, rankFeed, tagsOf, today, uniqueRecordIds } from "../src/facts.ts";
+import { calendarDayInZone, factsFor, kindTagsOf, tagsOf, today, uniqueRecordIds } from "../src/facts.ts";
+import { rankFeed } from "../src/rank.ts";
+import { randomFacts } from "../src/pick.ts";
 import { captionFromFact, isRichFact } from "../src/sentences.ts";
 import { FACT_CATEGORIES } from "../src/schema.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";

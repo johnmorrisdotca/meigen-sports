@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { OFFLINE_BUILD, offline } from "../src/data/offline.ts";
-import { factsFor, pickFacts, rankFeed, significance } from "../src/facts.ts";
+import { factsFor } from "../src/facts.ts";
+import { rankFeed, significance } from "../src/rank.ts";
+import { pickFacts } from "../src/pick.ts";
 import type { FactFilters, OnThisDayRecord } from "../src/schema.ts";
 import { Facts, find, loadGolden } from "../scripts/golden.ts";
 

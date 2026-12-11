@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
 import { offline } from "../src/data/offline.ts";
-import { LEGEND, bestOfDay, factsFor, kindTagsOf, rankDay, rankRecords, significance } from "../src/facts.ts";
+import { factsFor, kindTagsOf } from "../src/facts.ts";
+import { bestOfDay, LEGEND, rankDay, rankRecords, significance } from "../src/rank.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 
 const root = "data/v1/0.1.0/facts";

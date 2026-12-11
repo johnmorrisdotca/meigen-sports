@@ -1,6 +1,6 @@
 import process from "node:process";
-import { rankDay, rankRecords } from "../src/facts.ts";
-import type { RankOptions } from "../src/facts.ts";
+import { rankDay, rankRecords } from "../src/rank.ts";
+import type { RankOptions } from "../src/rank.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 
 /**

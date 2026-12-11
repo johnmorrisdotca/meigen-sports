@@ -1,6 +1,6 @@
 # Ranking and the lists
 
-Every list the package or the Pages feeds hands out is chosen by one function, `rankRecords` in `src/facts.ts` (`rankFeed` is the same over facts that can be put in words). The Python converter and the offline set call it too (`scripts/rank-batch.ts`, `bestOfDay`), so a feed on Pages and the bundled offline set can never disagree about what matters.
+Every list the package or the Pages feeds hands out is chosen by one function, `rankRecords` in `src/rank.ts` (`rankFeed` is the same over facts that can be put in words). The Python converter and the offline set call it too (`scripts/rank-batch.ts`, `bestOfDay`), so a feed on Pages and the bundled offline set can never disagree about what matters.
 
 ## Significance
 

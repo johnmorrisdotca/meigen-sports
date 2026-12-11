@@ -30,7 +30,9 @@ a date ──► dates.ts ──► facts.ts ──► sentences.ts (templates/)
 ```
 
 - **`dates.ts`** reads a date. `YYYY-MM-DD` is an exact date and `MM-DD` a calendar day; an exact date also excludes later records. No function here reads the clock: `calendarDayInZone(timeZone, nowIso)` answers "what day is it there" from a moment you pass.
-- **`facts.ts`** selects and ranks: by day, sport, entity, source, kind, language and text. `significance` and `rankFeed` order a feed, with caps so that no sport or club fills a day.
+- **`facts.ts`** selects: by day, sport, entity, source, kind, language and text.
+- **`rank.ts`** ranks. `significance` and `rankFeed` order a feed, with caps so that no sport or club fills a day.
+- **`pick.ts`** picks: `pickFacts` and `randomFacts`, by rank, by seeded draw or both.
 - **`sentences.ts`** and `templates/` word a fact. The sentence is made from the fact's fields by committed templates; if a field is missing the template is skipped, so the package says less rather than guess. `renderRun` words a list so that neighbours never repeat.
 - **`display.ts`** and **`calendarIcon.ts`** draw the result: four layouts of HTML and eighteen calendar pages as SVG. Both are pure.
 

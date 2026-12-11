@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { bestOfDay } from "../src/facts.ts";
+import { bestOfDay } from "../src/rank.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 
 /**
