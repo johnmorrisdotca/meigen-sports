@@ -48,7 +48,7 @@ def validate_records(records):
         if not isinstance(row.get("types"), list) or not row["types"] or any(not isinstance(t,str) or not re.fullmatch(r"[a-z][a-z-]+",t) for t in row["types"]):
             raise ValueError("Missing record types")
         source = row.get("source", {})
-        allowed_source = {"sourceId", "key", "url", "title", "licence", "rightsStatus", "attribution", "rawSha256", "rightsEvidence", "publicationYear", "section", "translator", "snapshot"}
+        allowed_source = {"sourceId", "key", "url", "title", "licence", "rightsStatus", "attribution", "rawSha256", "rightsEvidence", "rightsReasoning", "publicationYear", "section", "translator", "snapshot"}
         if not isinstance(source, dict) or not set(source).issubset(allowed_source):
             raise ValueError("Unexpected citation fields")
         if not re.fullmatch(r"[a-f0-9]{64}", source.get("rawSha256", "")):

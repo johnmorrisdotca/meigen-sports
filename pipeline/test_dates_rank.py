@@ -38,12 +38,12 @@ class Rank(unittest.TestCase):
         self.assertEqual(bio["death_on"], "1990-03-20")
 
     def test_the_list_fetchers_take_the_preferred_statement_and_leave_a_conflict_blank(self):
-        for name, blank in (("fetch_wikidata_lists", (None, None)), ("priority_entities", ("", ""))):
-            m = load(name)
-            self.assertEqual(m.time_claim(YASHIN, "P569"), ("1929-10-22", 11), name)
-            self.assertEqual(m.time_claim(DEPRECATED, "P569"), ("1929-10-22", 11), name)
-            self.assertEqual(m.time_claim(YEAR_THEN_DAY, "P569"), ("1995-07-09", 11), name)
-            self.assertEqual(m.time_claim(CONFLICT, "P569"), blank, name)
+        for name, claim, blank in (("fetch_wikidata_lists", "day_claim", (None, None)), ("priority_entities", "time_claim", ("", ""))):
+            read = getattr(load(name), claim)
+            self.assertEqual(read(YASHIN, "P569"), ("1929-10-22", 11), name)
+            self.assertEqual(read(DEPRECATED, "P569"), ("1929-10-22", 11), name)
+            self.assertEqual(read(YEAR_THEN_DAY, "P569"), ("1995-07-09", 11), name)
+            self.assertEqual(read(CONFLICT, "P569"), blank, name)
 
 
 if __name__ == "__main__":
