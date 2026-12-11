@@ -34,6 +34,9 @@ HERE = Path(__file__).resolve().parent
 _spec = importlib.util.spec_from_file_location("wikidata_dump_people", HERE / "wikidata_dump_people.py")
 people = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(people)
+_spec = importlib.util.spec_from_file_location("wikidata_dump_sports", HERE / "wikidata_dump_sports.py")
+dump_sports = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(dump_sports)
 
 DUMP_DIR = people.DUMP_DIR
 EXTRACT_DIR = people.EXTRACT_DIR
@@ -104,13 +107,13 @@ def build(dump: Path, min_sl: int, per_day_sport: int, floor: int):
             stats["left out: a season, a play-off, or an edition of a league SPX holds"] += 1
             continue
         kinds = [(labels.get(q) or {}).get("en") or "" for q in r.get("P31") or []]
-        if people.PARA.search(name) or any(people.PARA.search(k) for k in kinds):
+        if dump_sports.PARA.search(name) or any(dump_sports.PARA.search(k) for k in kinds):
             stats["left out: para, wheelchair, deaf or blind"] += 1
             continue
         sports: list[str] = []
         for q in r.get("P641") or []:
             label = (labels.get(q) or {}).get("en")
-            code = people.slug_of(label) if label else None
+            code = dump_sports.slug_of(label) if label else None
             if code and code not in sports:
                 sports.append(code)
         # A Games edition is about no one sport: the Olympic Games are `olympics`, any other multi-sport event `multi-sport`; "singles" is not a sport.

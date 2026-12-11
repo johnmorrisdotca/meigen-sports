@@ -52,6 +52,7 @@ def _load(name: str):
 
 
 people = _load("wikidata_dump_people")
+words = _load("wikidata_dump_words")
 events = _load("wikidata_dump_events")
 links = _load("wikidata_links")
 
@@ -158,8 +159,8 @@ def learn_demonyms(extract: Path) -> dict[str, str]:
     votes: dict[str, Counter] = defaultdict(Counter)
     for row in json.loads(extract.read_text(encoding="utf-8")).get("records") or []:
         iso, phrase = row.get("nationality"), row.get("epithet") or ""
-        m = people.LEAD_CAPS.match(phrase)
-        if iso and m and len(m.group(1).split()) <= 3 and not people.DESC_REJECT.search(m.group(1)):
+        m = words.LEAD_CAPS.match(phrase)
+        if iso and m and len(m.group(1).split()) <= 3 and not words.DESC_REJECT.search(m.group(1)):
             votes[iso][m.group(1)] += 1
     out: dict[str, str] = {}
     for iso, c in votes.items():

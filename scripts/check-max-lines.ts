@@ -29,7 +29,6 @@ const KNOWN_OVER: Partial<Record<string, number>> = {
   "src/load.ts": 771,
   "pipeline/convert_extract.py": 2293,
   // Python files and one big table, not split yet (MODULES-322 to MODULES-324).
-  "pipeline/wikidata_dump_people.py": 691,
   "pipeline/fetch_priority_pages.py": 554,
 };
 

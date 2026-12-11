@@ -30,6 +30,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -37,6 +38,17 @@ import sys
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+
+
+def _sibling(name: str):
+    spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(f"{name}.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+dump_sports = _sibling("wikidata_dump_sports")
+dump_words = _sibling("wikidata_dump_words")
 
 HOME = Path.home()
 DUMP_DIR = Path(os.environ.get("MEIGEN_WIKIDATA_DUMP_DIR", str(HOME / "Projects/backups/spx-stats/2026-10-12-wikidata-dump-out")))
@@ -51,156 +63,7 @@ MAX_AGE = 115
 DUMP_DATE = "2026-10-12"
 DUMP_NAME = "wikidata-20261012-all.json.gz"
 DUMP_CEILING = "2026-10-12"  # nobody in the dump was born or died after the dump
-MIN_WORD_DF = 30  # a word of a shown description is one that at least this many other sports people's descriptions use
 DECORATED_FLOOR = 5  # editions that suffice for a person with an Olympic medal or a Hall of Fame behind him
-
-# ---- sports --------------------------------------------------------------------------------------------------------------------------
-# A sport label that carries a sex marker is reduced to its sport (never stored); one that names a sport John does not publish is skipped.
-SEX_PREFIX = re.compile(r"^(?:women'?s|womens|men'?s|mens|female|male|girls'?|boys'?|ladies'?)\s+", re.I)
-EXCLUDED_SPORT = re.compile(
-    r"\b(?:para|paralympic|paralympics|deaf|deaflympic|deaflympics|wheelchair|blind|visually|special olympics|disabled|intellectual|sitting|goalball|"
-    r"boccia|amputee|powerchair)\b"
-    r"|^(?:esports?|electronic sports?|poker|contract bridge|bridge|video game|gambling|dog walking|hunting|fishing|bullfighting|bullfighter|speedcubing)$",
-    re.I,
-)
-# Para and wheelchair sport, in a sport name or an occupation name: the person is not published (John's rule: no para label, no health).
-PARA = re.compile(r"\b(?:para\w*|paralympic\w*|wheelchair|deaf\w*|blind|visually|sitting|goalball|boccia|amputee|powerchair|disabled|special olympics)\b", re.I)
-# The sport codes the published facts already use (feeds/sports/*.json) keep their name; the rest are the label in kebab case.
-SPORT_SLUG = {
-    "association football": "soccer", "ice hockey": "ice-hockey", "american football": "american-football", "canadian football": "canadian-football",
-    "gridiron football": "american-football", "mixed martial arts": "mma", "competitive swimming": "swimming", "artistic gymnastics": "gymnastics",
-    "road bicycle racing": "cycling", "cycle sport": "cycling", "bicycle racing": "cycling", "track cycling": "track-cycling",
-    "mountain biking": "mountain-biking", "amateur wrestling": "wrestling", "auto racing": "auto-racing", "motorcycle sport": "motorcycle-racing",
-    "canoeing and kayaking": "canoeing", "equestrian sport": "equestrian", "shooting sports": "shooting", "sport shooting": "shooting",
-    "track and field": "athletics",
-}
-PUBLISHED_SLUGS = frozenset(
-    "acrobatic-gymnastics alpine-skiing american-football archery artistic-swimming athletics australian-rules-football badminton baseball basketball "
-    "basque-pelota beach-soccer beach-volleyball biathlon bmx bobsleigh box-lacrosse boxing brazilian-jiu-jitsu canadian-football canoe-slalom "
-    "canoe-sprint canoeing carom-billiards cricket cross-country-running curling cycling cyclo-cross darts diving drag-racing endurance-motor-racing "
-    "equestrian fencing field-hockey figure-skating floorball formula-one freediving freestyle-skiing freestyle-wrestling futsal gaelic-football "
-    "golf greco-roman-wrestling gymnastics handball horse-racing hurling ice-hockey indycar judo kabaddi karate kickboxing lacrosse lifesaving luge "
-    "mma modern-pentathlon motocross motorcycle-racing mountain-biking mountaineering muay-thai netball nordic-combined open-water-swimming "
-    "orienteering polo pool powerlifting professional-wrestling race-walking rallycross rallying rhythmic-gymnastics rodeo rowing rugby-league "
-    "rugby-union sailing shinty shooting short-track-speed-skating skateboarding skeleton ski-jumping snooker snowboarding soccer softball "
-    "speed-skating speedway sport-climbing squash stock-car-racing strongman sumo surfing swimming table-tennis taekwondo tennis tenpin-bowling "
-    "track-cycling trampoline-gymnastics triathlon volleyball water-polo waterskiing weightlifting windsurfing wrestling".split()
-)
-# A discipline of a sport is published under the sport.
-DISCIPLINE = (
-    (re.compile(r"(?:^|-)(?:\d[\d-]*-metres?|metres?|marathon|steeplechase|hurdles|high-jump|long-jump|triple-jump|pole-vault|shot-put|discus|javelin|"
-                r"hammer|decathlon|heptathlon|sprinting|racewalking|middle-distance-running|long-distance-running|road-running|combined-track-and-field-events)(?:-|$)"), "athletics"),
-    (re.compile(r"synchroni[sz]ed-swimming"), "artistic-swimming"),
-    (re.compile(r"shooting$|skeet|^trap"), "shooting"),
-    (re.compile(r"^nascar"), "stock-car-racing"),
-    (re.compile(r"^rally-raid"), "rallying"),
-    (re.compile(r"motorcycle|superbike|^enduro"), "motorcycle-racing"),
-    (re.compile(r"formula|f4|formel|automobile|motorsport|sports-car|touring|desert-racing|truck-racing|dirt-track|racing-car|^t-cars|frmula"), "auto-racing"),
-    (re.compile(r"^(?:professional-golf)$"), "golf"),
-    (re.compile(r"^(?:kayaking|canoeing-and-kayaking)$"), "canoeing"),
-    (re.compile(r"pair-skating|ice-dance"), "figure-skating"),
-    (re.compile(r"fencing$"), "fencing"),
-    (re.compile(r"^(?:rock-climbing|climbing|competition-climbing)$"), "sport-climbing"),
-    (re.compile(r"himalayan-mountaineering"), "mountaineering"),
-    (re.compile(r"^english-boxing$"), "boxing"),
-    (re.compile(r"^3x3-basketball$"), "basketball"),
-    (re.compile(r"^field-handball$"), "handball"),
-    (re.compile(r"^inline-speed-skating$"), "roller-speed-skating"),
-    (re.compile(r"long-distance-swimming|marathon-swimming"), "open-water-swimming"),
-    (re.compile(r"^strength-(?:athletics|sport)$"), "strongman"),
-    (re.compile(r"^bmx-racing$"), "bmx"),
-    (re.compile(r"^cross-country-cycling$"), "mountain-biking"),
-)
-SEX_IN_SLUG = re.compile(r"(?:^|-)(?:women|womens|men|mens|female|male|girls|boys|ladies|para|paralympic)(?:-|$)")
-
-
-def slug_of(label: str) -> str | None:
-    """The sport code of a Wikidata sport label, or None when the sport is not published or is not a sport."""
-    base = SEX_PREFIX.sub("", label.strip())
-    if not base or EXCLUDED_SPORT.search(label) or EXCLUDED_SPORT.search(base):
-        return None
-    key = base.lower()
-    if key in SPORT_SLUG:
-        return SPORT_SLUG[key]
-    slug = re.sub(r"[^a-z0-9]+", "-", key.encode("ascii", "ignore").decode()).strip("-")
-    if not slug or SEX_IN_SLUG.search(slug):
-        return None
-    if slug not in PUBLISHED_SLUGS:
-        slug = next((code for pattern, code in DISCIPLINE if pattern.search(slug)), slug)
-    return slug
-
-
-# ---- words ---------------------------------------------------------------------------------------------------------------------------
-# A person whose description holds one of these is not published at all: crime, and para sport or health (John's rule: no para label, no health).
-DESC_SKIP_PERSON = re.compile(
-    r"\b(?:convicted|criminal|murder\w*|killer|terror\w*|assassin\w*|nazi|fascist|rape\w*|abus\w*|executed|prisoner|fugitive|hostage|victim|doping|"
-    r"banned|scandal|disgraced|suspended|cheat\w*|fraud\w*|gangster|mafia|drug\w*|smuggl\w*|"
-    r"disabled|disability|deaf|deaflympic\w*|blind|paralympic\w*|para|wheelchair|cancer|illness)\b",
-    re.I,
-)
-# A description that holds one of these is never shown (the person still is, with a phrase built from his occupation and country): sex, family,
-# religion, politics, and wording that is true only for a date ("current", "since"). The filter already dropped most of it.
-DESC_REJECT = re.compile(
-    r"\b(?:female|male|woman|women|girl|boy|man|men|lady|gentleman|sportswoman|sportsman|gay|lesbian|bisexual|transgender|trans|queer|lgbt\w*|"
-    r"son|daughter|father|mother|wife|husband|brother|sister|widow|spouse|married|partner|family|grandson|granddaughter|nephew|niece|cousin|"
-    r"jewish|christian|catholic|muslim|islamic|hindu|buddhist|sikh|atheist|religious|priest|bishop|pastor|imam|rabbi|monk|nun|saint|pope|cardinal|"
-    r"protestant|orthodox|anglican|lutheran|evangelical|mormon|missionary|jehovah|shinto|sufi|quaker|rastafarian|"
-    r"republican|democrat|democratic|conservative|liberal|socialist|communist|activist|nationalist|"
-    r"black|white|african-american|ethnic|"
-    r"died|death|dead|killed|suicide|born|aged|current|currently|plays|playing|since|until|incumbent|late)\b",
-    re.I,
-)
-# Trades that are not sport: a description that opens with one of them (before any sport role) is a person not known for sport.
-OTHER_TRADE = set(
-    "president prime minister king queen prince princess emperor empress duke duchess monarch politician statesman stateswoman businessman "
-    "businesswoman businessperson entrepreneur tycoon magnate investor philanthropist actor actress singer musician rapper songwriter "
-    "composer writer author novelist poet journalist scientist physicist mathematician chemist biologist philosopher architect painter "
-    "sculptor artist director producer comedian model influencer streamer youtuber soldier general officer priest bishop pope judge lawyer "
-    "economist banker engineer inventor explorer activist diplomat spy chancellor governor mayor senator congressman secretary ambassador "
-    "professor teacher historian executive owner chairman founder presenter host broadcaster commentator pilot astronaut physician doctor "
-    "naturalist photographer designer educator pedagogue linguist academic occultist entertainer personality".split()
-)
-WORD = re.compile(r"[A-Za-zÀ-ɏ]+(?:['’][A-Za-zÀ-ɏ]+)*")
-
-
-def plain_words(text: str) -> str:
-    """Wikidata's formal names for the sport ("association football player") as readers say them ("footballer", "football manager"). A capital stays."""
-
-    def say(word: str):
-        return lambda m: word.capitalize() if m.group(0)[:1].isupper() else word
-
-    text = re.sub(r"\bassociation football players?\b", say("footballer"), text, flags=re.I)
-    text = re.sub(r"\bassociation footballers?\b", say("footballer"), text, flags=re.I)
-    return re.sub(r"\bassociation football\b", say("football"), text, flags=re.I)
-
-
-def words(text: str) -> list[str]:
-    """The words of a phrase; a hyphenated or dashed pair ("Czech-American") is two."""
-    return WORD.findall(text or "")
-
-
-def clean_description(text: str | None) -> str | None:
-    """A description without its life years in parentheses; None when it is not a short plain phrase."""
-    d = re.sub(r"\s+", " ", (text or "").replace(" ", " ")).strip()
-    d = re.sub(r"\s*\((?:born\s+)?\d{4}(?:\s*[–—-]\s*(?:\d{4})?)?\)\s*$", "", d).strip()
-    d = re.sub(r"\s*\([A-Za-z][^()\d]*\)", "", d).strip()
-    if not d or len(d) > 64 or re.search(r"[\d()\[\];:/@#&.]", d):
-        return None
-    if len(words(d)) > 7 or DESC_REJECT.search(d) or re.search(r",\S", d) or re.search(r"\b(\w+)\s+\1\b", d, re.I):
-        return None
-    return d
-
-
-def trade_first(desc: str | None, roles: set[str]) -> bool | None:
-    """True when a description opens with another trade, False when it opens with a sport role, None when it says neither."""
-    if not desc:
-        return None
-    for t in (w.lower() for w in words(desc.replace("martial artist", "martialartist"))):
-        if t in roles:
-            return False
-        if t in OTHER_TRADE:
-            return True
-    return None
 
 
 # ---- dates ---------------------------------------------------------------------------------------------------------------------------
@@ -271,12 +134,12 @@ def sport_roles(occ: dict[str, tuple[str, str]]) -> set[str]:
     """Words that name a sport role: the last word of each sport occupation's label and the whole of a one-word label."""
     roles = {"athlete", "sportsperson", "footballer", "player", "competitor", "coach", "manager", "referee", "umpire"}
     for label, _ in occ.values():
-        ws = [w.lower() for w in words(label)]
+        ws = [w.lower() for w in dump_words.words(label)]
         if ws:
             roles.add(ws[-1])
             if len(ws) == 1:
                 roles.add(ws[0])
-    return roles - OTHER_TRADE - {"person", "member", "pilot", "official", "officer"}
+    return roles - dump_words.OTHER_TRADE - {"person", "member", "pilot", "official", "officer"}
 
 
 def display_name(r: dict) -> str | None:
@@ -339,29 +202,29 @@ def pool(dump: Path, labels: dict, occ: dict, roles: set[str], floor: int, stats
         first_sport = bool(p106) and p106[0] in occ
         any_sport = any(x in occ for x in p106)
         raw = r.get("d") or ""
-        if DESC_SKIP_PERSON.search(raw):
+        if dump_words.DESC_SKIP_PERSON.search(raw):
             stats["left out: description names a crime, para sport or health"] += 1
             continue
-        desc = clean_description(raw)
+        desc = dump_words.clean_description(raw)
         # What the description says about the trade is read even when the description itself is not fit to show.
-        opens = trade_first(re.sub(r"\([^)]*\)", "", raw), roles) if raw else None
+        opens = dump_words.trade_first(re.sub(r"\([^)]*\)", "", raw), roles) if raw else None
         if not ((first_sport and opens is not True) or (any_sport and opens is False)):
             stats["left out: not a sports person (first occupation or description says another trade)"] += 1
             continue
-        if any(PARA.search(occ[x][0]) for x in p106 if x in occ) or any(PARA.search((labels.get(q) or {}).get("en") or "") for q in r.get("P641") or []):
+        if any(dump_sports.PARA.search(occ[x][0]) for x in p106 if x in occ) or any(dump_sports.PARA.search((labels.get(q) or {}).get("en") or "") for q in r.get("P641") or []):
             stats["left out: a para or wheelchair sport or occupation"] += 1
             continue
         decorated = _decorated(r, labels)
         if sl < floor and not decorated:
             continue
         # How he is called: the description first (it names what he is best known for first), then his first occupation.
-        said = [w.lower() for w in words(f"{raw} {occ[p106[0]][0] if first_sport else ''}")]
+        said = [w.lower() for w in dump_words.words(f"{raw} {occ[p106[0]][0] if first_sport else ''}")]
         found: list[tuple[int, int, int, str, str]] = []  # (where in what he is called the sport's name first appears, -words that match, order, code, Q id)
         for i, q in enumerate(r.get("P641") or []):
             label = (labels.get(q) or {}).get("en")
-            code = slug_of(label) if label else None
+            code = dump_sports.slug_of(label) if label else None
             if code and all(code != f[3] for f in found):
-                at = [k for k, t in enumerate(said) for w in words(label.lower()) if len(w) >= 4 and _shared(w, t) >= min(len(w), 5)]
+                at = [k for k, t in enumerate(said) for w in dump_words.words(label.lower()) if len(w) >= 4 and _shared(w, t) >= min(len(w), 5)]
                 found.append((min(at) if at else 999, -len(set(at)), i, code, q))
         if not found:
             stats["left out: no publishable sport"] += 1
@@ -371,10 +234,10 @@ def pool(dump: Path, labels: dict, occ: dict, roles: set[str], floor: int, stats
             if first_sport:
                 votes[(p106[0], found[0][3])] += 1
             if desc:
-                votes[(words(desc)[-1].lower(), found[0][3])] += 1
+                votes[(dump_words.words(desc)[-1].lower(), found[0][3])] += 1
         out.append({
             "id": r["id"], "name": name, "sl": sl, "born": born, "died": died, "died_any": bool(r.get("P570")), "decorated": decorated,
-            "found": found, "desc": desc, "tailword": words(desc)[-1].lower() if desc else "", "occ": p106[0] if first_sport else None, "p27": ((r.get("P1532") or []) + (r.get("P27") or []))[:2],
+            "found": found, "desc": desc, "tailword": dump_words.words(desc)[-1].lower() if desc else "", "occ": p106[0] if first_sport else None, "p27": ((r.get("P1532") or []) + (r.get("P27") or []))[:2],
             "p19": (r.get("P19") or [])[:1],
         })
     # A sport is the one that matches how he is called; where none does, the one most people of his occupation are named for.
@@ -384,119 +247,6 @@ def pool(dump: Path, labels: dict, occ: dict, roles: set[str], floor: int, stats
         p["sport_qids"] = [best[4]]
         del p["found"], p["tailword"]
     return out
-
-
-# ---- the words of a person ------------------------------------------------------------------------------------------------------------
-LEAD_CAPS = re.compile(r"^((?:[A-Z][\w'’]*(?:[-–][A-Z][\w'’]*)*)(?: (?:[A-Z][\w'’]*(?:[-–][A-Z][\w'’]*)*))*) (?=[a-z])")
-# Where the data gives no single demonym a country can be trusted with (a United Kingdom passport is English, Scottish or Welsh), and states
-# that no longer exist or are named otherwise than the way people from them are described.
-DEMONYM_OVERRIDE = {
-    "United Kingdom": "British", "United Kingdom of Great Britain and Ireland": "British", "Soviet Union": "Soviet", "Czechoslovakia": "Czechoslovak",
-    "Yugoslavia": "Yugoslav", "Socialist Federal Republic of Yugoslavia": "Yugoslav", "Federal Republic of Yugoslavia": "Yugoslav",
-    "East Germany": "East German", "West Germany": "West German", "Democratic Republic of the Congo": "Congolese", "Luxembourg": "Luxembourgish",
-    "Dominican Republic": "Dominican", "Russian Empire": "Russian", "Austria-Hungary": "Austro-Hungarian", "Kingdom of the Netherlands": "Dutch",
-    "Serbia and Montenegro": "Serbian", "Republic of Ireland": "Irish", "Ireland": "Irish",
-}
-
-
-class Describer:
-    """The short phrase for a person ("Brazilian footballer"), learned from how the pool's own descriptions are written."""
-
-    def __init__(self, people: list[dict], labels: dict, occ: dict) -> None:
-        self.labels, self.occ = labels, occ
-        self.df: Counter = Counter()
-        for p in people:
-            if p["desc"]:
-                for w in set(words(p["desc"])):
-                    self.df[w] += 1
-        # Words that need no count behind them: those of the occupation and sport names themselves.
-        self.known: set[str] = {w for label, _ in occ.values() for w in words(label)}
-        for p in people:
-            for q in p.get("sport_qids", ()):
-                self.known.update(words((labels.get(q) or {}).get("en") or ""))
-        # country -> the lead of descriptions of its people, kept when one lead is what most of them say
-        by_country: dict[str, Counter] = defaultdict(Counter)
-        for p in people:
-            m = p["desc"] and LEAD_CAPS.match(p["desc"])
-            country = (labels.get(p["p27"][0]) or {}).get("en") if p["p27"] else None
-            if m and country and self._ok(p["desc"]):
-                by_country[country][m.group(1)] += 1
-        self.demonym: dict[str, str] = dict(DEMONYM_OVERRIDE)
-        for country, c in by_country.items():
-            if country in self.demonym:
-                continue
-            (lead, n), total = c.most_common(1)[0], sum(c.values())
-            if n >= 2 and n / total >= 0.6:
-                self.demonym[country] = lead
-        self.known.update(w for lead in self.demonym.values() for w in words(lead))
-        self.leads = set(self.demonym.values()) | {lead for c in by_country.values() for lead, n in c.items() if n >= 8}
-        self.lead_tokens = {t for lead in self.leads for t in re.split(r"[ \-–]", lead)}
-        # occupation -> the words after the lead that its people's descriptions use most, when they name the occupation
-        tails: dict[str, Counter] = defaultdict(Counter)
-        for p in people:
-            if not (p["desc"] and p["occ"] and self._ok(p["desc"])):
-                continue
-            m = LEAD_CAPS.match(p["desc"])
-            if m and m.group(1) in self.leads:
-                tail = p["desc"][m.end():]
-                if not re.search(r"\b(?:and|former|for|of|in|the|who)\b|,", tail) and self._names(p["occ"], tail):
-                    tails[p["occ"]][tail] += 1
-        self.tail = {q: c.most_common(1)[0][0] for q, c in tails.items() if c.most_common(1)[0][1] >= 3}
-
-    def _names(self, occupation: str, tail: str) -> bool:
-        """Whether a tail ("footballer") is about the occupation ("association football player"): one of the occupation's words is in it."""
-        label = (self.occ.get(occupation) or ("", ""))[0].lower()
-        return any(len(w) >= 4 and w in tail.lower() for w in words(label))
-
-    def _ok(self, desc: str) -> bool:
-        return all(self.df[w] >= MIN_WORD_DF or self.df[w.lower()] >= MIN_WORD_DF or w in self.known or w.lower() in self.known for w in words(desc))
-
-    def _tidy(self, desc: str) -> str:
-        """A trade written with a capital letter ("Spanish Footballer", "Alpine skier") is written as the other descriptions write it."""
-        out = []
-        for i, w in enumerate(desc.split(" ")):
-            if i and w[:1].isupper() and w not in self.lead_tokens and self.df[w] < MIN_WORD_DF <= self.df[w.lower()] and w.isalpha():
-                w = w.lower()
-            out.append(w)
-        return " ".join(out)
-
-    def _with_nationality(self, desc: str, demonym: str | None) -> str:
-        """A description that opens with a trade and not a nationality ("cyclist", "Olympic wrestler", "Canoe racer") takes the person's, as the others begin."""
-        m = LEAD_CAPS.match(desc)
-        if (
-            not demonym or all(t in self.lead_tokens for t in re.split(r"[ \-–]", desc.split(" ")[0]))
-            or (m and all(t in self.lead_tokens for t in re.split(r"[ \-–]", m.group(1))))
-            or (" " not in desc and desc[:1].isupper()) or re.match(r"(?:former|retired|late|ex|one|two|three|double|triple|world)\b", desc, re.I)
-        ):
-            return desc
-        first, _, rest = desc.partition(" ")
-        if first[:1].isupper() and self.df[first.lower()] >= MIN_WORD_DF:
-            first = first.lower()
-        return f"{demonym} {first} {rest}".strip()
-
-    def phrase(self, p: dict) -> tuple[str | None, str]:
-        """(phrase, how): `description` when the person's own words are fit to show, `built` when assembled, (None, "") when neither.
-        Wikidata's formal "association football player" is said the way readers say it ("footballer")."""
-        text, how = self._phrase(p)
-        return (plain_words(text) if text else text), how
-
-    def _phrase(self, p: dict) -> tuple[str | None, str]:
-        country = (self.labels.get(p["p27"][0]) or {}).get("en") if p["p27"] else None
-        demonym = self.demonym.get(country or "")
-        shown = self._tidy(p["desc"]) if p["desc"] and self._ok(p["desc"]) else None
-        if shown:
-            ws = words(shown)
-            # A nationality alone ("Romanian-Hungarian") or a single word that is not a trade ("Archery") says nothing of who he is.
-            if all(w in self.lead_tokens for w in ws) or (len(ws) == 1 and shown[:1].isupper() and shown not in self.known):
-                shown = None
-        if shown:
-            return self._with_nationality(shown, demonym), "description"
-        if not p["occ"]:
-            return None, ""  # the first occupation is not a sport one: nothing here can be said about him without the description
-        tail = self.tail.get(p["occ"]) or (self.occ.get(p["occ"], ("", ""))[0].lower() or None)
-        if not tail or DESC_REJECT.search(tail) or re.search(r"[\d()]", tail):
-            return None, ""
-        return (f"{demonym} {tail}" if demonym else tail), "built"
 
 
 # ---- the extract ---------------------------------------------------------------------------------------------------------------------
@@ -605,7 +355,7 @@ def build(dump: Path, min_sl: int, per_day_sport: int, floor: int):
     stats: Counter = Counter()
     editions: dict[str, int] = {}
     people = pool(dump, labels, occ, roles, floor, stats, editions)
-    describer = Describer(people, labels, occ)
+    describer = dump_words.Describer(people, labels, occ)
     kept = select(people, min_sl, per_day_sport, floor)
     rows: list[dict] = []
     how: Counter = Counter()
