@@ -2,7 +2,7 @@
 
 # 文の型
 
-事実は **欄** として保存し、物語は焼き込みません。種類ごとに `src/templates/catalog.ts` の型があり、言語は `en` と `ja` で同じ欄を使います。ライブラリは `render(fact, options)` で文を作ります。静的な JSON には、ライブラリ無しのページ用に既定の一文（`text` / `textJa`）も入れます。
+事実は **欄** として保存し、物語は焼き込みません。種類ごとに `src/templates/catalog*.ts` の型があり、言語は `en` と `ja` で同じ欄を使います。ライブラリは `render(fact, options)` で文を作ります。静的な JSON には、ライブラリ無しのページ用に既定の一文（`text` / `textJa`）も入れます。
 
 身元は `recordId` と型付きの参照です。無い都市、栄誉、年、存命や死去を型が補いません。
 
@@ -111,7 +111,7 @@
 
 ### 言葉の置き場
 
-`render.ts`、`run.ts`、`mergeEvents.ts` には文言を書きません。文の形は `src/templates/catalog.ts` の行、そこに差し込む部品（「（延長）」「34歳で」「。…の本拠地」など）は `src/templates/phrases.ts` の行です。部品には言い換えを並べられ、`fixed` は常に最初のものを使うので、公開済みの既定の一文は動きません。三つのファイルに文の言葉が混ざると、テストが失敗します。
+`render.ts`、`run.ts`、`mergeEvents.ts` には文言を書きません。文の形は `src/templates/catalog*.ts` の行、そこに差し込む部品（「（延長）」「34歳で」「。…の本拠地」など）は `src/templates/phrases.ts` の行です。部品には言い換えを並べられ、`fixed` は常に最初のものを使うので、公開済みの既定の一文は動きません。三つのファイルに文の言葉が混ざると、テストが失敗します。
 
 ### 履歴の行
 
@@ -125,4 +125,4 @@
 
 ## 型を足す
 
-`src/templates/catalog.ts` に行を足し、`test/templates.test.ts` で存命・死去・不明と欠けた欄を試します。「今日」「この日」「N歳になる」と言う型には `day: true` を付けます。それ以外の型は `{dateLead}`、`{leadIn}`、`{dateOn}`、`{date}` のどれかで日付を書きます。日本語の文は `locale: "ja"` の行だけに書きます。
+`src/templates/catalog*.ts` に行を足し、`test/templates.test.ts` で存命・死去・不明と欠けた欄を試します。「今日」「この日」「N歳になる」と言う型には `day: true` を付けます。それ以外の型は `{dateLead}`、`{leadIn}`、`{dateOn}`、`{date}` のどれかで日付を書きます。日本語の文は `locale: "ja"` の行だけに書きます。

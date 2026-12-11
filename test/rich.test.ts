@@ -13,7 +13,7 @@ for (const name of readdirSync(dir)) records.push(...(JSON.parse(readFileSync(`$
 
 const tokens = (text: string): string[] => text.normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 const literals = (file: string): string => [...readFileSync(file, "utf8").matchAll(/"((?:[^"\\\n]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g)].map((m) => m[1] ?? m[2] ?? "").join(" ");
-const committed = new Set(["src/templates/catalog.ts", "src/templates/phrases.ts", "src/templates/positions.ts", "src/templates/titles.ts", "src/templates/render.ts"].flatMap((f) => tokens(literals(f))));
+const committed = new Set(["src/templates/catalog.ts", "src/templates/catalog-events.ts", "src/templates/catalog-milestones.ts", "src/templates/phrases.ts", "src/templates/positions.ts", "src/templates/titles.ts", "src/templates/render.ts"].flatMap((f) => tokens(literals(f))));
 
 /** Words and numbers a record's own fields can supply, with its text and links left out. */
 function held(record: OnThisDayRecord): Set<string> {

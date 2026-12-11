@@ -2,7 +2,7 @@
 
 # Sentence templates
 
-Facts store **fields**, not a baked story. Each fact type has committed templates in `src/templates/catalog.ts`, one set per language (`en`, `ja`). The library renders a sentence with `render(fact, options)`. Static JSON feeds still include one default sentence (`text` / `textJa`) so a page without the library can show a line.
+Facts store **fields**, not a baked story. Each fact type has committed templates in `src/templates/catalog*.ts`, one set per language (`en`, `ja`). The library renders a sentence with `render(fact, options)`. Static JSON feeds still include one default sentence (`text` / `textJa`) so a page without the library can show a line.
 
 Identity stays on `recordId` and the typed refs. Templates never invent a missing city, honour, year, or living/dead status.
 
@@ -172,7 +172,7 @@ Clubs of a team sport take “the” (“The Chicago Bears defeated the Washingt
 
 ### Where the words live
 
-No phrase is written in `render.ts`, `run.ts` or `mergeEvents.ts`. Sentence shapes are rows in `src/templates/catalog.ts`. Pieces slotted into them (“in overtime”, “aged 34”, “; home of the …”, “No. 3 overall”) are rows in `src/templates/phrases.ts`; a piece may list alternates, and `fixed` always takes the first, so a published default sentence never moves. A test scans the three files for sentence words and fails on any. Only the rows of the closed `record.event` list that read as a verb (set, held, equalled, surpassed) are said; `rescinded` and `title-reassigned` are skipped rather than printed raw.
+No phrase is written in `render.ts`, `run.ts` or `mergeEvents.ts`. Sentence shapes are rows in `src/templates/catalog*.ts`. Pieces slotted into them (“in overtime”, “aged 34”, “; home of the …”, “No. 3 overall”) are rows in `src/templates/phrases.ts`; a piece may list alternates, and `fixed` always takes the first, so a published default sentence never moves. A test scans the three files for sentence words and fails on any. Only the rows of the closed `record.event` list that read as a verb (set, held, equalled, surpassed) are said; `rescinded` and `title-reassigned` are skipped rather than printed raw.
 
 ### History rows
 
@@ -186,7 +186,7 @@ Known gap: the default sentences stored in the published fact shards (`text`, `t
 
 ## Adding a template
 
-1. Add a row to `TEMPLATES` in `src/templates/catalog.ts` (a new kind also goes into `TEMPLATE_TYPES` and needs three rows per language) with a new `id` (unique per type+locale), `needs`, `gate`, and `pattern`.
+1. Add a row to `TEMPLATES` in `src/templates/catalog*.ts` (a new kind also goes into `TEMPLATE_TYPES` and needs three rows per language) with a new `id` (unique per type+locale), `needs`, `gate`, and `pattern`.
 2. Tokens are `{field}` names from `fieldsOf` in `src/templates/render-fields.ts`. If the fact lacks a field, omit it from the pattern or list it in `needs` so the row is skipped.
 3. Mark at most one `role: "default"` per type+locale+gate and context. `fixed` prefers a matching non-neutral default, else the neutral default. A pattern that says “today”, “on this day”, “N years ago today” or “turns N” takes `day: true`; every other pattern must hold `{dateLead}`, `{leadIn}`, `{dateOn}` or `{date}` so it names the fact's date when it is read on another day.
 4. Add tests in `test/templates.test.ts` for living, deceased, unknown, and the missing-field skip.

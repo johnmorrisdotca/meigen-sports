@@ -31,7 +31,6 @@ const KNOWN_OVER: Partial<Record<string, number>> = {
   // Python files and one big table, not split yet (MODULES-322 to MODULES-324).
   "pipeline/wikidata_dump_people.py": 691,
   "pipeline/fetch_priority_pages.py": 554,
-  "src/templates/catalog.ts": 1032,
 };
 
 const files = execFileSync("git", ["ls-files", "-z"], { encoding: "utf8" })
