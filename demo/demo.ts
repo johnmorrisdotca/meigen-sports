@@ -7,7 +7,7 @@ import { startExplore } from "./explore.ts";
 import { bannerMark, flagMark, trophyMark } from "./marks.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import type { PickMode } from "../src/index.ts";
-import { credit, factCredit, monthDayLocal, shuffle } from "./credit.ts";
+import { credit, factCredit, shuffle } from "./credit.ts";
 import { pickVariedFacts } from "./variety.ts";
 import type { MeigenRecord } from "../src/types.ts";
 import type { Catalogue } from "../src/catalogue.ts";
@@ -68,6 +68,8 @@ for (const slug of slugs) {
 for (const tag of FAV_TAGS) {
   const option = document.createElement("option"); option.value = tag; option.textContent = tag; favCategory.append(option);
 }
+function pad(n: number): string { return String(n).padStart(2, "0"); }
+export function monthDayLocal(now: Date): string { return `${pad(now.getMonth() + 1)}-${pad(now.getDate())}`; }
 let wordingSeed = 0;
 function nextSeed(): string {
   return `demo:${Date.now()}:${++wordingSeed}:${Math.random()}`;

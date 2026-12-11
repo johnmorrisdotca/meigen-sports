@@ -24,12 +24,8 @@ const NOT_COUNTED = [
 const KNOWN_OVER: Partial<Record<string, number>> = {
   // Family files, copied from johnmorrisdotca/.github; split there and synced (MODULES-276, MODULES-277, MODULES-325).
   "src/family-backgrounds.ts": 554,
-  // Changed by another session today (MODULES-318 to MODULES-321).
-  "src/facts.ts": 613,
-  "src/load.ts": 771,
+  // Not split yet (MODULES-321).
   "pipeline/convert_extract.py": 2293,
-  // Python files and one big table, not split yet (MODULES-322 to MODULES-324).
-  "pipeline/fetch_priority_pages.py": 554,
 };
 
 const files = execFileSync("git", ["ls-files", "-z"], { encoding: "utf8" })

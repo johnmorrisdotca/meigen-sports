@@ -1,8 +1,6 @@
 import type { OnThisDayRecord } from "../src/schema.ts";
 import type { MeigenRecord } from "../src/types.ts";
 
-function pad(n: number): string { return String(n).padStart(2, "0"); }
-export function monthDayLocal(now: Date): string { return `${pad(now.getMonth() + 1)}-${pad(now.getDate())}`; }
 export function credit(record: MeigenRecord) {
   const p = document.createElement("p"); p.className = "credit";
   const link = document.createElement("a"); link.href = record.source.url; link.target = "_blank"; link.rel = "noreferrer noopener"; link.textContent = record.source.title;

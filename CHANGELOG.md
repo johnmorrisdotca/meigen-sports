@@ -4,6 +4,7 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Source: `facts.ts`, `load.ts`, the sentence catalog, the demo and four pipeline scripts are split so that no file but `convert_extract.py` and the family backgrounds is over 500 lines. The package entries and every export are the same: `src/load.ts` and `src/index.ts` still export each name, and the catalog is the same 199 rows in the same order.
 - Demo pages have a shared header and credits link, and use kazoku-ui 1.3.0 for the family stylesheet and docs generator.
 - The line-count and README example checks now run as TypeScript with Node's built-in type stripping.
 
