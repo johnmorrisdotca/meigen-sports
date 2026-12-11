@@ -1,10 +1,10 @@
 #!/bin/bash
 # Runs extract_final_context.sql against a scratch Postgres (never DS1) and checks the answers.
-# Container meigen-063-scratch on 127.0.0.1:7403 (this package's port block), removed by name when done.
+# Container meigen-063-scratch on 127.0.0.1:7179 (this package's port block), removed by name when done.
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 NAME=meigen-063-scratch
-PORT="${MEIGEN_SCRATCH_PORT:-7403}"
+PORT="${MEIGEN_SCRATCH_PORT:-7179}"
 export PGHOST=127.0.0.1 PGPORT="$PORT" PGUSER=postgres PGDATABASE=postgres PGSSLMODE=disable
 cleanup() { docker rm -f "$NAME" >/dev/null 2>&1 || true; }
 trap cleanup EXIT

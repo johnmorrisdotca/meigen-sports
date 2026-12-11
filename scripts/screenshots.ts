@@ -1,6 +1,6 @@
 // The demo's pictures (`pnpm images`, which builds the site first) and the family's thumbnail, dark thumbnail and icon (docs/images/thumbnail.png,
 // thumbnail-dark.png, icon.png; scripts/family-thumbnail.mjs). `node scripts/screenshots.ts --thumbnail` takes only those three, with no server.
-// The demo is served on port 7401, or TEST_PORT (this package's own block: a worktree takes 7402 and up).
+// The demo is served on port 7177, or TEST_PORT (this package's own block: a worktree takes 7182 and up).
 import { spawn } from "node:child_process";
 import { mkdirSync, readFileSync } from "node:fs";
 import { createServer } from "node:net";
@@ -11,7 +11,7 @@ import type { OnThisDayRecord } from "../src/index.ts";
 import { captureDrawing, composeThumbnails } from "./family-thumbnail.mjs";
 
 const onlyThumbnail = process.argv.includes("--thumbnail");
-const port = Number(process.env.TEST_PORT ?? 7401);
+const port = Number(process.env.TEST_PORT ?? 7177);
 const root = process.cwd();
 const output = `${root}/docs/images`;
 if (!onlyThumbnail) {

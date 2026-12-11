@@ -651,14 +651,14 @@ Meigen Sports is one of forty-three packages, each made for the same site, each 
 ```sh
 pnpm install
 pnpm check          # lint, types, tests, the build and the packed package
-pnpm dev            # the demo on http://127.0.0.1:7400/
+pnpm dev            # the demo on http://127.0.0.1:7175/
 pnpm test:demo      # the demo in a real browser
 pnpm test:readme    # the README's and the docs' examples
 pnpm screenshots    # retake the README's demo pictures
 pnpm images:showcase # redraw the calendar, layout, gallery and moving pictures
 ```
 
-This package owns local ports 7400 to 7499 (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
+This package owns local ports 7175 to 7199 (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
 
 ## Contributing
 

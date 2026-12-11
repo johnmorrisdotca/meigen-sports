@@ -41,7 +41,7 @@ This repo is one of the family of John Morris's npm packages. The rules every pa
 | Repo | `johnmorrisdotca/meigen-sports` |
 | Board | `modules` (Modules and misc; see the one-home table in spx-stats `docs/package-work.md`) |
 | Title prefix and `--area` | `meigen-sports` |
-| Ports | 7400 to 7499: 7401 and up for the demo and the tests (check the port first) |
+| Ports | 7175 to 7199: 7175 the demo and dev, 7176 the tests, 7177 the pictures, 7178 and up for scratch databases, worktrees and anything else (check the port first) |
 | Checks before a push | `pnpm check`, `pnpm test:readme`, `pnpm test:demo` |
 | Release | `release.yml` → `reusable-release.yml` (its check also builds the site and runs the live-data and golden-fact checks); trusted publisher entry: `release.yml` |
 | Hand-off project | `meigen-sports` |
