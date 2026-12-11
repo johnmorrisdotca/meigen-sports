@@ -1,9 +1,9 @@
 // The demo's own tests: a real browser, real taps. `pnpm test:demo` builds the demo and runs them.
-// The server is scripts/dev.ts on port 7401: this package's block of ports is 7400 to 7499, and tests use 7401 and up.
+// The server is scripts/dev.ts on port 7176: this package's block of ports is 7175 to 7199, and tests use 7176 and up.
 import { defineConfig, devices } from "@playwright/test";
 
-// This package's ports are 7400 to 7499; tests use 7401 unless TEST_PORT names another (a worktree takes its own).
-const port = Number(process.env.TEST_PORT ?? 7401);
+// This package's ports are 7175 to 7199; tests use 7176 unless TEST_PORT names another (a worktree takes its own).
+const port = Number(process.env.TEST_PORT ?? 7176);
 const phone = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true };
 
 export default defineConfig({

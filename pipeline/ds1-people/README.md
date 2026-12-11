@@ -5,7 +5,7 @@ release the small core tables.
 
 **Do not apply from this worktree with `ds1-apply.sh` unless you are the coordinating
 session.** Agents tested on scratch Postgres only (container `spx-meigen-people-scratch`,
-port 7742, removed by name).
+port 7180, removed by name).
 
 ## Names (checked free)
 

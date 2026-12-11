@@ -25,8 +25,8 @@ Bug reports and ideas go in the
   No SPX, SPXN or SPXIS mark belongs in this MIT package.
 - **Static readers only.** Public consumers use versioned static JSON. Do not add per-reader database calls, Supabase writes or credentials to package code.
 - **Needs Node 22 or later** to use the package, and **22.18 or later** to work on it: the tests, the scripts (`scripts/*.ts`) and the demo's server run TypeScript directly with Node's own type stripping, with no `tsx` and no build step. So the TypeScript in `scripts/`, `test/`, `e2e/` and `demo/` uses only syntax that can be erased: no `enum`, no `namespace`, no constructor parameter properties (`erasableSyntaxOnly` rejects them), `import type` for types, and a `.ts` extension on every relative import. `pnpm typecheck` checks all of it. The demo's scripts (`demo/*.ts`) run in a browser, so `scripts/page.ts` builds them with esbuild into `.js`.
-- **Ports.** This package owns local ports 7400 to 7499 and nothing outside them. The demo's server is on 7400 (`scripts/dev.ts`),
-  the tests' on 7401 (`playwright.config.ts`; `TEST_PORT` names another, so that two worktrees do not meet), and any other server or worktree takes 7402 and up.
+- **Ports.** This package owns local ports 7175 to 7199 and nothing outside them. The demo's server is on 7175 (`scripts/dev.ts`),
+  the tests' on 7176 (`playwright.config.ts`; `TEST_PORT` names another, so that two worktrees do not meet), and any other server or worktree takes 7178 and up.
   Check with `lsof -iTCP:<port> -sTCP:LISTEN` first, and stop a server by its process id, never by name.
 
 ## Pull requests
@@ -45,9 +45,9 @@ pnpm test:readme    # run the examples of the README and of docs/ against the bu
 pnpm data:report    # show generated seed counts and date coverage
 pnpm data:check     # verify generated data matches its reviewed sources
 pnpm data:days      # facts, sports and kinds per day (October 20 and all 366 days): run before and after a data or ranking change
-pnpm test:extract   # the DS1 person extractors on a scratch Postgres in Docker (port 7402), never DS1
+pnpm test:extract   # the DS1 person extractors on a scratch Postgres in Docker (port 7178), never DS1
 pnpm screenshots    # the README's pictures, into docs/images
-pnpm dev            # the demo on http://127.0.0.1:7400/
+pnpm dev            # the demo on http://127.0.0.1:7175/
 ```
 
 ## Versions and ids

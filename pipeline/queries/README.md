@@ -29,4 +29,4 @@ python3 -I pipeline/page_extract.py pipeline/queries/extract_final_context.sql
 python3 -I pipeline/convert_extract.py && pnpm data
 ```
 
-`bash pipeline/test_final_context_sql.sh` (`pnpm test:finalcontext`) checks it on a scratch Postgres on port 7403 (never DS1).
+`bash pipeline/test_final_context_sql.sh` (`pnpm test:finalcontext`) checks it on a scratch Postgres on port 7179 (never DS1).

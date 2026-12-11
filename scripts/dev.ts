@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import process from "node:process";
-const port = Number(process.env.PORT ?? 7400); if (!Number.isInteger(port) || port < 7400 || port > 7499) throw new Error("Port must be in 7400–7499");
+const port = Number(process.env.PORT ?? 7175); if (!Number.isInteger(port) || port < 7175 || port > 7199) throw new Error("Port must be in 7175–7199");
 const root = resolve("site");
 const types: Record<string, string> = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".txt": "text/plain", ".svg": "image/svg+xml", ".md": "text/markdown; charset=utf-8" };
 createServer(async (req, res) => {
