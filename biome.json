@@ -55,6 +55,12 @@
       "linter": {
         "rules": { "a11y": { "noNoninteractiveTabindex": "off" } }
       }
+    },
+    {
+      "includes": ["examples/react/TodayCard.tsx"],
+      "linter": {
+        "rules": { "security": { "noDangerouslySetInnerHtml": "off" } }
+      }
     }
   ]
 }

@@ -660,7 +660,7 @@ pnpm screenshots    # retake the README's demo pictures
 pnpm images:showcase # redraw the calendar, layout, gallery and moving pictures
 ```
 
-The Vitest coverage floor covers lines, branches, functions and statements. Coverage thresholds may only rise. Playwright checks screenshots against Linux x64 Chromium baselines and runs axe in Chromium and WebKit. To refresh the baselines, use the Playwright image pinned in [CI](./.github/workflows/ci.yml) and run `TEST_PORT=7176 pnpm test:demo e2e/quality.demo.ts --project chromium-desk --update-snapshots`.
+The Vitest coverage floor covers lines, branches, functions and statements. Coverage thresholds may only rise. Playwright checks screenshots against Linux x64 Chromium baselines and runs axe in Chromium and WebKit. To refresh the baselines, run `TEST_PORT=7176 pnpm test:demo e2e/quality.demo.ts --project chromium-desk --update-snapshots` in the Playwright image pinned in the [CI workflow](./.github/workflows/ci.yml).
 
 This package owns local ports 7175 to 7199 (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
 
