@@ -35,14 +35,20 @@ const views = [
 ];
 
 for (const view of views) {
-  test(`${view.name} meets WCAG 2.2 AA axe checks`, async ({ page }) => {
+  test(`${view.name} meets WCAG 2.2 AA axe checks`, async ({ page, browserName }) => {
     test.setTimeout(60_000);
     await page.clock.setFixedTime(new Date("2026-10-20T12:00:00Z"));
     await page.goto(view.url);
     await expect(page.locator(view.ready).first()).toBeVisible();
-    const { violations } = await new AxeBuilder({ page })
-      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
-      .analyze();
+    const axe = new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]);
+    if (view.file === "builder.png") {
+      const preview = page.locator("#embed-panel iframe");
+      await preview.scrollIntoViewIfNeeded();
+      await expect(preview.contentFrame().locator("#card")).toHaveAttribute("data-state", "ready");
+      // WebKit can hang opening the results tab. The preview is same-origin.
+      if (browserName === "webkit") axe.setLegacyMode();
+    }
+    const { violations } = await axe.analyze();
     expect(violations.map(({ id, nodes }) => ({
       id,
       nodes: nodes.map(({ target, failureSummary }) => ({ target, failureSummary })),
