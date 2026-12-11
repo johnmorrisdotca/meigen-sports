@@ -7,6 +7,7 @@ import { startExplore } from "./explore.ts";
 import { bannerMark, flagMark, trophyMark } from "./marks.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import type { PickMode } from "../src/index.ts";
+import { credit, factCredit, monthDayLocal, shuffle } from "./credit.ts";
 import { pickVariedFacts } from "./variety.ts";
 import type { MeigenRecord } from "../src/types.ts";
 import type { Catalogue } from "../src/catalogue.ts";
@@ -67,24 +68,6 @@ for (const slug of slugs) {
 for (const tag of FAV_TAGS) {
   const option = document.createElement("option"); option.value = tag; option.textContent = tag; favCategory.append(option);
 }
-function pad(n: number): string { return String(n).padStart(2, "0"); }
-function monthDayLocal(now: Date): string { return `${pad(now.getMonth() + 1)}-${pad(now.getDate())}`; }
-function credit(record: MeigenRecord) {
-  const p = document.createElement("p"); p.className = "credit";
-  const link = document.createElement("a"); link.href = record.source.url; link.target = "_blank"; link.rel = "noreferrer noopener"; link.textContent = record.source.title;
-  p.append(`${record.speaker ?? record.date ?? ""} · `, link, ` · ${record.source.licence}`); return p;
-}
-function factCredit(record: OnThisDayRecord) {
-  const p = document.createElement("p"); p.className = "credit";
-  const label = record.source.attribution || record.source.sourceId;
-  if (record.source.url) {
-    const link = document.createElement("a"); link.href = record.source.url; link.target = "_blank"; link.rel = "noreferrer noopener"; link.textContent = label;
-    p.append(link, ` · ${record.source.licence}`);
-  } else {
-    p.textContent = `${label} · ${record.source.licence}`;
-  }
-  return p;
-}
 let wordingSeed = 0;
 function nextSeed(): string {
   return `demo:${Date.now()}:${++wordingSeed}:${Math.random()}`;
@@ -131,15 +114,6 @@ function drawFacts(box: HTMLElement, records: readonly OnThisDayRecord[], asOf?:
     for (const tag of tagsOf(fact)) { const li = document.createElement("li"); li.className = "tag"; li.textContent = tag; tags.append(li); }
     article.append(p, tags, factCredit(fact)); box.append(article);
   }
-}
-function shuffle<T>(records: readonly T[]): T[] {
-  const copy = records.slice();
-  for (let i = copy.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    const a = copy[i]!, b = copy[j]!;
-    copy[i] = b; copy[j] = a;
-  }
-  return copy;
 }
 function localFeed() {
   return { baseUrl: new URL("./", location.href).href, dataVersion: DATA_VERSION, fetch: window.fetch.bind(window) };

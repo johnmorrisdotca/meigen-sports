@@ -26,7 +26,6 @@ const KNOWN_OVER: Partial<Record<string, number>> = {
   "src/family-backgrounds.ts": 554,
   // Changed by another session today (MODULES-318 to MODULES-321).
   "src/facts.ts": 613,
-  "demo/demo.ts": 515,
   "src/load.ts": 771,
   "pipeline/convert_extract.py": 2293,
   // Python files and one big table, not split yet (MODULES-322 to MODULES-324).
