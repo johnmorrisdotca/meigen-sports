@@ -693,7 +693,7 @@ def add_captions(rows: list[dict]) -> list[dict]:
 
 
 def name_letters(name: str) -> set[str]:
-    """The files a person is in: the first letter of the first word of his name and of the last (a to z, else `_`). The same rule as `nameLetters` in src/load.ts."""
+    """The files a person is in: the first letter of the first word of his name and of the last (a to z, else `_`). The same rule as `nameLetters` in src/load-people.ts."""
     folded = "".join(c for c in unicodedata.normalize("NFKD", name) if not unicodedata.combining(c)).lower()
     words = re.findall(r"[^\W_]+", folded)
     out = set()
@@ -2175,7 +2175,7 @@ def lay_out(facts: list[dict], meta: dict) -> int:
     by_letter: dict[str, list[dict]] = defaultdict(list)
     for entry in people_by_key.values():
         entry["ids"] = sorted(set(entry["ids"]))
-        # In the file of the first letter of his first name and of his last (a reader types either): `nameLetters` in src/load.ts says the same.
+        # In the file of the first letter of his first name and of his last (a reader types either): `nameLetters` in src/load-people.ts says the same.
         for letter in name_letters(entry["n"]):
             by_letter[letter].append(entry)
     for letter, entries in sorted(by_letter.items()):
