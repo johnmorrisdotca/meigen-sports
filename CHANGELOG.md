@@ -4,10 +4,13 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-12
+
 - Docs: eleven lines of the Japanese record-schema and templates guides are reworded in plainer Japanese (for example, "deterministic" was written as a word that means "decisive"). The meaning of the rules is the same.
 - Source: `facts.ts`, `load.ts`, the sentence catalog, the demo, `convert_extract.py` (now it and seven `convert_*.py` files) and four more pipeline scripts are split so that no file but the family backgrounds is over 500 lines. The package entries and every export are the same: `src/load.ts` and `src/index.ts` still export each name, and the catalog is the same 199 rows in the same order.
 - Demo pages have a shared header and credits link, and use kazoku-ui 1.3.0 for the family stylesheet and docs generator.
 - The line-count and README example checks now run as TypeScript with Node's built-in type stripping.
+- Tests: the Python pipeline tests follow the moved date reader and the rights field. No pipeline output changes.
 
 ## [1.0.1] - 2026-12-06
 
