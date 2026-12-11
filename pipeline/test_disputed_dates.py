@@ -39,15 +39,15 @@ def death(qid: str, born: str, died: str, age: int) -> dict:
 
 class Mark(unittest.TestCase):
     def setUp(self):
-        convert.DISPUTED.clear()
-        convert.DISPUTED.update({
+        convert.convert_shared.DISPUTED.clear()
+        convert.convert_shared.DISPUTED.update({
             "Q1": {"birth": ["1929-10-21", "1929-10-22"], "death": ["1990-03-20", "1990-03-21"]},
             "Q2": {"birth": ["1950-06-01", "1951-06-01"]},
         })
 
     def test_a_birthday_fact_says_the_other_births_and_the_other_deaths(self):
         row = birthday("Q1", "1929-10-22", "1990-03-20")
-        convert.mark_disputed(row)
+        convert.convert_records.mark_disputed(row)
         self.assertEqual(row["dateAlternatives"], ["1929-10-21"])
         self.assertEqual(row["deathDateAlternatives"], ["1990-03-21"])
         self.assertNotIn("birthDateAlternatives", row)
@@ -56,7 +56,7 @@ class Mark(unittest.TestCase):
 
     def test_a_death_fact_says_the_other_deaths_the_other_births_and_the_ages_they_leave_open(self):
         row = death("Q1", "1929-10-22", "1990-03-20", 60)
-        convert.mark_disputed(row)
+        convert.convert_records.mark_disputed(row)
         self.assertEqual(row["dateAlternatives"], ["1990-03-21"])
         self.assertEqual(row["birthDateAlternatives"], ["1929-10-21"])
         self.assertNotIn("deathDateAlternatives", row)
@@ -66,14 +66,14 @@ class Mark(unittest.TestCase):
 
     def test_an_age_the_dates_change_is_listed(self):
         row = death("Q2", "1950-06-01", "1990-01-01", 39)
-        convert.mark_disputed(row)
+        convert.convert_records.mark_disputed(row)
         self.assertEqual(row["ageAlternatives"], [38])
         self.assertEqual(row["birthDateAlternatives"], ["1951-06-01"])
         self.assertNotIn("dateAlternatives", row)
 
     def test_a_death_fact_whose_own_day_is_certain_is_still_marked_for_the_birth_it_carries(self):
         row = death("Q2", "1951-06-01", "1990-07-01", 39)
-        convert.mark_disputed(row)
+        convert.convert_records.mark_disputed(row)
         self.assertEqual(row["birthDateAlternatives"], ["1950-06-01"])
         self.assertTrue(row["dateDisputed"])
         self.assertNotIn("dateAlternatives", row)
@@ -81,12 +81,12 @@ class Mark(unittest.TestCase):
     def test_a_fact_nobody_disputes_is_left_alone(self):
         for row in (birthday("Q9", "1929-10-22"), death("Q9", "1929-10-22", "1990-03-20", 60), {"recordId": "x", "category": "game-on-day"}):
             before = dict(row)
-            convert.mark_disputed(row)
+            convert.convert_records.mark_disputed(row)
             self.assertEqual(row, before)
 
     def test_a_date_that_is_not_one_of_wikidatas_stops_the_build(self):
         with self.assertRaises(SystemExit):
-            convert.mark_disputed(birthday("Q1", "1929-10-23"))
+            convert.convert_records.mark_disputed(birthday("Q1", "1929-10-23"))
 
 
 class Audit(unittest.TestCase):

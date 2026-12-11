@@ -2,6 +2,8 @@
 
 This pipeline is separate from the pure library. No timer, worker, database provisioning or paid service is created. It never contacts Supabase. All commands default to dry-run and read no credential files or keychains. The initial DS1 archive and candidate load completed on 2026-10-15: 99 source retrievals, 95 distinct raw hashes and 184 candidate records. Stored byte hashes and a complete DS1 read-back export were verified. The original bytes also have hash-verified copies in the existing local Dropbox raw-backup folder; remote synchronization was not independently confirmed. Turso has not been loaded or exercised against its live server.
 
+`convert_extract.py` is the converter you run. The code it runs sits in the `convert_*.py` files beside it: `convert_shared` (paths and settings), `convert_records` (reading the extracts, one fact's own fields), `convert_finish` (tags, series, trophies, links, captions), `convert_people` (people and dump facts), `convert_dated` (retired numbers, All-Star Games, feats, dated names), `convert_index` (names, merges, ranking) and `convert_layout` (the shards).
+
 
 ## Historic World Cup archive (21 files) and dataset 0.2.0
 

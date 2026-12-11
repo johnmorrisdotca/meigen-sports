@@ -18,8 +18,8 @@ test("every stored sentence is the library's own: one source of wording", () => 
 });
 
 test("the converter holds no sentence templates of its own", () => {
-  const source = readFileSync("pipeline/convert_extract.py", "utf8");
+  const source = readdirSync("pipeline").filter((name) => /^convert_.*\.py$/.test(name)).map((name) => readFileSync(`pipeline/${name}`, "utf8")).join("\n");
   for (const phrase of [" beat ", "won the ", "was born on this day", "died on this day", "began this", "drew "]) {
-    assert.ok(!source.includes(phrase), `convert_extract.py still words facts: "${phrase}"`);
+    assert.ok(!source.includes(phrase), `the converter still words facts: "${phrase}"`);
   }
 });

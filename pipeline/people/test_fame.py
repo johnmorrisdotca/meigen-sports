@@ -79,7 +79,7 @@ class Committed(unittest.TestCase):
             self.assertEqual(r["fame_rank"], r["old_rank"], r["name"])
 
     def test_the_namesake_items_are_the_converters_blocked_ones(self):
-        text = (ROOT / "pipeline/convert_extract.py").read_text(encoding="utf-8")
+        text = (ROOT / "pipeline/convert_shared.py").read_text(encoding="utf-8")
         blocked = set(re.findall(r"Q\d+", re.search(r"BLOCKED_QIDS = \{([^}]*)\}", text).group(1)))
         self.assertTrue(fame.NAMESAKES <= blocked)
 
