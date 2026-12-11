@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "vitest";
 import { BACKGROUND_PRESETS, FAMILY_BACKGROUNDS_VERSION, backgroundSvg } from "../src/family-backgrounds.ts";
 
 /** The sha256 of src/family-backgrounds.ts at FAMILY_BACKGROUNDS_VERSION: the same as in taisen-brackets' test/family-backgrounds.test.ts. */

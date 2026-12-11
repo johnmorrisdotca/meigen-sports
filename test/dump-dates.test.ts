@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import test from "node:test";
+import { test } from "vitest";
 import { calendarDayInZone, factsFor } from "../src/index.ts";
 import { offline } from "../src/data/offline.ts";
 import { Facts } from "../scripts/golden.ts";

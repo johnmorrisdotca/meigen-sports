@@ -66,7 +66,8 @@ const serve = async (page: Page, origin: string, folder: string, prefix = ""): P
 
 let browser: Promise<Browser> | undefined;
 const opened = async (run: (page: Page, errors: string[]) => Promise<void>): Promise<void> => {
-  const running = await (browser ??= chromium.launch());
+  browser ??= chromium.launch();
+  const running = await browser;
   const context = await running.newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   const errors: string[] = [];

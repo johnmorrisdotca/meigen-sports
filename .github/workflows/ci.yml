@@ -25,6 +25,12 @@ jobs:
         run: node scripts/check-golden.ts site/data/v1/0.1.0/facts
   demo:
     runs-on: ubuntu-latest
+    container:
+      # Match the browser, system fonts and rasterizer used to make the baselines.
+      image: mcr.microsoft.com/playwright:v1.64.1-noble
+      options: --ipc=host
+    env:
+      TEST_PORT: 7176
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -33,7 +39,6 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium webkit
       - name: The demo, played in Chromium and WebKit at a phone's width and a desk's
         run: pnpm test:demo
       - name: Every way to use it (a script tag, Vite, webpack, React, Vue, Svelte, Angular, an iframe, TypeScript, Node), from the package as npm packs it

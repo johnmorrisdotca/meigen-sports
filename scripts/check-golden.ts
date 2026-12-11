@@ -2,7 +2,7 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import process from "node:process";
 import { OFFLINE_BUILD, offline } from "../src/data/offline.ts";
-import { Facts, describe, failures, loadEverLocked, loadGolden, loadLocked } from "./golden.ts";
+import { Facts, describe as describeGolden, failures, loadEverLocked, loadGolden, loadLocked } from "./golden.ts";
 
 /**
  * node scripts/check-golden.ts [factsDir] [--lock]
@@ -26,7 +26,7 @@ if (process.argv.includes("--lock")) {
   console.log(`Locked the paths of ${Object.keys(locked).length} golden facts (paths are added, never removed).`);
 }
 const { report, problems } = failures(golden, new Facts(dir), new Set(offline.map((r) => r.recordId)), loadLocked(), offline, loadEverLocked());
-console.log(`${describe(golden, report)}\n  against ${dir}`);
+console.log(`${describeGolden(golden, report)}\n  against ${dir}`);
 if (problems.length) {
   console.error(`\n${problems.length} golden fact problem(s):\n- ${problems.slice(0, 80).join("\n- ")}${problems.length > 80 ? `\n- ... and ${problems.length - 80} more` : ""}`);
   process.exit(1);

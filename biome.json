@@ -1,0 +1,60 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "extends": ["@johnmorrisdotca/kazoku-ui/biome.json"],
+  "files": {
+    "includes": [
+      "**/*.js",
+      "**/*.mjs",
+      "**/*.ts",
+      "**/*.mts",
+      "**/*.tsx",
+      "**/*.css",
+      "**/*.html",
+      "!src/data",
+      "!scripts/check-standard.mjs",
+      "!scripts/family-thumbnail.mjs",
+      "!e2e/docs-site.demo.mjs"
+    ]
+  },
+  "html": { "experimentalFullSupportEnabled": true },
+  "assist": { "enabled": false },
+  "linter": {
+    "domains": { "react": "recommended" },
+    "rules": {
+      "performance": { "noDelete": "error" },
+      "style": { "noNonNullAssertion": "off" }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["demo/index.html", "demo/catalogue.html"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "useAnchorContent": "off",
+            "useHeadingContent": "off",
+            "useSemanticElements": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["demo/index.html"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "noLabelWithoutControl": "off",
+            "noNoninteractiveTabindex": "off",
+            "noNoninteractiveElementToInteractiveRole": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["demo/catalogue.html"],
+      "linter": {
+        "rules": { "a11y": { "noNoninteractiveTabindex": "off" } }
+      }
+    }
+  ]
+}

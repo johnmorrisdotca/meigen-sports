@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { test } from "node:test";
+import { test } from "vitest";
 import { collectWorldCupSeed, matchCaption, normalizeScore } from "../scripts/worldcup-archive.ts";
 
 const digest = (buf: Buffer): string => createHash("sha256").update(buf).digest("hex");

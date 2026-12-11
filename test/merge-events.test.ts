@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { history } from "../src/data/history.ts";
 import { historyOnDate } from "../src/index.ts";
 import {

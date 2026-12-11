@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { test } from "vitest";
 import { CALENDAR_THEME_ALIASES, CALENDAR_THEME_LABELS, CALENDAR_THEMES, CALENDAR_YEAR_MIN, calendarIcon, calendarLayout, calendarMoon, calendarThemeOf, calendarWeekend } from "../src/calendarIcon.ts";
 import type { CalendarTheme } from "../src/calendarIcon.ts";
 

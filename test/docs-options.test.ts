@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { CALENDAR_THEMES } from "../src/index.ts";
 
 /** The names of the fields an exported interface declares (`  month: number;`, `  readonly day?: number;`). */

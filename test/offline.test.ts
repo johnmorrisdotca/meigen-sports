@@ -3,7 +3,7 @@ import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writ
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import test from "node:test";
+import { test } from "vitest";
 import { OFFLINE_BUILD, offline } from "../src/data/offline.ts";
 import { factsFor, today } from "../src/facts.ts";
 import { LEGEND, significance } from "../src/rank.ts";

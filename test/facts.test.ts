@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { calendarDayInZone, factsFor, kindTagsOf, tagsOf, today, uniqueRecordIds } from "../src/facts.ts";
 import { rankFeed } from "../src/rank.ts";
 import { randomFacts } from "../src/pick.ts";

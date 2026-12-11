@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { japaneseHoliday, japaneseHolidaysOf, oldCalendarDate, rokuyoOf, ROKUYO } from "../src/japaneseCalendar.ts";
 
 const names = (year: number): string[] => [...(japaneseHolidaysOf(year) ?? [])].map(([date, name]) => `${date.slice(5)} ${name.ja}`).sort();
@@ -7,8 +7,8 @@ const names = (year: number): string[] => [...(japaneseHolidaysOf(year) ?? [])].
 test("equinox days follow the Observatory's formula, 2020 to 2030", () => {
   const vernal = [20, 20, 21, 21, 20, 20, 20, 21, 20, 20, 20];
   const autumnal = [22, 23, 23, 23, 22, 23, 23, 23, 22, 23, 23];
-  vernal.forEach((d, i) => assert.equal(japaneseHoliday(2020 + i, 3, d)?.ja, "春分の日", `${2020 + i}-03-${d}`));
-  autumnal.forEach((d, i) => assert.equal(japaneseHoliday(2020 + i, 9, d)?.ja, "秋分の日", `${2020 + i}-09-${d}`));
+  vernal.forEach((d, i) => { assert.equal(japaneseHoliday(2020 + i, 3, d)?.ja, "春分の日", `${2020 + i}-03-${d}`); });
+  autumnal.forEach((d, i) => { assert.equal(japaneseHoliday(2020 + i, 9, d)?.ja, "秋分の日", `${2020 + i}-09-${d}`); });
 });
 
 test("the holidays of 2019 to 2026 are the Cabinet Office's lists, with the moves and the substitutes", () => {

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import type { OnThisDayRecord } from "../src/index.ts";
 
 const dir = "data/v1/0.1.0/facts/store";

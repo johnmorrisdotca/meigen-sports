@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { factsFor, kindTagsOf, tagsOf } from "../src/facts.ts";
 import { loadCountry, loadCountryIds, loadFactsById, queryFactIds, queryFacts, storeBucket } from "../src/load.ts";
 import { wikipediaPageUrl, wikipediaUrl } from "../src/links.ts";

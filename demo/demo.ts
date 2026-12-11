@@ -113,6 +113,7 @@ function drawFacts(box: HTMLElement, records: readonly OnThisDayRecord[], asOf?:
       p.append(" ", marker);
     }
     const tags = document.createElement("ul"); tags.className = "tags"; tags.dataset.testid = "fact-tags";
+    if (box === todayBox) tags.tabIndex = 0;
     for (const tag of tagsOf(fact)) { const li = document.createElement("li"); li.className = "tag"; li.textContent = tag; tags.append(li); }
     article.append(p, tags, factCredit(fact)); box.append(article);
   }

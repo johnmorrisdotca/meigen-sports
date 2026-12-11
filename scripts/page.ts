@@ -53,11 +53,11 @@ export function renderCatalogue() {
 }
 
 export function renderSources(notice: string) {
- const escape = (value: string) => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+ const escapeHtml = (value: string) => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
  return `<!doctype html><html lang="en"><head>${family.familyHead({ id, title: pageTitle(sourcesPage.en, "en"), description: sourcesPage.en.description })}<link rel="stylesheet" href="family.css"><link rel="stylesheet" href="site.css"></head>
 <body><main>${family.familyHeader({ id, links: [{ href: "index.html", say: "heading" }] })}
 ${pageHeaderHtml(sourcesPage, { meta: true })}
-<section class="lead panel" id="source-notices" lang="en"><h1>Sources and rights</h1><p><a href="./">Back to the feed</a></p><pre>${escape(notice)}</pre></section>
+<section class="lead panel" id="source-notices" lang="en"><h1>Sources and rights</h1><p><a href="./">Back to the feed</a></p><pre>${escapeHtml(notice)}</pre></section>
 ${pageCreditsHtml(undefined, { href: "#source-notices" })}${family.familyFooter({ id })}
 </main><script>${family.FAMILY_SCRIPT}</script><script>familyLanguage({id:${JSON.stringify(id)},words:${JSON.stringify(WORDS)}});</script>${parts}</body></html>`;
 }

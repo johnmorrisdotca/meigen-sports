@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "vitest";
 import { pageProblems } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { renderBuilder, renderCatalogue, renderEmbed, renderIndex, renderSources } from "../scripts/page.ts";
 

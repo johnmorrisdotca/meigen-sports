@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { test } from "vitest";
 import { historyOnDate, isDate, monthDayOf, quoteForDate, selectRecords, type MeigenRecord } from "../src/index.ts";
 import { loadDay, loadEntity, loadShard, isRecord, type LoadOptions } from "../src/load.ts";
 const quote: MeigenRecord = {

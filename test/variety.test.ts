@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { test } from "vitest";
 import { pickVaried, pickVariedFacts, categoryOf, competitionOf } from "../demo/variety.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import { quotes } from "../src/data/quotes.ts";

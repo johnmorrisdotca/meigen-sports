@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "vitest";
 import * as docs from "@johnmorrisdotca/kazoku-ui/docs-site";
 
 const read = (path: string) => readFileSync(path, "utf8").replace(/\r\n/g, "\n");

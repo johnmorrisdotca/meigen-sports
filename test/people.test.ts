@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 
 /** Minimal CSV reader for the committed list: quoted fields with commas, no embedded newlines. */
 function rows(path: string): Record<string, string>[] {

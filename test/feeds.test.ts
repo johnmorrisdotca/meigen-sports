@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { HISTORY_TYPES } from "../src/categories.ts";
 import { factsFor, kindTagsOf, uniqueRecordIds } from "../src/facts.ts";
 import { rankFeed } from "../src/rank.ts";

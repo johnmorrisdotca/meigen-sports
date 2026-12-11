@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { quotes } from "../src/data/quotes.ts";
 import { history } from "../src/data/history.ts";
 import { buildFiles, convertSeed, digest, entityFile, generate, validateRecords } from "../scripts/data.ts";

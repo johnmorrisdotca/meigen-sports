@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { OFFLINE_BUILD, offline } from "../src/data/offline.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import { COVERED_SPORTS, type Path, Facts, MIN_PER_SPORT, NEVER, describe as describeGolden, failures, loadEverLocked, loadGolden, loadLocked, relockProblems } from "../scripts/golden.ts";

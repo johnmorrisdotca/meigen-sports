@@ -46,12 +46,12 @@ function pick(monthDay: string, mention: string): { record: OnThisDayRecord; tex
 }
 const SPORT_LABEL: Record<string, string> = { baseball: "Baseball", basketball: "Basketball", "ice-hockey": "Hockey", soccer: "Soccer", football: "Football", "american-football": "Football", "canadian-football": "Football", tennis: "Tennis", swimming: "Swimming" };
 const sportLabel = (sport: string | null | undefined): string => (sport ? SPORT_LABEL[sport] ?? sport.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase()) : "Sport");
-const escape = (text: string): string => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const escapeHtml = (text: string): string => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 /** The credit line: the attribution, and the licence unless the attribution already names it. */
 const credit = (record: OnThisDayRecord): string => {
   const who = record.source.attribution || record.source.sourceId;
   const licence = record.source.licence;
-  return escape(licence && !who.includes(licence.split(" ").slice(0, 2).join(" ")) ? `${who} · ${licence}` : who);
+  return escapeHtml(licence && !who.includes(licence.split(" ").slice(0, 2).join(" ")) ? `${who} · ${licence}` : who);
 };
 const KIND: Record<string, string> = { "player-birthday": "Birthday", "player-death": "Died on this day", "championship-final": "Championship final", "soccer-on-day": "Match on this day", "game-on-day": "Game on this day" };
 const kindLabel = (category: string): string => KIND[category] ?? category.replace(/-/g, " ");
@@ -86,7 +86,7 @@ function heroToday(): Step[] {
     const [month, day] = leaf.monthDay.split("-").map(Number) as [number, number];
     const scale = Math.max(0.04, flip);
     const dots = facts.map((_, i) => `<i${i === textOf ? ' class="on"' : ""}></i>`).join("");
-    return `<div class="card"><div class="leaf" style="transform:scaleY(${scale})"><div class="leaf-month">${MONTHS[month - 1]}</div><div class="leaf-day">${day}</div><div class="leaf-year">${(leaf.record.eventDate ?? "").slice(0, 4)}</div></div><div><span class="kind">${escape(sportLabel(shown.record.sport))} · ${escape(kindLabel(shown.record.category))}</span><p class="fact">${escape(shown.text)}</p><div class="src">${credit(shown.record)}</div><div class="dots">${dots}</div></div></div>`;
+    return `<div class="card"><div class="leaf" style="transform:scaleY(${scale})"><div class="leaf-month">${MONTHS[month - 1]}</div><div class="leaf-day">${day}</div><div class="leaf-year">${(leaf.record.eventDate ?? "").slice(0, 4)}</div></div><div><span class="kind">${escapeHtml(sportLabel(shown.record.sport))} · ${escapeHtml(kindLabel(shown.record.category))}</span><p class="fact">${escapeHtml(shown.text)}</p><div class="src">${credit(shown.record)}</div><div class="dots">${dots}</div></div></div>`;
   };
   const steps: Step[] = [];
   facts.forEach((_, at) => {
@@ -102,7 +102,7 @@ function heroToday(): Step[] {
 // ----- The sentences: a birthday, a final, a draft and a death, each a sentence with its tags and its source, one card more at each step.
 function sentences(): Step[] {
   const items = [pick("10-20", "Mickey Mantle"), pick("11-20", "Grey Cup"), pick("01-01", "AFL Championship"), pick("04-15", "Mike Bossy")];
-  const card = (item: { record: OnThisDayRecord; text: string }): string => `<div class="card2"><span class="kind">${escape(kindLabel(item.record.category))} · ${escape(sportLabel(item.record.sport))}</span><p>${escape(item.text)}</p><div class="src">${credit(item.record)}</div></div>`;
+  const card = (item: { record: OnThisDayRecord; text: string }): string => `<div class="card2"><span class="kind">${escapeHtml(kindLabel(item.record.category))} · ${escapeHtml(sportLabel(item.record.sport))}</span><p>${escapeHtml(item.text)}</p><div class="src">${credit(item.record)}</div></div>`;
   const style = `<style>.card2{padding:14px 20px;background:var(--surface);border:1px solid var(--rule);border-radius:14px;margin-bottom:10px}.card2 p{font-size:19px;line-height:1.4;margin:5px 0 7px}.card2:last-child{margin-bottom:0}h3{margin:0 0 12px;font-size:20px;letter-spacing:-.01em}</style>`;
   return items.map((_, count) => ({
     html: `${style}<h3>Sentences from the facts, each with its tags and its source</h3>${items.slice(0, count + 1).map(card).join("")}`,
@@ -160,7 +160,7 @@ function feeds(): Step[] {
   const style = `<style>.box{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px 22px}.call{font:600 17px var(--mono);margin:0 0 4px}.meta{font-size:14px;color:var(--muted);margin:0 0 12px}.item{border-top:1px solid var(--rule);padding:11px 0 2px}.item p{font-size:18px;line-height:1.4;margin:0 0 6px}.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs b{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--rule);color:var(--muted)}.tabs b.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}</style>`;
   const tabNames = ["Team", "Player", "Sport", "Tag"];
   return views.map((view, at) => ({
-    html: `${style}<div class="tabs">${tabNames.map((name, i) => `<b${i === at ? ' class="on"' : ""}>${name}</b>`).join("")}</div><div class="box"><p class="call">${escape(view.call)}</p><p class="meta">${escape(view.label)} · ${view.count.toLocaleString("en-US")} ${view.count === 1 ? "fact" : "facts"} in ${kb(view.bytes)}, one request</p>${view.items.map((item) => `<div class="item"><p>${escape(item.text)}</p><div class="src">${credit(item.record)}</div></div>`).join("")}</div>`,
+    html: `${style}<div class="tabs">${tabNames.map((name, i) => `<b${i === at ? ' class="on"' : ""}>${name}</b>`).join("")}</div><div class="box"><p class="call">${escapeHtml(view.call)}</p><p class="meta">${escapeHtml(view.label)} · ${view.count.toLocaleString("en-US")} ${view.count === 1 ? "fact" : "facts"} in ${kb(view.bytes)}, one request</p>${view.items.map((item) => `<div class="item"><p>${escapeHtml(item.text)}</p><div class="src">${credit(item.record)}</div></div>`).join("")}</div>`,
     delay: at === views.length - 1 ? 3200 : 2400,
   }));
 }

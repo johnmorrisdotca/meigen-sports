@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { describe, it } from "node:test";
+import { describe, it } from "vitest";
 
 /** An exception to the rule. `both`: the page is about the translations themselves and may show both languages side by side. `quoted`: Japanese (or English, on a Japanese page) strings that are proper names or titles and stay as they are. `between`: a generated block, from one marker to the other, that is the family's own text. */
 type Allowed = { file: string; reason: string; both?: boolean; quoted?: string[]; between?: [string, string] };
@@ -22,7 +22,7 @@ const JAPANESE = /[\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff00-\uffef]/;
 const ENGLISH_PROSE = /[A-Za-z][A-Za-z'’-]*(?:[ ,.;:!?]+[A-Za-z][A-Za-z'’-]*){3,}/;
 
 // docs/guides/ja holds the documentation site's Japanese guides, one language to a page like the rest: test/docs-site.test.ts holds each to its English twin.
-const SKIP_DIRECTORIES = new Set(["node_modules", "dist", "site", "test-results", "playwright-report", ".git", ".github", ".readme-examples", ".usage", ".docs-examples", "scripts", "examples", "ja"]);
+const SKIP_DIRECTORIES = new Set(["node_modules", "dist", "site", "test-results", "playwright-report", "coverage", ".cache", ".git", ".github", ".readme-examples", ".usage", ".docs-examples", "scripts", "examples", "ja"]);
 
 /** The Markdown files whose language is held: the root's, and everything under docs/ and src/. */
 function pages(directory = ".", out: string[] = []): string[] {
@@ -77,7 +77,7 @@ function proseOf(text: string, allowed: Allowed[]): string[] {
     }
     line = line
       .replace(/\[日本語\]\([^)]*\.ja\.md\)/g, "")
-      .replace(/(``+)[^]*?\1/g, "")
+      .replace(/(``+)[\s\S]*?\1/g, "")
       .replace(/`[^`]*`/g, "")
       .replace(/\]\([^)]*\)/g, "]")
       .replace(/\b(?:href|src|srcset|id|class|style)="[^"]*"/g, "")

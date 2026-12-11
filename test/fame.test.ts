@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import type { Catalogue } from "../src/catalogue.ts";
 import { significance } from "../src/rank.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";

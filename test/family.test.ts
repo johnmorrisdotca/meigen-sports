@@ -1,7 +1,7 @@
 // The shared family list and the README block that is generated from it.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "vitest";
 import * as template from "@johnmorrisdotca/kazoku-ui/family-template";
 import * as writer from "@johnmorrisdotca/kazoku-ui/family-readme";
 

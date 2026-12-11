@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { existsSync, readFileSync } from "node:fs";
+import { test } from "vitest";
 import { OFFLINE_BUILD, offline } from "../src/data/offline.ts";
 import { factsFor } from "../src/facts.ts";
 import { rankFeed, significance } from "../src/rank.ts";
@@ -118,15 +119,11 @@ test("with a filter on, the golden facts of that filter are among its first eigh
 
 test("the Pages picks of a league and a day are the filter-first ranking: what pickFacts gives, most famous first", async () => {
   const { loadFactPicks } = await import("../src/load.ts");
-  const store = new Map(facts.all.map((r) => [r.recordId, r]));
-  const fetchFeed = async (url: string): Promise<{ ok: boolean; status: number; json: () => Promise<unknown> }> => {
-    const path = new URL(url).pathname.split(`/data/v1/${OFFLINE_BUILD.dataVersion}/`)[1]!;
-    const body = path.startsWith("facts/store/")
-      ? { schemaVersion: 1, dataVersion: OFFLINE_BUILD.dataVersion, records: [...store.values()].filter((r) => path === `facts/store/${storeBucket(r.recordId)}.json`) }
-      : (await import("node:fs")).existsSync(`data/v1/${OFFLINE_BUILD.dataVersion}/${path}`) ? JSON.parse((await import("node:fs")).readFileSync(`data/v1/${OFFLINE_BUILD.dataVersion}/${path}`, "utf8")) : null;
-    return body ? { ok: true, status: 200, json: async () => body } : { ok: false, status: 404, json: async () => null };
+  const fetchFeed = async (url: string): Promise<Response> => {
+    const path = new URL(url).pathname.slice(1);
+    if (!existsSync(path)) return new Response(null, { status: 404 });
+    return new Response(readFileSync(path, "utf8"));
   };
-  const { storeBucket } = await import("../src/load.ts");
   const options = { baseUrl: "https://example.test/", dataVersion: OFFLINE_BUILD.dataVersion, fetch: fetchFeed };
   for (const [league, md] of [["nhl", "03-31"], ["cfl", "07-29"], ["nba", "07-07"], ["mlb", "04-18"], ["nfl", "01-27"]] as const) {
     const loaded = await loadFactPicks({ league }, md, options);

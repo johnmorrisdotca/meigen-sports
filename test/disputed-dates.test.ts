@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { Facts } from "../scripts/golden.ts";
 import { derivedTags, TAG_NAMESPACES } from "../src/tags.ts";
 import { tagsOf } from "../src/facts.ts";

@@ -1,6 +1,6 @@
 // The code the builder's embed panel writes for each way a page is made: the call runs against the package and draws the card the page draws, and the frame's address is what the embed page reads.
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { test } from "vitest";
 import { calendarIcon, displayKind, displayMarkup, DISPLAY_LAYOUTS, factsFor, renderRun } from "../src/index.ts";
 import { offline } from "../src/data/offline.ts";
 import { embedCode, frameCode, frameQuery, type Card } from "../demo/embed-code.ts";

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import { CLASS_CODE, HEALTH, PARA, isParaSport, paraWords } from "../scripts/para.ts";
 import { WORDS as PAGE_WORDS } from "../scripts/page.ts";

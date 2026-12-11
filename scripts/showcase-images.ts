@@ -56,11 +56,11 @@ function bestOfSport(sport: string): { record: OnThisDayRecord; text: string } {
   if (!record) throw new Error(`${sport}: no short fact`);
   return { record, text: text.get(record.recordId) ?? "" };
 }
-const escape = (text: string): string => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const escapeHtml = (text: string): string => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const credit = (record: OnThisDayRecord): string => {
   const who = record.source.attribution || record.source.sourceId;
   const licence = record.source.licence;
-  return escape(licence && !who.includes(licence.split(" ")[0]!) ? `${who} · ${licence}` : who);
+  return escapeHtml(licence && !who.includes(licence.split(" ")[0]!) ? `${who} · ${licence}` : who);
 };
 const dateOf = (record: OnThisDayRecord): { month: number; day: number; year: number } => {
   const [year, month, day] = (record.eventDate ?? "2026-01-01").split("-").map(Number) as [number, number, number];
@@ -132,7 +132,7 @@ const label = (theme: CalendarTheme, locale: Locale): string => CALENDAR_THEME_L
 // ----- The hero: a today card and all the themes under it.
 async function heroIcons(): Promise<void> {
   const fact = pick("10-20", "Mickey Mantle");
-  await twin("hero-icons", (scheme) => `<div class="panel card" style="margin-bottom:14px">${icon("pins", 10, 20, { year: 2026, scheme, size: 150 })}<div><span class="kind">Today in sports history</span><p class="s">${escape(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>
+  await twin("hero-icons", (scheme) => `<div class="panel card" style="margin-bottom:14px">${icon("pins", 10, 20, { year: 2026, scheme, size: 150 })}<div><span class="kind">Today in sports history</span><p class="s">${escapeHtml(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>
 <div class="panel"><div class="grid6">${CALENDAR_THEMES.map((theme) => `<div class="cell">${slot(icon(theme, 10, 20, { year: 2026, scheme, size: 84 }), 108)}<b>${label(theme, "en")}</b></div>`).join("")}</div></div>`);
 }
 
@@ -188,7 +188,7 @@ async function today(): Promise<void> {
   const picked = cards.map((card) => ({ card, fact: pick(card.monthDay, card.mention, card.locale) }));
   await twin("today", (scheme) => picked.map(({ card, fact }) => {
     const [month, day] = card.monthDay.split("-").map(Number) as [number, number];
-    return `<div class="panel card" style="margin-bottom:12px">${icon(card.theme, month, day, { year: 2026, locale: card.locale, scheme, size: 120 })}<div><span class="kind">${card.head}</span><p class="s" style="font-size:19px">${escape(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>`;
+    return `<div class="panel card" style="margin-bottom:12px">${icon(card.theme, month, day, { year: 2026, locale: card.locale, scheme, size: 120 })}<div><span class="kind">${card.head}</span><p class="s" style="font-size:19px">${escapeHtml(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>`;
   }).join(""));
 }
 
@@ -222,7 +222,7 @@ async function sports(): Promise<void> {
   const picked = list.map((one) => ({ one, fact: bestOfSport(one.sport) }));
   await twin("sports", (scheme) => `<div class="small" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">${picked.map(({ one, fact }) => {
     const when = dateOf(fact.record);
-    return `<div class="panel card" style="grid-template-columns:auto 1fr;gap:0 14px;align-items:start">${icon(one.theme, when.month, when.day, { year: when.year, scheme, size: 74 })}<div><span class="kind">${one.label}</span><p class="s">${escape(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>`;
+    return `<div class="panel card" style="grid-template-columns:auto 1fr;gap:0 14px;align-items:start">${icon(one.theme, when.month, when.day, { year: when.year, scheme, size: 74 })}<div><span class="kind">${one.label}</span><p class="s">${escapeHtml(fact.text)}</p><div class="src">${credit(fact.record)}</div></div></div>`;
   }).join("")}</div>`);
 }
 
@@ -297,10 +297,10 @@ async function catalogue(): Promise<void> {
   const kinds = Object.entries(data.byKind).slice(0, 8).map(([key, value]) => ({ key, label: labels.name("kind", key), value }));
   const decades = Object.entries(data.byDecade).map(([label, value]) => ({ label, value }));
   const parts = data.sources.slice(0, 4).map((s) => ({ label: labels.name("source", s.sourceId), value: s.facts }));
-  const panel = (title: string, svg: string): string => `<div class="panel"><h3>${escape(title)}</h3>${svg}</div>`;
+  const panel = (title: string, svg: string): string => `<div class="panel"><h3>${escapeHtml(title)}</h3>${svg}</div>`;
   await twin("catalogue", () => `<div class="catalogue-sheet"><p class="kind">${data.totals.facts.toLocaleString("en-US")} facts, ${data.people.total.toLocaleString("en-US")} people, ${data.sources.length} sources</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">${panel(words["chKinds"]!, barChart(kinds, "Facts by kind"))}${panel(words["chDecades"]!, columnChart(decades, "Facts by decade"))}</div>
-<div style="margin-top:14px">${panel(words["chDays"]!, dayHeatmap(data, labels, "Facts on each day"))}</div><div style="margin-top:14px">${panel(words["chSources"]!, `${shareBar(parts, "Sources")}<p class="cat-legend-list">${data.sources.slice(0, 4).map((src, i) => `<span><span class="ch-key ch-s${i}"></span>${escape(labels.name("source", src.sourceId))} ${(src.share * 100).toFixed(1)}%</span>`).join(" ")}</p>`)}</div></div>`);
+<div style="margin-top:14px">${panel(words["chDays"]!, dayHeatmap(data, labels, "Facts on each day"))}</div><div style="margin-top:14px">${panel(words["chSources"]!, `${shareBar(parts, "Sources")}<p class="cat-legend-list">${data.sources.slice(0, 4).map((src, i) => `<span><span class="ch-key ch-s${i}"></span>${escapeHtml(labels.name("source", src.sourceId))} ${(src.share * 100).toFixed(1)}%</span>`).join(" ")}</p>`)}</div></div>`);
 }
 
 const work = mkdtempSync(join(tmpdir(), "meigen-showcase-"));

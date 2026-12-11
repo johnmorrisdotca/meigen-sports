@@ -3,6 +3,7 @@ dist/
 site/
 test-results/
 playwright-report/
+coverage/
 *.tgz
 .cache/
 .readme-examples/

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { HISTORY_TYPES } from "../src/categories.ts";
 
 test("history catalogue separates broad families from player record scopes", () => {

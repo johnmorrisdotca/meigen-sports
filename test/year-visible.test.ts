@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { offline } from "../src/data/offline.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import { prepare, sentenceFrom } from "../src/templates/render.ts";

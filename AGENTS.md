@@ -42,7 +42,7 @@ This repo is one of the family of John Morris's npm packages. The rules every pa
 | Board | `modules` (Modules and misc; see the one-home table in spx-stats `docs/package-work.md`) |
 | Title prefix and `--area` | `meigen-sports` |
 | Ports | 7175 to 7199: 7175 the demo and dev, 7176 the tests, 7177 the pictures, 7178 and up for scratch databases, worktrees and anything else (check the port first) |
-| Checks before a push | `pnpm check`, `pnpm test:readme`, `pnpm test:demo` |
+| Checks before a push | `pnpm check`, `pnpm test:readme`, `TEST_PORT=7176 pnpm test:demo` (use the assigned port in a worktree) |
 | Release | `release.yml` → `reusable-release.yml` (its check also builds the site and runs the live-data and golden-fact checks); trusted publisher entry: `release.yml` |
 | Hand-off project | `meigen-sports` |
 
@@ -56,3 +56,9 @@ Open sports quotations and calendar facts, published as static data and a typed 
 - New code and tools use erasable TypeScript, Node 22.18 or later, pnpm.
 - The family template, stylesheet, README writer and docs-site generator come from `@johnmorrisdotca/kazoku-ui`.
 - First npm publication and trusted publisher setup are John's.
+
+## Tooling
+
+- Run `pnpm lint` for Biome and `pnpm typecheck` for strict TypeScript.
+- Run `pnpm test:coverage` for Vitest with V8 coverage. The line, branch, function and statement thresholds may only rise.
+- Run `TEST_PORT=7176 pnpm test:demo` for Playwright with axe accessibility checks and Linux x64 desktop Chromium screenshot baselines.

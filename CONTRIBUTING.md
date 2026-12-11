@@ -24,7 +24,7 @@ Bug reports and ideas go in the
 - **Art and data are shipped only when their licence lets them be**, with the notice kept in `NOTICE.md`. No GPL or LGPL code.
   No SPX, SPXN or SPXIS mark belongs in this MIT package.
 - **Static readers only.** Public consumers use versioned static JSON. Do not add per-reader database calls, Supabase writes or credentials to package code.
-- **Needs Node 22 or later** to use the package, and **22.18 or later** to work on it: the tests, the scripts (`scripts/*.ts`) and the demo's server run TypeScript directly with Node's own type stripping, with no `tsx` and no build step. So the TypeScript in `scripts/`, `test/`, `e2e/` and `demo/` uses only syntax that can be erased: no `enum`, no `namespace`, no constructor parameter properties (`erasableSyntaxOnly` rejects them), `import type` for types, and a `.ts` extension on every relative import. `pnpm typecheck` checks all of it. The demo's scripts (`demo/*.ts`) run in a browser, so `scripts/page.ts` builds them with esbuild into `.js`.
+- **Needs Node 22 or later** to use the package, and **22.18 or later** to work on it: the scripts (`scripts/*.ts`) and the demo's server run TypeScript directly with Node's own type stripping. Vitest runs the unit tests. So the TypeScript in `scripts/`, `test/`, `e2e/` and `demo/` uses only syntax that can be erased: no `enum`, no `namespace`, no constructor parameter properties (`erasableSyntaxOnly` rejects them), `import type` for types, and a `.ts` extension on every relative import. `pnpm typecheck` checks all of it. The demo's scripts (`demo/*.ts`) run in a browser, so `scripts/page.ts` builds them with esbuild into `.js`.
 - **Ports.** This package owns local ports 7175 to 7199 and nothing outside them. The demo's server is on 7175 (`scripts/dev.ts`),
   the tests' on 7176 (`playwright.config.ts`; `TEST_PORT` names another, so that two worktrees do not meet), and any other server or worktree takes 7178 and up.
   Check with `lsof -iTCP:<port> -sTCP:LISTEN` first, and stop a server by its process id, never by name.
@@ -37,10 +37,11 @@ for a change a user would notice, and for one to the repository alone.
 ## Commands
 
 ```sh
-pnpm check          # the shards, then lint, types, tests, the build and the packed package
+pnpm check          # shards, Biome lint, strict types, build, Vitest coverage and the packed package
+pnpm test:coverage  # Vitest with the V8 coverage floor
 pnpm shards         # build data/v1/0.1.0/facts (not in git) from data-sources/facts; needs python3 and node, no network
 pnpm test:package   # pack it as npm does, install it in an empty project, import every entry
-pnpm test:demo      # build the demo and play it in a real browser at a phone's width and a desk's
+TEST_PORT=7176 pnpm test:demo # Playwright at phone and desk sizes, with screenshots and axe
 pnpm test:readme    # run the examples of the README and of docs/ against the built package
 pnpm data:report    # show generated seed counts and date coverage
 pnpm data:check     # verify generated data matches its reviewed sources

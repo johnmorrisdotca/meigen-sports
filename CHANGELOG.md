@@ -4,6 +4,9 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Tooling: Biome lint, Vitest with a coverage floor, Playwright screenshots and axe checks, and pnpm dependency install safeguards.
+- Demo accessibility: raise contrast for muted text and allow keyboard scrolling of the Today tags and code example.
+
 ## [1.0.2] - 2026-12-12
 
 - Docs: eleven lines of the Japanese record-schema and templates guides are reworded in plainer Japanese (for example, "deterministic" was written as a word that means "decisive"). The meaning of the rules is the same.

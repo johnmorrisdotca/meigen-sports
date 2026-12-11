@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import type { OnThisDayRecord } from "../src/schema.ts";
 import { captionFromFact } from "../src/sentences.ts";
 import { isCareerHighlight } from "../src/templates/clubs.ts";

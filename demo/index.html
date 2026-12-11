@@ -25,7 +25,7 @@
 <div class="fam-row combo"><label><span data-say="favPerson"></span><input id="fav-person" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fav-person-list" autocomplete="off" spellcheck="false" data-say-placeholder="favSearchPerson"></label><ul id="fav-person-list" role="listbox" hidden></ul></div>
 <div class="fam-row"><label class="check"><input id="fav-day" type="checkbox"><span data-say="favOnlyDay"></span></label></div>
 </div>
-<button id="fav-find" data-say="favFind"></button>
+<button type="button" id="fav-find" data-say="favFind"></button>
 <p id="fav-status" class="status" role="status" aria-live="polite"></p>
 <div id="fav-facts"></div>
 </section>
@@ -37,7 +37,7 @@
 <div class="fam-row" data-help-en="How the facts of the day are chosen: the most famous, a random draw, or the most famous first and a random draw after them." data-help-ja="その日の事実の選び方です。有名な順、ランダム、有名な順に数件＋ランダムから選べます。"><label><span data-say="pickMode"></span><select id="pick"><option value="ranked" data-say="pickFixed"></option><option value="random" data-say="pickRandom"></option><option value="mixed" data-say="pickMixed"></option></select></label></div>
 <div class="fam-row"><button type="button" id="reshuffle" data-say="pickReshuffle"></button></div>
 <div class="fam-row" data-help-en="Use bundled records or fetch cacheable public JSON files. Neither option queries a database." data-help-ja="同梱データか公開JSONファイルを使います。データベースへの問い合わせはありません。"><label><span data-say="mode"></span><select id="mode"><option value="static" data-say="staticFiles"></option><option value="bundled" data-say="bundled"></option></select></label></div>
-<button id="find" data-say="find"></button>
+<button type="button" id="find" data-say="find"></button>
 <details class="feed-filters"><summary data-say="advancedFilters"></summary><div class="filter-grid">
 <div class="fam-row"><label><span data-say="includeSource"></span><select id="include-source"><option value="" data-say="allSources"></option><option value="gitenberg">Gutenberg historical books</option><option value="wikidata">Wikidata</option><option value="openfootball">openfootball</option></select></label></div>
 <div class="fam-row"><label><span data-say="excludeSource"></span><select id="exclude-source"><option value="" data-say="none"></option><option value="gitenberg">Gutenberg historical books</option><option value="wikidata">Wikidata</option><option value="openfootball">openfootball</option></select></label></div>
@@ -49,7 +49,7 @@
 <section class="results"><div class="panel quote-panel"><h2 data-say="quoteHeading"></h2><div id="quote"></div></div><div class="panel history-panel"><h2 data-say="historyHeading"></h2><div id="history"></div></div></section>
 <section class="panel people-panel"><h2 data-say="peopleHeading"></h2><p data-say="peopleIntro"></p><p id="people-status" class="status" role="status" aria-live="polite"></p><div id="people-facts" data-testid="people-facts"></div></section>
 <section class="panel events-panel"><h2 data-say="eventsHeading"></h2><p data-say="eventsIntro"></p><p id="events-status" class="status" role="status" aria-live="polite"></p><div id="events-facts" data-testid="events-facts"></div></section>
-<section class="panel"><h2 data-say="useHeading"></h2><p data-say="useText"></p><pre><code>import { quoteForDate, today } from '@johnmorrisdotca/meigen-sports';
+<section class="panel"><h2 data-say="useHeading"></h2><p data-say="useText"></p><pre tabindex="0"><code>import { quoteForDate, today } from '@johnmorrisdotca/meigen-sports';
 import { quotes } from '@johnmorrisdotca/meigen-sports/quotes';
 import { offline } from '@johnmorrisdotca/meigen-sports/offline';
 

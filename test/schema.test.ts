@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { test } from "vitest";
 import { EXTRACT_CATEGORIES, type OnThisDayRecord, type PersonRef, type TeamRef } from "../src/index.ts";
 
 test("website records name every extract category", () => {

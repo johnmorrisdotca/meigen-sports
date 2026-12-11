@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import test from "node:test";
+import { test } from "vitest";
 import { captionFromFact } from "../src/sentences.ts";
 import { championshipTitle, isLopsided, publicClubName, render, TEMPLATES, templatesFor } from "../src/templates/index.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";

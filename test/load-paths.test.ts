@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import test from "node:test";
+import { test } from "vitest";
 import { loadFactCategory, loadFactDay, loadFactEventsDay, loadFactPeopleDay, loadFactShard, loadLeague, loadPlayerBucket, loadTeamFacts } from "../src/load.ts";
 
 /** A fetch that serves the committed files and records every address, so a wrong path is a failing test, not a 404 on Pages. */
