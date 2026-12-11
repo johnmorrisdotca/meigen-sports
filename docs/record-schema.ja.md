@@ -4,9 +4,9 @@
 
 過去の今日の事実をサイトが読むときの形です。既存の `MeigenRecord` は、出典付きの文章のままです。抽出結果の `JSON` は、下のオブジェクトをすでに持ちます。`text` から名前を解析しません。
 
-識別子は安定した ID です。表示名では人やチームを結びません。ライブラリの選択は決定的で、時計も乱数も使いません。
+識別子は安定した ID です。人やチームは、表示名ではなく ID で見分けます。ライブラリは同じ入力なら必ず同じものを選び、時計も乱数も使いません。
 
-[categories.ja.md](categories.ja.md) の46個の識別子は、排他的な分類ではなく **タグ** です。事実は1件につき1回だけ保存します。絞り込み、分類シャード、多様性（タグごとに最大2件）は集合として扱います。いずれかのタグが一致すればその事実が対象になり、一致する各シャードに現れ、多様性の件数では1回だけ数えます。
+[categories.ja.md](categories.ja.md) の46個の識別子は、排他的な分類ではなく **タグ** です。事実は1件につき1回だけ保存します。絞り込み、分類シャード、偏りを抑える上限（タグごとに最大2件）は、まとめて1つの集合として扱います。いずれかのタグが一致すればその事実が対象になり、一致する各シャードに現れ、多様性の件数では1回だけ数えます。
 
 ## すべての記録
 
@@ -33,9 +33,9 @@
 | `dateNote`、`dateNoteJa` | 文字列 | 日付に諸説あることを伝える短い注記。文には含めません。`日付に諸説あり：Wikidataにはほかに1929年10月21日の記載がある。`（`dateNote(record, locale)` が書きます）。 |
 | `wikidata`、`wikipedia` | 文字列、オブジェクト | その記録が扱う Wikidata 項目（人物または大会）と、そのウィキペディア記事のタイトル `{ en, fr, ja }`（Wikidata が結びつけているもの）。アドレスは `wikipediaUrl` が作ります。項目のない記録にはどちらも付かず、名前からリンクを推測することはありません。 |
 | `hostCountries` | 文字列の配列 | 大会の開催国。 |
-| `livingStatus` | `deceased`、`living`、または `unknown` | `unknown` は存命ではありません。`living` は出典があるときだけ。 |
+| `livingStatus` | `deceased`、`living`、または `unknown` | `unknown` を存命とは扱いません。`living` は出典があるときだけ。 |
 | `birthPlace` | 文字列または null | 出典のある出生地（Wikidata P19）。推測しません。 |
-| `text` / `textJa` | 文字列 | 既定の文（`wording: "fixed"`）。正本は欄です。[templates.ja.md](templates.ja.md)。 |
+| `text` / `textJa` | 文字列 | 既定の文（`wording: "fixed"`）。元になるのは欄です。[templates.ja.md](templates.ja.md)。 |
 | `record` | オブジェクト | 保持者、値、範囲、フェーズ、樹立日、更新日、前の保持者、公認、出来事（`set` / `held` / `equalled` / `surpassed` / `rescinded` / `title-reassigned`）。破られた記録も事実として残します。 |
 | `sport` | 文字列または null | 競技コード、または `soccer` |
 | `competition` | 文字列または null | リーグ、大会、賞のコード |
@@ -45,7 +45,7 @@
 | `source.attribution` | 文字列 | 表示が必要なクレジット |
 | `source.url` | 文字列または null | 出典ページ |
 
-公開フィードは `nhl_api` と、SPX が所有するとしたライセンスの行を入れません。
+公開フィードには、`nhl_api` と、ライセンスが「Owned by SPX」の行を入れません。
 
 ## 試合
 
@@ -109,7 +109,7 @@
 }
 ```
 
-決勝は同じチームオブジェクトで、`category` が `championship-final` です。サッカーはその日の試合が `soccer-on-day` と `soccerMatchId` です。
+決勝は同じチームオブジェクトで、`category` が `championship-final` です。サッカーは `category` が `soccer-on-day` で、`soccerMatchId` を持ちます。
 
 ### 例: サッカー代表
 
@@ -202,7 +202,7 @@ Wikidata のダンプから加えた誕生日と死去（と大会・試合）�
 }
 ```
 
-上の数値は形の説明です。その人物への主張ではありません。
+上の数値は形の説明です。その人物について述べたものではありません。
 
 指名は年精度（`eventDate` は null、`draftYear` あり）です。賞は年精度で、そのシーズンの決勝日がただ1日の選手権だけ日精度になります。
 
