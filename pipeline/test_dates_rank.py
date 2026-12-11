@@ -30,7 +30,7 @@ CONFLICT = {"P569": [stmt("1930-06-27", "normal"), stmt("1930-06-17", "normal")]
 
 class Rank(unittest.TestCase):
     def test_priority_pages_take_the_preferred_statement(self):
-        m = load("fetch_priority_pages")
+        m = load("priority_extract")
         for claims, born in ((YASHIN, "1929-10-22"), (DEPRECATED, "1929-10-22"), (YEAR_THEN_DAY, "1995-07-09")):
             bio, _, _ = m.extract_one("Q1", "soccer", {"claims": claims, "labels": {"en": {"value": "X"}}}, {}, "")
             self.assertEqual((bio["birth_on"], bio["birth_prec"]), (born, "11"))
