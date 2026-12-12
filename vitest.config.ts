@@ -4,7 +4,7 @@ export default defineConfig({
   test: {
     include: ["test/*.test.ts"],
     maxWorkers: 4,
-    testTimeout: 60_000,
+    testTimeout: process.argv.includes("--coverage") ? 180_000 : 60_000,
     coverage: {
       provider: "v8",
       include: ["src/**/*.ts", "demo/**/*.ts", "scripts/*.ts"],
