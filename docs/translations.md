@@ -223,3 +223,34 @@ Not yet checked by a person who reads Japanese. Literal English renderings.
 | Fragment: against | `{0}戦で`, `{0}戦で無人のゴールに`, `無人のゴールに` | in the game against {0}, into an empty net in the game against {0}, into an empty net |
 | Fragment: how many times | `（5ゴール以上の試合は通算{0}度目）`, `（70得点以上の試合は通算{0}度目）` | (the {0} game of five or more goals), (the {0} game of 70 or more points) |
 | Fragment: career game | `（通算{0}試合目）` | (his {0} career game) |
+
+## French added in Unreleased
+
+Written for Canadian French and read once by a French reviewer; not yet checked by a native speaker. The data carries no gender or number for a person, team or club, so no verb or participle has to agree with a name: sentences are nominal ("victoire de A contre B") or use the present tense for people ("naît", "meurt"), and the French article fragments are empty. A place is in parentheses, except a venue, which takes "à". A competition reads "{title} {year} : ...". A name elides to "d'" before a vowel through the `de` and `deVowel` fragments (`ofName` in `phrases.ts`). Names that start with a consonant sound spelled with a vowel letter, or with an acronym whose first letter is read as a vowel, are not handled. The French spaces follow the family rule: a no-break space before ":" and inside « », none before "?", "!" or ";".
+
+| Pattern id | French | Literal English |
+| --- | --- | --- |
+| `birthday-on-this-day` | `{name}{whoClause} naît un jour comme aujourd'hui, en {year}{diedParen}.` | {name} (who) is born on a day like today, in {year}. |
+| `birthday-in-year` | `{name}{whoClause} naît {dateOn}{diedParen}.` | {name} (who) is born {date}. |
+| `birthday-years-ago` | `{name}{whoClause} : naissance il y a {yearsAgo} ans aujourd'hui, en {year}.` | {name} (who): born {n} years ago today, in {year}. |
+| `death-on-this-day-in` | `Un jour comme aujourd'hui en {year}, {name}{whoClause} meurt{aged}.` | On a day like today in {year}, {name} (who) dies (aged). |
+| `game-beat` | `{dateLead}victoire {deWinner} contre {loser}, {winScore}–{loseScore}{ot}{gameNo}{venue}{stage}{ctx}.` | {date}win of {winner} against {loser}, {score}(overtime)(game number)(venue)(stage)(context). |
+| `game-tie` | `{dateLead}match nul entre {home} et {away}, {homeScore}–{awayScore}...` | {date}draw between {home} and {away}, {score}... |
+| `final-won` | `{dateLead}{title} {year} : victoire {deWinner} contre {loser}, {winScore}–{loseScore}{ot}{venue}.{titleNo}{regNote}` | {date}{title} {year}: win of {winner} against {loser}, {score}(overtime)(venue). (title number)(regular season) |
+| `venue-opened` | `{venueName}{cityIn} ouvre ses portes {dateOn}{homeClause}{finalClause}.` | {venue} (city) opens its doors {date}(home of)(final). |
+
+| Fragment | French | Literal English |
+| --- | --- | --- |
+| date leads | `Le 4 juillet 1945, `, `En juillet 1945, `, `En 1945, `, `Vers 1945, ` | On 4 July 1945, In July 1945, In 1945, Around 1945, |
+| on the fact's own day | `un jour comme aujourd'hui, en {year}`, `Il y a {n} ans aujourd'hui` | on a day like today, in {year}; {n} years ago today |
+| ordinal | `1er`, `2e`, `3e` | 1st, 2nd, 3rd |
+| title number | ` Il s'agit de son {0} titre.`, ` C'est son {0} titre.` | It is his/her {0} title. |
+| draft pick | `, choix no {0} au total` | , pick no. {0} overall |
+| previous holder | ` Record précédent : {0}.` | Previous record: {0}. |
+| overtime (soccer) | ` après prolongation`, ` en prolongation` | after extra time, in extra time |
+| overtime (baseball) | ` en manches supplémentaires` | in extra innings |
+| round of 16, quarter-finals | `huitièmes de finale`, `quarts de finale` | round of 16, quarter-finals |
+| matchday | `1re journée`, `7e journée` | 1st matchday, 7th matchday |
+| league labels | `LNH`, `LCF`, `AMH` | NHL, CFL, WHA |
+| titles | `Série mondiale`, `Coupe Stanley`, `Coupe Grey`, `Finale de la NBA` | World Series, Stanley Cup, Grey Cup, NBA Finals |
+| position (centre, defence) | `centre`, `défenseur` | centre, defenceman |

@@ -15,11 +15,11 @@ const people = {
   living: { ...base, livingStatus: "living" as const },
 };
 const days = ["2026-01-26", "2026-10-16", "1961-01-26", undefined];
-const turns = /\bturns?\b|would have turned|\bturned\b|歳になる|celebrates/i;
+const turns = /\bturns?\b|would have turned|\bturned\b|歳になる|celebrates|\bfête\b/i;
 
 test("only a person a source says is living can ever turn a number, and only on the birthday", () => {
   for (const [status, record] of Object.entries(people)) {
-    for (const locale of ["en", "ja"] as const) {
+    for (const locale of ["en", "ja", "fr"] as const) {
       for (const asOf of days) {
         for (const wording of ["fixed", "seeded", "varied"] as const) {
           for (let n = 0; n < 60; n += 1) {
@@ -27,7 +27,7 @@ test("only a person a source says is living can ever turn a number, and only on 
             assert.ok(out, `${status} ${locale} ${asOf} ${wording} says nothing`);
             const onBirthday = asOf !== undefined && asOf.slice(5) === "01-26" && asOf > "1961-01-26";
             if (turns.test(out.text)) assert.ok(status === "living" && onBirthday, `${status} ${locale} ${asOf}: ${out.text}`);
-            assert.match(out.text, /born|birthday|生まれ|誕生日|turns|歳になる/, out.text);
+            assert.match(out.text, /born|birthday|生まれ|誕生日|turns|歳になる|naît|naissance|voit le jour|voyait le jour|fête/, out.text);
           }
         }
       }

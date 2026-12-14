@@ -4,6 +4,7 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- French: `locale: "fr"` for `render`, `renderRun`, `captionFromFact` and `dateNote`, with 101 sentence templates, fragments, positions, stages, round names and league labels, and `lang=fr` on the embed page and in the builder. Wording avoids agreement with a team's or person's gender or number. Stored feed text stays English and Japanese.
 - Tooling: Biome lint, Vitest with a coverage floor, Playwright screenshots and axe checks, and pnpm dependency install safeguards.
 - Demo accessibility: raise contrast for muted text and allow keyboard scrolling of the Today tags and code example.
 

@@ -86,7 +86,7 @@ export function dateFields(
 /**
  * The date a sentence about this record states, at the precision the record holds ("July 4, 1945", "July 1945", "1945"); null when it holds none.
  * @param record - A fact or a history row.
- * @param locale - `en` or `ja`.
+ * @param locale - `en`, `ja` or `fr`.
  * @returns The date as a sentence states it, at the precision the record holds, or `null` when it holds none.
  * @example
  * ```ts
@@ -105,7 +105,7 @@ export function factDate(record: OnThisDayRecord | MeigenRecord, locale: Templat
  * and one for an age the dates leave open. It is data, never part of the fact's sentence: "Date disputed: Wikidata also gives October 21, 1929."
  * (`日付に諸説あり：Wikidataにはほかに1929年10月21日の記載がある。`). It says only the days the record holds and never decides between them.
  * @param record - A fact.
- * @param locale - `en` or `ja`.
+ * @param locale - `en`, `ja` or `fr`.
  * @returns A short note when the fact's date is disputed, or `null` when it is not.
  * @example
  * ```ts
@@ -120,7 +120,7 @@ export function dateNote(record: OnThisDayRecord, locale: TemplateLocale = "en")
   // "A", "A and B", "A, B and C" (Japanese: the days with a comma between).
   const list = (items: readonly string[]): string => items.length < 2 ? (items[0] ?? "") : `${items.slice(0, -1).join(say("join"))}${say("listLast")}${items.at(-1)}`;
   const days = (found: readonly string[] | undefined): string =>
-    list((found ?? []).filter(isDate).map((day) => formatDate(locale, Number(day.slice(0, 4)), Number(day.slice(5, 7)), Number(day.slice(8, 10)))));
+    list((found ?? []).filter(isDate).map((day) => say("noteDay", formatDate(locale, Number(day.slice(0, 4)), Number(day.slice(5, 7)), Number(day.slice(8, 10))))));
   const parts: string[] = [];
   for (const [id, found] of [["noteDate", record.dateAlternatives], ["noteBirth", record.birthDateAlternatives], ["noteDeath", record.deathDateAlternatives]] as const) {
     const text = days(found);

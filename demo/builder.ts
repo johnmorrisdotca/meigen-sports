@@ -6,7 +6,7 @@ import { CALENDAR_THEMES, CALENDAR_THEME_LABELS, calendarIcon, DISPLAY_LAYOUTS, 
 import { offline } from "../src/data/offline.ts";
 import { embedCode, frameCode, frameQuery, type Card } from "./embed-code.ts";
 
-type Locale = "en" | "ja";
+type Locale = "en" | "ja" | "fr";
 interface State { theme: CalendarTheme; layout: DisplayLayout; lang: Locale; month: string; day: string; n: string }
 const WORDS = {
   en: {
@@ -23,6 +23,13 @@ const WORDS = {
     module: "モジュール", frame: "フレーム", credit: "Meigen Sports（John Morris、コードは MIT ライセンス）。事実の出典は Wikidata と openfootball（CC0）、英語版 Wikipedia の一覧（CC BY-SA 4.0）。各事実に出典と利用条件を記載しています（NOTICE.md）。",
     calendar: "カレンダー", years: "年別", compact: "簡易一覧", featured: "注目の事実", events: "出来事", births: "誕生", deaths: "死去",
   },
+  fr: {
+    demo: "← La démo", heading: "Créez une carte, copiez le code", lede: "Choisissez une journée pour voir sa carte, tirée des faits inclus. Copiez le code pour mettre la carte dans votre page.",
+    layout: "Disposition", theme: "Page de calendrier", lang: "Langue", month: "Mois", day: "Jour", n: "Nombre de faits",
+    gettingStarted: "Pour commencer", architecture: "Architecture", embed: "La page d'intégration", catalogue: "Le contenu",
+    module: "Module", frame: "Cadre", credit: "Meigen Sports par John Morris (code sous licence MIT). Faits tirés de Wikidata et d'openfootball (CC0) et des listes de Wikipédia en anglais (CC BY-SA 4.0); chaque fait indique sa propre source et sa licence (NOTICE.md).",
+    calendar: "calendrier", years: "années", compact: "compact", featured: "à la une", events: "Événements", births: "Naissances", deaths: "Décès",
+  },
 } as const;
 const state: State = { theme: "pins", layout: "calendar", lang: "en", month: "10", day: "20", n: "3" };
 const query = new URLSearchParams(location.search);
@@ -30,9 +37,10 @@ const askedTheme = CALENDAR_THEMES.find((one) => one === query.get("theme"));
 if (askedTheme) state.theme = askedTheme;
 const askedLayout = DISPLAY_LAYOUTS.find((one) => one === query.get("layout"));
 if (askedLayout) state.layout = askedLayout;
-if (query.get("lang") === "ja") {
-  state.lang = "ja";
-  document.documentElement.lang = "ja";
+const askedLang = (["ja", "fr"] as const).find((one) => one === query.get("lang"));
+if (askedLang) {
+  state.lang = askedLang;
+  document.documentElement.lang = askedLang;
 }
 const panel = document.getElementById("embed-panel") as EmbedPanelElement;
 const KINDS = ["module", "html", "react", "vue", "angular", "svelte", "iframe"];
@@ -89,8 +97,8 @@ function draw(): void {
     $("builder-start").setAttribute("href", `https://github.com/johnmorrisdotca/meigen-sports/blob/main/docs/guides/${guidePath}getting-started.md`);
     $("builder-architecture").setAttribute("href", `https://github.com/johnmorrisdotca/meigen-sports/blob/main/docs/guides/${guidePath}architecture.md`);
     $("builder-embed").setAttribute("href", `./embed.html?lang=${state.lang}`);
-    $("builder-catalogue").setAttribute("href", `./catalogue.html?lang=${state.lang}`);
-    panel.setAttribute("lang", state.lang);
+    $("builder-catalogue").setAttribute("href", `./catalogue.html?lang=${state.lang === "ja" ? "ja" : "en"}`);
+    panel.setAttribute("lang", state.lang === "ja" ? "ja" : "en");
     panel.labels = { module: words.module, iframe: words.frame };
     panel.credits = words.credit;
     panel.docsHref = `docs/${guidePath}index.html`;
@@ -103,8 +111,8 @@ function draw(): void {
 
 const CHOICES: { key: "theme" | "layout" | "lang"; values: readonly string[]; name: (value: string) => string }[] = [
   { key: "layout", values: DISPLAY_LAYOUTS, name: (value) => WORDS[state.lang][value as DisplayLayout] },
-  { key: "theme", values: CALENDAR_THEMES, name: (value) => CALENDAR_THEME_LABELS[value as CalendarTheme][state.lang] },
-  { key: "lang", values: ["en", "ja"], name: (value) => (value === "ja" ? "日本語" : "English") },
+  { key: "theme", values: CALENDAR_THEMES, name: (value) => CALENDAR_THEME_LABELS[value as CalendarTheme][state.lang === "ja" ? "ja" : "en"] },
+  { key: "lang", values: ["en", "ja", "fr"], name: (value) => (value === "ja" ? "日本語" : value === "fr" ? "Français" : "English") },
 ];
 const rows = CHOICES.map((choice) => {
   const row = document.createElement("div");

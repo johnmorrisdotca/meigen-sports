@@ -5,7 +5,7 @@ import type { TemplateLocale } from "./templates/types.ts";
 /**
  * Default rendered sentence (`wording: "fixed"`). Static feeds store this beside the fields.
  * @param record - A fact.
- * @param language - `en` or `ja`.
+ * @param language - `en`, `ja` or `fr`.
  * @returns The sentence, or `null` when the templates cannot say the fact from the fields it holds.
  * @example
  * ```ts
@@ -14,8 +14,8 @@ import type { TemplateLocale } from "./templates/types.ts";
  * console.log(captionFromFact(offline[0]!, "en"));
  * ```
  */
-export function captionFromFact(record: OnThisDayRecord, language: "en" | "ja" = "en"): string | null {
-  return render(record, { wording: "fixed", locale: language as TemplateLocale })?.text ?? null;
+export function captionFromFact(record: OnThisDayRecord, language: TemplateLocale = "en"): string | null {
+  return render(record, { wording: "fixed", locale: language })?.text ?? null;
 }
 
 /**

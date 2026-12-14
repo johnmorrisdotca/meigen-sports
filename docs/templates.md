@@ -2,7 +2,7 @@
 
 # Sentence templates
 
-Facts store **fields**, not a baked story. Each fact type has committed templates in `src/templates/catalog*.ts`, one set per language (`en`, `ja`). The library renders a sentence with `render(fact, options)`. Static JSON feeds still include one default sentence (`text` / `textJa`) so a page without the library can show a line.
+Facts store **fields**, not a baked story. Each fact type has committed templates in `src/templates/catalog*.ts`, one set per language (`en`, `ja`, `fr`). The library renders a sentence with `render(fact, options)`. Static JSON feeds still include one default sentence (`text` / `textJa`) so a page without the library can show a line.
 
 Identity stays on `recordId` and the typed refs. Templates never invent a missing city, honour, year, or living/dead status.
 
@@ -13,7 +13,7 @@ Identity stays on `recordId` and the typed refs. Templates never invent a missin
 | `wording` | `fixed` (default), `varied`, `seeded` | `fixed` always picks the default template for that fact. `seeded` picks among eligible templates; the same seed always yields the same choice. `varied` is the same picker and **requires** `seed` (the library never reads the clock or `Math.random`). |
 | `seed` | string | Required for `varied`. Optional for `seeded` (falls back to `recordId`). |
 | `templateId` | string | Use this template if it is eligible; otherwise return `null` (never a guess). |
-| `locale` | `en` or `ja` | Same fields, different catalog rows. |
+| `locale` | `en`, `ja` or `fr` | Same fields, different catalog rows. |
 | `asOf` | `YYYY-MM-DD` | The calendar day being shown (never read from the clock). It decides whether a sentence may say “today” and “on this day” (see [its own day, and every other day](#its-own-day-and-every-other-day)), and it is what “N years ago today” and “turns N” count from. Omit it and the sentence is worded for anywhere: it says the full date and never “today”. |
 
 Return value: `{ text, templateId, locale }` or `null`.
@@ -190,6 +190,6 @@ Known gap: the default sentences stored in the published fact shards (`text`, `t
 2. Tokens are `{field}` names from `fieldsOf` in `src/templates/render-fields.ts`. If the fact lacks a field, omit it from the pattern or list it in `needs` so the row is skipped.
 3. Mark at most one `role: "default"` per type+locale+gate and context. `fixed` prefers a matching non-neutral default, else the neutral default. A pattern that says “today”, “on this day”, “N years ago today” or “turns N” takes `day: true`; every other pattern must hold `{dateLead}`, `{leadIn}`, `{dateOn}` or `{date}` so it names the fact's date when it is read on another day.
 4. Add tests in `test/templates.test.ts` for living, deceased, unknown, and the missing-field skip.
-5. Put Japanese in the `locale: "ja"` rows only. Keep `docs/templates.md` English and `docs/templates.ja.md` Japanese.
+5. Put French in the `locale: "fr"` rows only (`catalog-fr.ts`, `catalog-fr-events.ts`), worded so that no verb or adjective has to agree with a team's or a person's gender or number: see the French section of [translations.md](translations.md). Put Japanese in the `locale: "ja"` rows only. Keep `docs/templates.md` English and `docs/templates.ja.md` Japanese.
 
 `captionFromFact(record, locale)` is `render` with `wording: "fixed"`. Convert writes that default into `text` / `textJa` on public shards.

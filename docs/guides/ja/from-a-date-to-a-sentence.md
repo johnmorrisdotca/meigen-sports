@@ -40,7 +40,7 @@ console.log(today(offline, "America/Toronto", "2026-11-20T15:00:00Z").length > 0
 
 ## 読む日に合わせて文にする
 
-`render` と `renderRun` は事実を文にします。表示する日（`asOf`）を渡します。事実のまさにその日には、文は「今日」「この日」と言ってよく、年も残します。それ以外の日は、レコードが持つ精度で日付を全部書きます。`locale` は `en` か `ja` です。`renderRun` は、隣り合う文が同じ言い回しにならないよう一覧を文にし、`seed` は選び方を毎回同じにします。
+`render` と `renderRun` は事実を文にします。表示する日（`asOf`）を渡します。事実のまさにその日には、文は「今日」「この日」と言ってよく、年も残します。それ以外の日は、レコードが持つ精度で日付を全部書きます。`locale` は `en`、`ja`、`fr` のどれかです。`renderRun` は、隣り合う文が同じ言い回しにならないよう一覧を文にし、`seed` は選び方を毎回同じにします。
 
 ```js
 import { factsFor, renderRun } from "@johnmorrisdotca/meigen-sports";

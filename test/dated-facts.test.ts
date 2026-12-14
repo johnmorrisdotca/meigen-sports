@@ -11,7 +11,7 @@ import type { TemplateLocale } from "../src/templates/index.ts";
 /** A fact shown outside its own day carries its full date; "today" and "on this day" are for its own day only; no placeholder is ever printed. */
 const FACTS = "data/v1/0.1.0/facts";
 const source = { sourceId: "wikidata", licence: "CC0 1.0", attribution: "Wikidata contributors, CC0.", url: null };
-const SAYS_TODAY = /\btoday\b|\bthis day\b|years? ago today|\bturns? \d|今日|この日|歳になる/i;
+const SAYS_TODAY = /\btoday\b|\bthis day\b|years? ago today|\bturns? \d|今日|この日|歳になる|aujourd'hui|un jour comme|du jour|\bfête\b/i;
 const PLACEHOLDER = /\(none\)|（none）|\bnull\b|\bundefined\b|\bNaN\b/i;
 
 function readAll(): OnThisDayRecord[] {
@@ -120,7 +120,7 @@ test("every template says today only if it is marked for its own day, and every 
 });
 
 test("each kind of statement has patterns for outside its day, in each language", () => {
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     for (const type of TEMPLATE_TYPES) {
       const anywhere = templatesFor(type, locale).filter((row) => !row.day);
       assert.ok(anywhere.length >= 2, `${type} ${locale}: ${anywhere.length} patterns outside the day`);
@@ -131,11 +131,11 @@ test("each kind of statement has patterns for outside its day, in each language"
 
 test("the whole bundled set: outside its day every sentence has its full date, none says today, none prints a placeholder", () => {
   assert.ok(records.length > 30000);
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     for (const r of records) {
       const stored = locale === "en" ? r.text : r.textJa;
       const fixed = captionFromFact(r, locale);
-      assert.equal(stored ?? null, fixed, r.recordId);
+      if (locale !== "fr") assert.equal(stored ?? null, fixed, r.recordId);
       if (fixed === null) continue;
       assert.ok(hasDate(fixed, r, locale), `${r.recordId} ${locale}: ${fixed}`);
       assert.equal(SAYS_TODAY.test(fixed), false, `${r.recordId}: ${fixed}`);
@@ -153,7 +153,7 @@ test("the whole bundled set: outside its day every sentence has its full date, n
 
 test("a run over the whole bundled set, mixed as the demo mixes them, dates every sentence", () => {
   const byId = new Map(records.map((r) => [r.recordId, r]));
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     for (let start = 0; start < records.length; start += 97 * 10) {
       // Ten at a time, taken from far apart, as the demo's ten mixed facts are.
       const mixed = Array.from({ length: 10 }, (_, n) => records[(start + n * 3001) % records.length]!);
@@ -210,7 +210,7 @@ test("history rows: dated outside their day, plain on it, no placeholder", () =>
   const rows = history.filter((row) => row.kind === "history" && row.date);
   let worded = 0;
   for (const row of rows) {
-    for (const locale of ["en", "ja"] as const) {
+    for (const locale of ["en", "ja", "fr"] as const) {
       const out = renderHistory(row, { locale, asOf: row.date!.slice(5) === "07-04" ? "2026-07-05" : "2026-07-04" });
       if (!out) continue;
       worded += 1;
@@ -238,7 +238,7 @@ test("a placeholder for a missing value is never printed, in a name or in a fiel
   const nameless = fact({ away: { ...fact({}).away!, name: "(none)" } });
   assert.equal(render(nameless, { asOf: "2026-10-20" }), null);
   const clubs = sampson({ clubNames: ["Houston Rockets (none)", "null"], highlight: "undefined" });
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     for (let n = 0; n < 40; n += 1) {
       const out = render(clubs, { wording: "seeded", seed: `s${n}`, locale, asOf: "2026-10-20" });
       assert.ok(out, `seed ${n}`);

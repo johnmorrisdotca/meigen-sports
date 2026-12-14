@@ -63,3 +63,48 @@ export function roundJa(round: string): string {
   if (/^(?:match for third place|third[- ]place (?:match|play-off))$/i.test(text)) return "3位決定戦";
   return text;
 }
+
+const STAGE_FR: Record<string, string> = {
+  playoffs: "séries éliminatoires",
+  exhibition: "match hors-concours",
+  final: "finale",
+  group: "phase de groupes",
+  conference_final: "finale de conférence",
+  conference_semi: "demi-finale de conférence",
+  quarter: "quart de finale",
+  semi: "demi-finale",
+  round_of_16: "huitième de finale",
+  round_one: "premier tour",
+  final_round: "tour final",
+  wild_card: "ronde de la carte sauvage",
+  second_group: "deuxième phase de groupes",
+};
+
+/** Baseball's own word for its playoffs in French: the postseason. */
+const STAGE_FR_BASEBALL: Record<string, string> = { playoffs: "après-saison" };
+
+/** The stage of a game ("playoffs", "quarter") in French; a stage with no entry keeps its own words. Baseball's playoffs are the postseason (`après-saison`), the other sports' are `séries éliminatoires`. */
+export function stageFr(stage: string, sport?: string | null): string {
+  const key = stage.trim().toLowerCase();
+  return (sport === "baseball" ? STAGE_FR_BASEBALL[key] : undefined) ?? STAGE_FR[key] ?? stage.replaceAll("_", " ");
+}
+
+/** The round of a World Cup match ("Matchday 7", "Quarter-finals", "Group 4 Play-off") in French; a round with no entry keeps its own words. */
+export function roundFr(round: string): string {
+  const text = round.trim();
+  const replays = /^(.+), Replays$/i.exec(text);
+  if (replays) return `${roundFr(replays[1]!)}, matchs rejoués`;
+  const matchday = /^Matchday (\d+)$/i.exec(text);
+  if (matchday) return `${matchday[1] === "1" ? "1re" : `${matchday[1]}e`} journée`;
+  const playoff = /^Group (\d+) Play-off$/i.exec(text);
+  if (playoff) return `match d'appui du groupe ${playoff[1]}`;
+  if (/^round of 16$/i.test(text)) return "huitièmes de finale";
+  if (/^quarter-?finals?$/i.test(text)) return "quarts de finale";
+  if (/^semi-?finals?$/i.test(text)) return "demi-finales";
+  if (/^first round$/i.test(text)) return "premier tour";
+  if (/^preliminary round$/i.test(text)) return "tour préliminaire";
+  if (/^final round$/i.test(text)) return "tour final";
+  if (/^final$/i.test(text)) return "finale";
+  if (/^(?:match for third place|third[- ]place (?:match|play-off))$/i.test(text)) return "match pour la troisième place";
+  return text;
+}

@@ -1,6 +1,8 @@
 import type { SentenceTemplate } from "./types.ts";
 import { EVENT_TEMPLATES } from "./catalog-events.ts";
 import { MILESTONE_TEMPLATES } from "./catalog-milestones.ts";
+import { FRENCH_TEMPLATES } from "./catalog-fr.ts";
+import { FRENCH_EVENT_TEMPLATES } from "./catalog-fr-events.ts";
 
 /**
  * Committed sentence templates. Add a row; never invent fields the fact does not hold.
@@ -312,4 +314,6 @@ export const TEMPLATES: readonly SentenceTemplate[] = [
   },
   ...MILESTONE_TEMPLATES,
   ...EVENT_TEMPLATES,
+  ...FRENCH_TEMPLATES,
+  ...FRENCH_EVENT_TEMPLATES,
 ];

@@ -1,7 +1,7 @@
 import type { OnThisDayRecord } from "../schema.ts";
 import { isCareerHighlight, publicClubName } from "./clubs.ts";
-import { cleanLabel, stageJa } from "./labels.ts";
-import { OVERTIME_BY_SPORT, ordinal, phrase } from "./phrases.ts";
+import { cleanLabel, stageFr, stageJa } from "./labels.ts";
+import { OVERTIME_BY_SPORT, ofName, ordinal, phrase } from "./phrases.ts";
 import type { FragmentId } from "./phrases.ts";
 import { positionName } from "./positions.ts";
 import { championshipTitle } from "./titles.ts";
@@ -126,10 +126,12 @@ export function fieldsOf(
   record: OnThisDayRecord, locale: TemplateLocale, asOf: string | undefined, choose: Chooser, when: When | null, onDay: boolean,
 ): Record<string, string> {
   const ja = locale === "ja";
+  const fr = locale === "fr";
   const say = (id: FragmentId, ...args: string[]): string => phrase(id, locale, args, choose(id));
+  const de = (value: string): string => ofName(locale, value, choose("de"));
   const name = cleanLabel(record.person?.name);
   const year = yearOf(record);
-  const league = leagueLabel(record);
+  const league = leagueLabel(record, locale);
   const home = teamName(record.home);
   const away = teamName(record.away);
   const hs = record.homeScore;
@@ -154,7 +156,7 @@ export function fieldsOf(
   const ot = record.decidedByShootout ? say("shootout")
     : record.wentToOvertime ? (sportWords ? phrase("overtime", locale, [], choose("overtime"), sportWords) : say("overtime")) : "";
   const stageRaw = cleanLabel(record.stage ?? record.phase ?? record.roundLabel);
-  const stage = stageRaw && stageRaw !== "regular" ? say("stage", ja ? stageJa(stageRaw, record.sport) : stageRaw.replaceAll("_", " ")) : "";
+  const stage = stageRaw && stageRaw !== "regular" ? say("stage", ja ? stageJa(stageRaw, record.sport) : fr ? stageFr(stageRaw, record.sport) : stageRaw.replaceAll("_", " ")) : "";
   const venueNameClean = cleanLabel(record.venueName);
   const venueCityClean = cleanLabel(record.venueCity);
   const venue = venueNameClean
@@ -176,7 +178,7 @@ export function fieldsOf(
   const who = whoCore ? "who" : "";
   let whoClause = "";
   if (whoCore) {
-    if (ja) {
+    if (ja || fr) {
       whoClause = say("whoParen", career ? [clubPosition, honour].filter(Boolean).join(say("join")) : birthday ? (clubPosition || honour) : [clubPosition, honour].filter(Boolean).join(say("join")));
     } else if (career && clubPosition) whoClause = clubOnly ? say("whoOfAnd", club, honour) : say("whoTheAnd", clubPosition, honour);
     else if (career) whoClause = say("whoPlain", honour);
@@ -229,6 +231,7 @@ export function fieldsOf(
     homeScore: hs == null ? "" : String(hs),
     awayScore: aws == null ? "" : String(aws),
     winner, loser, winScore, loseScore, theW, theL, ctx, ot, stage, venue, gameNo,
+    deName: de(name), deWinner: de(winner), deLoser: de(loser),
     seriesScore, seriesBeat, seriesBeatPast, clincher, titleNo, regNote,
     clubs,
     who, whoClause, whoAfter: whoClause.replace(/,$/, ""), diedParen, diedParenJa, homeClause, finalClause,

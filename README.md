@@ -543,7 +543,7 @@ Any current browser, and Node 22 or later; also Deno, Bun, a worker and an edge 
 
 ## Languages
 
-Quotations keep their original English text. The demo, the guides, calendar labels and sentence templates are available in English and Japanese. Source titles and record citations retain their original wording.
+Quotations keep their original English text. The demo, the guides, calendar labels and sentence templates are available in English and Japanese, and the sentence templates and the embed card also in French. Source titles and record citations retain their original wording.
 
 ## Roadmap
 

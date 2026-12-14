@@ -40,7 +40,7 @@ An empty answer is possible and expected: the current data has gaps (224 calenda
 
 ## Worded for the day it is read on
 
-`render` and `renderRun` word facts. Give them the day being shown (`asOf`): on a fact's own day the sentence may say "today" and "on this day" and keeps the year; on any other day it says the full date at the precision the record holds. `locale` is `en` or `ja`. `renderRun` words a list so that neighbours never repeat, and `seed` makes the choice repeatable.
+`render` and `renderRun` word facts. Give them the day being shown (`asOf`): on a fact's own day the sentence may say "today" and "on this day" and keeps the year; on any other day it says the full date at the precision the record holds. `locale` is `en`, `ja` or `fr`. `renderRun` words a list so that neighbours never repeat, and `seed` makes the choice repeatable.
 
 ```js
 import { factsFor, renderRun } from "@johnmorrisdotca/meigen-sports";

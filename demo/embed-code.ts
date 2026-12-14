@@ -11,6 +11,13 @@ export const EMBED_PAGE = {
   ja: { name: "名言 Meigen Sports", what: "スポーツの歴史カード", description: "スポーツの歴史を日付ごとに表示する埋め込み用のカレンダーカードです。" },
 };
 
+/** The three group names of the `years` layout, in each language of the sentences. */
+export const CARD_LABELS = {
+  en: { events: "Events", births: "Births", deaths: "Deaths" },
+  ja: { events: "出来事", births: "誕生", deaths: "死去" },
+  fr: { events: "Événements", births: "Naissances", deaths: "Décès" },
+} as const;
+
 /** What the builder's rows chose. */
 export interface Card {
   key: string;
@@ -27,7 +34,7 @@ const IMPORTS = `import { calendarIcon, displayKind, displayMarkup, factsFor, re
 /** The statements that make the card's HTML, in `html`. */
 function make(c: Card, indent = ""): string {
   const year = c.key === "02-29" ? 2024 : 2026;
-  const labels = c.lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : { events: "Events", births: "Births", deaths: "Deaths" };
+  const labels = CARD_LABELS[c.lang as keyof typeof CARD_LABELS] ?? CARD_LABELS.en;
   const lines = [
     `const facts = factsFor(offline, { date: "${c.key}" }).slice(0, ${c.count});`,
     `const sentences = renderRun(facts, { seed: "${c.key}", locale: "${c.lang}", asOf: "${year}-${c.key}" });`,
@@ -78,6 +85,6 @@ export function frameQuery(c: Card): string {
 /** The `iframe` way, at a width: its height is six sevenths of it (420 by 360, as before). */
 export function frameCode(c: Card, width: number, preview: boolean): string {
   const src = `${preview ? "" : SITE}embed.html?${frameQuery(c)}`.replaceAll("&", "&amp;");
-  const title = c.lang === "ja" ? `${c.month}月${c.day}日のスポーツの歴史` : `Sports history for ${c.key}`;
+  const title = c.lang === "ja" ? `${c.month}月${c.day}日のスポーツの歴史` : c.lang === "fr" ? `Histoire du sport, ${c.day === 1 ? "1er" : c.day} ${new Intl.DateTimeFormat("fr", { month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2024, c.month - 1, 1)))}` : `Sports history for ${c.key}`;
   return `<iframe\n  src="${src}"\n  title="${title}"\n  width="${width}"\n  height="${Math.round((width * 6) / 7)}"\n  loading="lazy"\n  style="border: 0"\n></iframe>`;
 }

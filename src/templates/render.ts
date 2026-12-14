@@ -31,6 +31,11 @@ export const LEAGUE_LABEL: Readonly<Record<string, string>> = {
   na: "National Association", aa: "American Association", ua: "Union Association", pl: "Players' League", fl: "Federal League",
 };
 
+const LEAGUE_LABEL_FR: Readonly<Record<string, string>> = {
+  nhl: "LNH", cfl: "LCF", wha: "AMH", wc: "Coupe du monde", wwc: "Coupe du monde féminine",
+  na: "Association nationale", aa: "Association américaine", ua: "Association de l'Union", pl: "Ligue des joueurs", fl: "Ligue fédérale",
+};
+
 /** A record's `event` is a closed list; only the four that read as a verb are rendered. */
 export const RECORD_VERB: Record<string, FragmentId> = {
   set: "recordSet", held: "recordHeld", equalled: "recordEqualled", surpassed: "recordSurpassed",
@@ -42,10 +47,10 @@ export const RECORD_BY: Record<string, FragmentId> = {
 /** A place that is a venue, not a town: it is "at" it ("at Wembley Stadium"), where a city or a country is "in" it. */
 export const VENUE_WORDS = /\b(?:Stadium|Stadion|Stadio|Arena|Circuit|Park|Field|Grounds?|Centre|Center|Gardens?|Dome|Hall|Course|Raceway|Speedway|Velodrome|Coliseum|Pavilion|Gymnasium|Gimnasio|Palacio|Hippodrome|Bowl|Oval|Complex|Autodromo|Autódromo|Ring|Lake|Piste|Pool|Aquatics|Club|Links|Court|Courts|Theatre|Theater|Road|Casino|Hotel|Auditorium|Fairgrounds?|Racecourse|Showgrounds?)\b/i;
 
-export function leagueLabel(record: OnThisDayRecord): string {
+export function leagueLabel(record: OnThisDayRecord, locale: TemplateLocale = "en"): string {
   const code = record.league ?? record.competition;
   if (!code) return "";
-  return LEAGUE_LABEL[code] ?? code.toUpperCase();
+  return (locale === "fr" ? LEAGUE_LABEL_FR[code] : undefined) ?? LEAGUE_LABEL[code] ?? code.toUpperCase();
 }
 
 export function teamName(team: TeamRef | undefined): string {
@@ -117,7 +122,8 @@ function apply(template: SentenceTemplate, fields: Record<string, string>): stri
   // A name that ends in a full stop ("Nottingham Forest F.C.") does not double the sentence's own.
   const text = filled.replace(/[ \t]{2,}/g, " ").replace(/ \.(?=$|\s)/g, ".").replace(/ 。/g, "。").replace(/([^.])\.\.$/, "$1.").trim();
   // A placeholder for a missing value is never shown: the sentence is not said at all.
-  return hasPlaceholder(text) ? "" : text;
+  if (hasPlaceholder(text)) return "";
+  return template.locale === "fr" ? text.charAt(0).toUpperCase() + text.slice(1) : text;
 }
 
 function pickFixed(rows: readonly SentenceTemplate[]): SentenceTemplate | undefined {
@@ -247,7 +253,7 @@ export function renderCaption(text: string, options: RenderOptions = {}): (Rende
 /**
  * The committed sentence templates of one statement type in one language.
  * @param type - A statement type such as `birthday`.
- * @param locale - `en` or `ja`.
+ * @param locale - `en`, `ja` or `fr`.
  * @returns The templates, in their committed order.
  * @example
  * ```ts

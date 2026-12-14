@@ -34,7 +34,7 @@ The embed page is made for an `<iframe>`: one card and nothing else. The address
 |---|---|---|
 | `date` | `10-20` or `2026-10-20` | today, in the reader's time zone |
 | `theme` | one of the eighteen [calendar themes](api:CALENDAR_THEMES), such as `pins`, `desk`, `flip` | `pins` |
-| `lang` | `en` or `ja` | `en` |
+| `lang` | `en`, `ja` or `fr` | `en` |
 | `layout` | `calendar`, `years`, `compact` or `featured` ([the layouts](api:DISPLAY_LAYOUTS)) | `calendar` |
 | `sport` | a sport such as `ice-hockey`: the sport's own best facts of the day | all sports |
 | `league` | a league such as `nhl` or `cfl`: the league's own best facts of the day | all leagues |

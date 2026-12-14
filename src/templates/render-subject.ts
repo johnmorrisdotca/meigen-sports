@@ -1,7 +1,7 @@
 import type { OnThisDayRecord } from "../schema.ts";
 import type { MeigenRecord } from "../types.ts";
-import { cleanLabel, roundJa } from "./labels.ts";
-import { phrase } from "./phrases.ts";
+import { cleanLabel, roundFr, roundJa } from "./labels.ts";
+import { ofName, phrase } from "./phrases.ts";
 import type { FragmentId } from "./phrases.ts";
 import { isLopsided } from "./titles.ts";
 import type { TemplateLocale, TemplateType } from "./types.ts";
@@ -70,7 +70,7 @@ export function subjectOfHistory(record: MeigenRecord, locale: TemplateLocale, c
       result = `${say("result", String(Math.max(score1, score2)), String(Math.min(score1, score2)))}${extra ? say("extraTime") : ""}`;
       decisive = true;
     }
-    const fields = { ...dates, team1, team2, score1: s1, score2: s2, year, round, roundPart: round ? say("roundPart", locale === "ja" ? roundJa(round) : round) : "", winner, loser, result };
+    const fields = { ...dates, team1, team2, score1: s1, score2: s2, year, round, roundPart: round ? say("roundPart", locale === "ja" ? roundJa(round) : locale === "fr" ? roundFr(round) : round) : "", winner, loser, result, deWinner: ofName(locale, winner, choose("de")), deLoser: ofName(locale, loser, choose("de")) };
     return historySubject(/^final$/i.test(round) ? "world-cup-final" : "world-cup-match", record.id, fields, decisive, onDay);
   }
   const final = FINAL_LINE.exec(text);
@@ -78,7 +78,7 @@ export function subjectOfHistory(record: MeigenRecord, locale: TemplateLocale, c
     const [, winnerRaw = "", year = "", loserRaw = "", w = "", l = "", afterEt, pens, penEt, d1, d2] = final;
     const winner = cleanLabel(winnerRaw), loser = cleanLabel(loserRaw);
     const how = pens ? (penEt ? say("penaltiesAfterExtraTime") : say("penaltiesAfterDraw", say("result", d1 ?? "", d2 ?? ""))) : afterEt ? say("extraTime") : "";
-    return historySubject("world-cup-final", record.id, { ...dates, winner, loser, year, result: `${say("result", w, l)}${how}` }, true, onDay);
+    return historySubject("world-cup-final", record.id, { ...dates, winner, loser, deWinner: ofName(locale, winner, choose("de")), deLoser: ofName(locale, loser, choose("de")), year, result: `${say("result", w, l)}${how}` }, true, onDay);
   }
   const boundary = BOUNDARY_LINE.exec(text);
   if (boundary) {

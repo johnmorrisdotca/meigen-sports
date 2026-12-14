@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "vitest";
 import { calendarIcon, displayKind, displayMarkup, DISPLAY_LAYOUTS, factsFor, renderRun } from "../src/index.ts";
 import { offline } from "../src/data/offline.ts";
-import { embedCode, frameCode, frameQuery, type Card } from "../demo/embed-code.ts";
+import { CARD_LABELS, embedCode, frameCode, frameQuery, type Card } from "../demo/embed-code.ts";
 
 const AsyncFunction = Object.getPrototypeOf(async () => undefined).constructor as new (...names: string[]) => (...values: unknown[]) => Promise<void>;
 const CARD: Card = { key: "10-20", month: 10, day: 20, count: 4, theme: "desk", layout: "years", lang: "ja" };
@@ -11,15 +11,15 @@ const CARD: Card = { key: "10-20", month: 10, day: 20, count: 4, theme: "desk", 
 /** What the page draws for a card. */
 function drawn(c: Card): string {
   const facts = factsFor(offline, { date: c.key }).slice(0, c.count);
-  const sentences = renderRun(facts, { seed: c.key, locale: c.lang as "en" | "ja", asOf: `2026-${c.key}` });
+  const sentences = renderRun(facts, { seed: c.key, locale: c.lang as "en" | "ja" | "fr", asOf: `2026-${c.key}` });
   return displayMarkup({
     layout: c.layout as (typeof DISPLAY_LAYOUTS)[number],
-    icon: calendarIcon({ theme: c.theme as never, month: c.month, day: c.day, year: 2026, locale: c.lang as "en" | "ja" }),
+    icon: calendarIcon({ theme: c.theme as never, month: c.month, day: c.day, year: 2026, locale: c.lang as "en" | "ja" | "fr" }),
     items: sentences.map((sentence) => {
       const fact = facts.find((row) => row.recordId === sentence.recordId)!;
       return { text: sentence.text, year: fact.eventDate?.slice(0, 4), kind: displayKind(fact.category) };
     }),
-    labels: c.lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : undefined,
+    labels: c.lang === "en" ? undefined : CARD_LABELS[c.lang as "ja" | "fr"],
   });
 }
 
@@ -32,12 +32,14 @@ async function run(code: string): Promise<string> {
 }
 
 test("every way writes the call that draws the card the page draws, with every choice in it", async () => {
-  for (const layout of DISPLAY_LAYOUTS) {
-    const card = { ...CARD, layout };
-    for (const kind of ["module", "html", "react", "vue", "angular", "svelte"]) {
-      const code = embedCode(kind, card);
-      assert.ok(code, kind);
-      assert.equal(await run(code), drawn(card), `${kind}, ${layout}`);
+  for (const lang of ["ja", "fr"]) {
+    for (const layout of DISPLAY_LAYOUTS) {
+      const card = { ...CARD, layout, lang };
+      for (const kind of ["module", "html", "react", "vue", "angular", "svelte"]) {
+        const code = embedCode(kind, card);
+        assert.ok(code, kind);
+        assert.equal(await run(code), drawn(card), `${kind}, ${layout}, ${lang}`);
+      }
     }
   }
 });
@@ -62,6 +64,7 @@ test("the frame is the embed page for the same day, theme, layout, language and 
   assert.match(copied, /height="360"/);
   assert.match(copied, /title="10月20日のスポーツの歴史"/);
   assert.match(frameCode(CARD, 520, true), /src="embed\.html\?date=10-20/);
+  assert.match(frameCode({ ...CARD, lang: "fr" }, 420, false), /lang=fr&amp;n=4"[\s\S]*title="Histoire du sport, 20 octobre"/);
 });
 
 test("the copied calendar uses a valid leap year for February 29", async () => {

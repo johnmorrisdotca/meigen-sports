@@ -77,7 +77,7 @@ const everyone = (): readonly (OnThisDayRecord | MeigenRecord)[] => [...fixtures
 
 test("every kind of statement has at least three patterns in each language, per situation", () => {
   const counts = (type: TemplateType, locale: TemplateLocale, keep: (row: SentenceTemplate) => boolean): number => templatesFor(type, locale).filter(keep).length;
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     for (const type of TEMPLATE_TYPES) {
       const situations: [string, (row: SentenceTemplate) => boolean][] = type === "game" || type === "world-cup-match"
         ? [["decisive", (row) => row.when !== "tie"], ["tie", (row) => row.when === "tie"]]
@@ -170,7 +170,7 @@ function assertNoAdjacentRepeats(label: string, run: ReturnType<typeof renderRun
 }
 
 test("no two adjacent sentences repeat, in a run of one kind of statement", () => {
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     const facts = fixtures();
     const cases: [string, (OnThisDayRecord | MeigenRecord)[]][] = [
       ["birthdays", [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1].map((n, i) => ({ ...facts[n]!, recordId: `b${i}` }))],
@@ -205,7 +205,7 @@ test("a run over the real facts never repeats a neighbour", () => {
     records.push(...shard.records.slice(0, 12));
   }
   assert.ok(records.length > 600);
-  for (const locale of ["en", "ja"] as const) {
+  for (const locale of ["en", "ja", "fr"] as const) {
     const run = renderRun(records, { seed: "real", locale });
     assert.ok(run.length > 500);
     for (let i = 1; i < run.length; i += 1) {
@@ -245,6 +245,9 @@ test("every bundled history row is either worded by a pattern or is a line the p
   const ja = renderRun(rows, { seed: "history", locale: "ja" });
   assert.ok(ja.length > 900);
   for (let i = 1; i < ja.length; i += 1) assert.notEqual(ja[i]!.text, ja[i - 1]!.text, `#${i}`);
+  const fr = renderRun(rows, { seed: "history", locale: "fr" });
+  assert.ok(fr.length > 900);
+  for (let i = 1; i < fr.length; i += 1) assert.notEqual(fr[i]!.text, fr[i - 1]!.text, `#${i}`);
 });
 
 test("a soccer or national side never takes 'the'; a team-sport club does", () => {

@@ -45,13 +45,14 @@ test("one table holds every position code the data uses, for every sport it uses
   const seen = new Map<string, number>();
   for (const r of records) if (r.position) seen.set(`${r.sport}:${r.position}`, (seen.get(`${r.sport}:${r.position}`) ?? 0) + 1);
   assert.ok(seen.size > 40, `${seen.size} sport and code pairs in the data`);
-  const missing = [...seen.keys()].filter((key) => { const [sport = "", code = ""] = key.split(":"); return !positionName(sport, code, "en") || !positionName(sport, code, "ja"); });
+  const missing = [...seen.keys()].filter((key) => { const [sport = "", code = ""] = key.split(":"); return !positionName(sport, code, "en") || !positionName(sport, code, "ja") || !positionName(sport, code, "fr"); });
   assert.deepEqual(missing, []);
   for (const [sport, table] of Object.entries(POSITIONS)) {
     for (const [code, name] of Object.entries(table)) {
       assert.match(name.en, /^[a-z][a-z -]+$/, `${sport} ${code}: lower-case words`);
       assert.doesNotMatch(name.en, /centre|defence/, `${sport} ${code}: the North American spelling`);
       assert.ok(name.ja.length > 0 && !/^[A-Za-z]+$/.test(name.ja), `${sport} ${code}: Japanese`);
+      assert.match(name.fr, /^[a-zàâçéèêîôû' -]+$/, `${sport} ${code}: lower-case French words`);
     }
   }
 });

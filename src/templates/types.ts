@@ -1,5 +1,5 @@
 /**
- * A language the sentences are written in: English or Japanese.
+ * A language the sentences are written in: English, Japanese or French.
  * @example
  * ```ts
  * import type { TemplateLocale } from "@johnmorrisdotca/meigen-sports";
@@ -7,7 +7,7 @@
  * console.log(locale);
  * ```
  */
-export type TemplateLocale = "en" | "ja";
+export type TemplateLocale = "en" | "ja" | "fr";
 /**
  * Who a template may speak of: anyone, a living person or a dead one.
  * @example

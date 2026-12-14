@@ -23,14 +23,14 @@ function sample(): OnThisDayRecord[] {
   return [...byId.values()].filter((r) => r.datePrecision === "day" && /^\d{4}-\d{2}-\d{2}$/.test(r.eventDate ?? ""));
 }
 
-test("on its own day, every sentence a fact can be worded in holds its four-digit year, in English and in Japanese", () => {
+test("on its own day, every sentence a fact can be worded in holds its four-digit year, in English, Japanese and French", () => {
   const facts = sample();
   assert.ok(facts.length > 10000, `only ${facts.length} facts read`);
   let sentences = 0;
   for (const fact of facts) {
     const year = fact.eventDate!.slice(0, 4);
     const asOf = `2026-${fact.eventDate!.slice(5)}`;
-    for (const locale of ["en", "ja"] as TemplateLocale[]) {
+    for (const locale of ["en", "ja", "fr"] as TemplateLocale[]) {
       const prepared = prepare(fact, locale, "seeded", "year", asOf);
       if (!prepared) continue;
       for (const template of prepared.pool) {
@@ -67,7 +67,7 @@ test("the bundled history rows say their year on their own day too", async () =>
   for (const row of history) {
     if (row.kind !== "history" || !row.date) continue;
     const year = row.date.slice(0, 4);
-    for (const locale of ["en", "ja"] as TemplateLocale[]) {
+    for (const locale of ["en", "ja", "fr"] as TemplateLocale[]) {
       const prepared = prepare(row, locale, "seeded", "year", `2026-${row.date.slice(5)}`);
       if (!prepared) continue;
       for (const template of prepared.pool) {

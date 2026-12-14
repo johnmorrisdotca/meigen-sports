@@ -37,6 +37,24 @@ const TITLE_JA: Record<string, string> = {
   "MLS Cup": "MLSカップ",
 };
 
+const TITLE_FR: Record<string, string> = {
+  "World Series": "Série mondiale",
+  "Stanley Cup": "Coupe Stanley",
+  "NBA Finals": "Finale de la NBA",
+  "NFL Championship": "Championnat de la NFL",
+  "Super Bowl": "Super Bowl",
+  "Grey Cup": "Coupe Grey",
+  "World Cup": "Coupe du monde",
+  "Women's World Cup": "Coupe du monde féminine",
+  "AFL Championship": "Championnat de l'AFL",
+  "AAFC Championship": "Championnat de l'AAFC",
+  "NHA Championship": "Championnat de la NHA",
+  "PCHA Championship": "Championnat de la PCHA",
+  "WCHL Championship": "Championnat de la WCHL",
+  "Avco World Trophy": "Trophée mondial Avco",
+  "MLS Cup": "Coupe MLS",
+};
+
 const LOPSIDED: Record<string, { margin: number; shutout: boolean }> = {
   baseball: { margin: 8, shutout: true },
   "american-football": { margin: 21, shutout: true },
@@ -63,8 +81,9 @@ function nflTitle(record: OnThisDayRecord): string {
 }
 
 function localize(title: string, locale: TemplateLocale): string {
-  if (locale !== "ja") return title;
-  return TITLE_JA[title] ?? title;
+  if (locale === "ja") return TITLE_JA[title] ?? title;
+  if (locale === "fr") return TITLE_FR[title] ?? title;
+  return title;
 }
 
 /** The championship this final decided. Never the league code alone ("the 1934 MLB"). */

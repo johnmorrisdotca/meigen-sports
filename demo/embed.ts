@@ -1,7 +1,7 @@
 // The frame a page puts in an iframe. The address says what it shows, and the frame fetches nothing but this site's own feed files:
 //   ?date=10-20 or 2026-10-20   the calendar day (today in the reader's time zone by default)
 //   &theme=pins                 the calendar page (one of the eighteen; pins by default)
-//   &lang=en|ja                 the language of the sentences and the page
+//   &lang=en|ja|fr              the language of the sentences and the page
 //   &layout=calendar|years|compact|featured
 //   &sport=ice-hockey           only the facts of one sport (its own best of the day, never the day's best cut down to it)
 //   &league=nhl                 only the facts of one league, chosen the same way
@@ -15,13 +15,14 @@ import "@johnmorrisdotca/kazoku-ui/page-frame/define";
 import { calendarDayInZone, calendarIcon, calendarThemeOf, displayKind, displayLayoutOf, displayMarkup, factsFor, isDate, monthDayOf, PICK_MODES, pickFacts, renderRun } from "../src/index.ts";
 import type { FactFilters, OnThisDayRecord, PickMode } from "../src/index.ts";
 import { loadFactDay, loadFactPicks } from "../src/load.ts";
-import { EMBED_PAGE } from "./embed-code.ts";
+import { CARD_LABELS, EMBED_PAGE } from "./embed-code.ts";
 
 const query = new URLSearchParams(location.search);
 const card = document.getElementById("card")!;
-const lang = query.get("lang") === "ja" ? "ja" : "en";
+const askedLang = query.get("lang");
+const lang = askedLang === "ja" || askedLang === "fr" ? askedLang : "en";
 document.documentElement.lang = lang;
-applyPageMeta(document, EMBED_PAGE, lang);
+applyPageMeta(document, EMBED_PAGE, lang === "ja" ? "ja" : "en");
 
 const asked = query.get("date") ?? "";
 const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -61,12 +62,12 @@ try {
       const fact = facts.find((row) => row.recordId === sentence.recordId);
       return fact ? [{ text: sentence.text, year: fact.eventDate?.slice(0, 4), kind: displayKind(fact.category) }] : [];
     }),
-    labels: lang === "ja" ? { events: "出来事", births: "誕生", deaths: "死去" } : { events: "Events", births: "Births", deaths: "Deaths" },
+    labels: CARD_LABELS[lang],
   });
   card.dataset.state = sentences.length > 0 ? "ready" : "empty";
-  if (sentences.length === 0) card.textContent = lang === "ja" ? "この日の事実はまだありません。" : "No fact for this day yet.";
+  if (sentences.length === 0) card.textContent = lang === "ja" ? "この日の事実はまだありません。" : lang === "fr" ? "Aucun fait n'est encore disponible pour cette journée." : "No fact for this day yet.";
 } catch {
   card.dataset.state = "failed";
-  card.textContent = lang === "ja" ? "データを取得できませんでした。" : "The feed could not be loaded.";
+  card.textContent = lang === "ja" ? "データを取得できませんでした。" : lang === "fr" ? "Les données n'ont pas pu être chargées." : "The feed could not be loaded.";
 }
 document.body.dataset["ready"] = "true";

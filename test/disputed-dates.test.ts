@@ -136,7 +136,7 @@ test("a disputed fact never says today or on this day unless every alternative f
     const matches = sameMonthDay(r);
     assert.equal(dayContext(r, asOf), matches ? "onThisDay" : "anywhere", r.recordId);
     if (matches) allMatch += 1; else someMiss += 1;
-    for (const locale of ["en", "ja"] as const) {
+    for (const locale of ["en", "ja", "fr"] as const) {
       // Every template of the fact's own day, one after another: none that says "today" may be chosen unless the alternatives allow it.
       const said = [render(r, { wording: "fixed", locale, asOf }), ...["x", "y", "z", "w"].map((seedText) => render(r, { wording: "seeded", seed: seedText, locale, asOf }))];
       for (const sentence of said) {
