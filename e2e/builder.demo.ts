@@ -29,7 +29,7 @@ test("nothing the builder had before the shared panel is gone: the rows and fiel
   const panel = page.locator("#embed-panel");
   await expect(page.locator('[data-choice="layout"] button')).toHaveText(["calendar", "years", "compact", "featured"]);
   await expect(page.locator('[data-choice="theme"] button')).toHaveCount(18);
-  await expect(page.locator('[data-choice="lang"] button')).toHaveText(["English", "日本語"]);
+  await expect(page.locator('[data-choice="lang"] button')).toHaveText(["English", "日本語", "Français"]);
   for (const id of ["month", "day", "n"]) await expect(page.locator(`[data-testid="${id}"]`)).toBeVisible();
   await expect(panel.locator('[role="tab"]')).toHaveText(["Module", "HTML", "React", "Vue", "Angular", "Svelte", "Frame"]);
   await expect(panel.locator('[role="tab"][aria-selected="true"]')).toHaveText("Module");
