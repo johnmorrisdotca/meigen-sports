@@ -4,6 +4,10 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-22
+
+- Calendar icons come from koyomi-calendars `^0.4.1` (previously `^0.1.0`): leap days in years 1 to 99 show the right weekday, and a weekend page names its two days in the page's own language.
+
 ## [1.1.0] - 2026-12-15
 
 - French: `locale: "fr"` for `render`, `renderRun`, `captionFromFact` and `dateNote`, with 101 sentence templates, fragments, positions, stages, round names and league labels, and `lang=fr` on the embed page and in the builder. Wording avoids agreement with a team's or person's gender or number. Stored feed text stays English and Japanese.
