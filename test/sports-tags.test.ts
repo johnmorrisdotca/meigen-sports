@@ -117,8 +117,8 @@ test("full search uses the kind index for labels, Japanese script, kana and Fren
   assert.equal(retired[0]?.category, "retired-number");
   const hall = await queryFacts({ query: "Hall of Fame inductees" }, feed(), 1);
   assert.ok(hall[0]?.hallOfFameYear);
-  const gand = await findPeopleByName("Wayne Gretzky", feed());
-  assert.ok(gand.find(({ q }) => q === "Q5604")?.tagIds?.includes("induction"));
+  const people = await findPeopleByName("Wayne Gretzky", feed());
+  assert.ok(people.find(({ q }) => q === "Q5604")?.tagIds?.includes("induction"));
 });
 
 test("structured filters combine with any-of browse IDs, and unknown phrases make no requests", async () => {
@@ -141,6 +141,7 @@ test("bundled selectors combine tag search with existing filters and keep text m
   assert.ok(hall.every((row) => row.hallOfFameYear && row.sport === "baseball"));
   assert.equal(tagCounts([...hall, ...hall]).induction, hall.length);
   assert.equal(tagCounts(hall).biography, hall.length);
+  assert.equal(tagCounts([{ ...hall[0]!, tagIds: ["induction", "induction"] }]).induction, 1);
   assert.deepEqual(factsFor(offline, { query: "zzzx-no-sport-kind" }), []);
   assert.deepEqual(factsFor(offline, { query: " " }), offline);
   assert.deepEqual(selectRecords(quotes, { query: "名言" }), quotes);

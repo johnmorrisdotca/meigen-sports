@@ -4,6 +4,8 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+- Search quotations and sports history by kind in English, Japanese and French, with tag IDs and counts in the feeds.
+
 ## [1.1.0] - 2026-12-15
 
 - French: `locale: "fr"` for `render`, `renderRun`, `captionFromFact` and `dateNote`, with 101 sentence templates, fragments, positions, stages, round names and league labels, and `lang=fr` on the embed page and in the builder. Wording avoids agreement with a team's or person's gender or number. Stored feed text stays English and Japanese.

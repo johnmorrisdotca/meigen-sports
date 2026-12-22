@@ -79,7 +79,7 @@ export function tagCounts(records: readonly (OnThisDayRecord | MeigenRecord)[]):
     const id = "recordId" in record ? record.recordId : record.id;
     if (seen.has(id)) continue;
     seen.add(id);
-    for (const tag of tagIdsOf(record)) counts[tag] = (counts[tag] ?? 0) + 1;
+    for (const tag of new Set(tagIdsOf(record))) counts[tag] = (counts[tag] ?? 0) + 1;
   }
   return counts;
 }

@@ -493,6 +493,24 @@ this.html = this.sanitizer.bypassSecurityTrustHtml(displayMarkup({ layout: "cale
 
 The full components, with the facts of the day, are in the [frameworks guide](./docs/guides/frameworks.md).
 
+## Search by kind
+
+[日本語](./docs/categories.ja.md)
+
+The favourites panel and the library accept tag IDs, names and search phrases in English, Japanese and French. Search for “Hall of Fame inductees” to find facts about members, or “Olympic champions” to find Olympic events with a named winner. The full feed also has jersey number retirements.
+
+```js
+import { factsFor, tagCounts } from "@johnmorrisdotca/meigen-sports";
+import offline from "@johnmorrisdotca/meigen-sports/offline";
+
+const inducted = factsFor(offline, { query: "Hall of Fame inductees", sport: "baseball" });
+console.log(tagCounts(inducted).induction > 0); // true
+```
+
+Use `factsFor` with the offline set, `selectRecords` with quotations or starter history, and `queryFactIds` or `queryFacts` from `/load` with the full feed. Pass `kindTag` to match any of one or more IDs alongside the other filters. `TAGS` lists the vocabulary, `findTags` resolves a phrase to tags and `SportsTag` types their IDs.
+
+Each record's `tagIds` includes the parent IDs, and `tags` carries history and source metadata. Use `tagIdsOf` for records from older feeds. The catalogue JSON gives the full and offline counts in `tags` and `offline.tags`, and `tagCounts` counts the records you pass it. The offline set is a selection from the full feed, so some kinds only appear in the full feed.
+
 ## API
 
 The root export provides `isDate`, `monthDayOf`, `selectRecords`, `historyOnDate`, `quoteForDate`, `EXTRACT_CATEGORIES`, `FACT_CATEGORIES`, on-this-day helpers (`factsFor`, `today`, `calendarDayInZone`, `rankFeed`, `rankRecords`, `rankDay`, `bestOfDay`, `significance`, `LEGEND`, `pickFacts`, `PICK_MODES`, `randomFacts`, `tagsOf`, `kindTagsOf`, `uniqueRecordIds`, `withCaptions`, `captionFromFact`, `isRichFact`, `dayContext`, `factDate`, `dateNote`, `cleanLabel`; how lists are ranked and capped: [docs/ranking.md](./docs/ranking.md)), tags and links (`derivedTags`, `countriesOf`, `flagOf`, `slugOf`, `tagValues`, `isNamespaced`, `TAG_NAMESPACES`, `NAMESPACED_TAG`, `VALID_TAG`, `wikipediaUrl`, `wikipediaPageUrl`; [docs/tags.md](./docs/tags.md)), caption templates (`render`, `renderHistory`, `renderRun`, `templatesFor`, `TEMPLATES`, `TEMPLATE_TYPES`; `renderRun` words a list so that neighbours never repeat; `LEAGUE_LABEL` is the name a sentence gives a league code, `NHL` or `National Association`), same-event merge (`mergeHistoryEvents`, `finalCaptionFromMatch`, `uniqueHistoryIds`), calendar-page drawings (`calendarIcon`, `calendarThemeOf`, `CALENDAR_THEMES`, `CALENDAR_THEME_LABELS`; [docs/calendar-icons.md](./docs/calendar-icons.md)), display layouts (`displayMarkup`, `displayLayoutOf`, `displayKind`, `DISPLAY_LAYOUTS`, `DisplayItem`, `DisplayKind`, `DisplayLabels`, `DisplayLayout`, `DisplayOptions`; [docs/display-layouts.md](./docs/display-layouts.md)), the core record and feed types, on-this-day consume types (`OnThisDayRecord`, `TeamRef`, `PersonRef`), and `SCHEMA_VERSION` and `VERSION`.
