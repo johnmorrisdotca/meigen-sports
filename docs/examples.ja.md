@@ -4,7 +4,7 @@
 
 [README](../README.md)の「30秒で使う」と「プロジェクトで使う」のコードは、`pnpm test:readme`でビルドしたパッケージに対して実行します。公開フィードをネットワークから読み込む例は、Pagesがその版を配るまで`no-run`にしています。下の短い例は、カードを作る手順で、どれも渡したものだけから結果を出す関数です。順を追った説明は[日付から文へ](guides/ja/from-a-date-to-a-sentence.md)にあります。
 
-## いまの日（タイムゾーン）
+## タイムゾーンごとの今日の日付
 
 ```js
 import { calendarDayInZone, isDate, monthDayOf } from "@johnmorrisdotca/meigen-sports";

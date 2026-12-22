@@ -27,7 +27,7 @@ console.log(CALENDAR_THEMES.join(" ")); // pins loops shadow heavy cartoon flip 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/tearoff-dark.webp">
-<img alt="日めくり3種類の図。日本語の2027年1月1日の日輪、2027年2月24日の掛け軸、クラフト紙の台に置いた無地の紙。下に日輪と掛け軸の週末ページがあります。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/tearoff-light.webp" width="760">
+<img alt="日めくり3種類の図。日本語表示の2027年1月1日の「日の丸」、2027年2月24日の「壁掛け日めくり」、クラフト紙の台に置いた「無地」です。下に「日の丸」と「壁掛け日めくり」の週末ページがあります。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/tearoff-light.webp" width="760">
 </picture>
 <br><em>日めくり3種類と、そのうち2つの週末ページ。</em>
 </p>
@@ -58,12 +58,12 @@ console.log(DISPLAY_LAYOUTS.join(" ")); // calendar years compact featured
 console.log(displayMarkup({ layout: "featured", items }).includes("2011 MLS Cup")); // true
 ```
 
-- **今日のカード**。読む日に合わせて言い表した出来事を、好きな見た目と2つの言語のカレンダーの横に置きます。`today`は読み手のタイムゾーンで日を選びます。ライブラリは時計を読みません。
+- **今日のカード**。読む日に合わせた文にした出来事を、好きな見た目と2つの言語のカレンダーの横に置きます。`today`は読み手のタイムゾーンで日を選びます。ライブラリは時計を読みません。
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/today-dark.webp">
-<img alt="今日のカード3枚。10月20日はピンのページとミッキー・マントルの誕生日、11月20日は卓上型と2022年のグレーカップ、7月4日は罫線のページと日本語の1954年ワールドカップです。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/today-light.webp" width="760">
+<img alt="今日のカード3枚。10月20日はピンのページとミッキー・マントルの誕生日、11月20日は「月間パッド」と2022年のグレーカップ、7月4日は「線画」と日本語の1954年ワールドカップです。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/today-light.webp" width="760">
 </picture>
 <br><em>3つの日、3つの見た目。1つは日本語です。</em>
 </p>
@@ -85,7 +85,7 @@ console.log(facts.length, card.includes("meigen-cal")); // 3 true
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/banners-dark.webp">
-<img alt="横長のバナー3枚。カレンダーの横に大きな出来事と年があります。長い影のページはケイティ・レデッキーの誕生日、太字のページは1954年ワールドカップ決勝、柔らかいページはリッキー・ヘンダーソンの誕生日です。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/banners-light.webp" width="760">
+<img alt="横長のバナー3枚。カレンダーの横に大きな出来事と年があります。長い影のページはケイティ・レデッキーの誕生日、「極太」のページは1954年ワールドカップ決勝、「やわらか」のページはリッキー・ヘンダーソンの誕生日です。" src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/banners-light.webp" width="760">
 </picture>
 <br><em>バナーは、アイコンと特集の並べ方を組み合わせたものです。</em>
 </p>
@@ -106,11 +106,11 @@ console.log(facts.length, card.includes("meigen-cal")); // 3 true
 
 - **知名度順の2,000人の一覧**。世界での知名度で1位から2000位まで並べます（まずWikipediaの言語版の数、次に五輪のメダル、世界タイトル、殿堂）。各人の誕生と死去に`fameRank`があり、`significance`が使い、`catalogue.json`の`fame`で公開しています（[点数の付け方](./fame.ja.md)）。
 
-- **知名度、ランダム、または両方で選ぶ**。`pickFacts(facts, { date, filters, n, mode, fixed, seed })`は、有名な順（`ranked`）、シード付きの抽選（`random`）、有名な数件と抽選の組み合わせ（`mixed`）で選びます。先に絞り込んでから順位を付けるため、CFLの中ではCFLの名選手が先頭になります。同じシードは同じ結果です（[出来事の選び方](./guides/ja/picking-facts.md)）。
+- **知名度、ランダム、または両方で選ぶ**。`pickFacts(facts, { date, filters, n, mode, fixed, seed })`は、有名な順（`ranked`）、シード付きの抽選（`random`）、有名な数件と抽選の組み合わせ（`mixed`）で選びます。先に絞り込んでから順位を付けるため、CFLの中ではCFLの名選手が先頭になります。同じシードなら同じ結果になります（[出来事の選び方](./guides/ja/picking-facts.md)）。
 
 - **パッケージ内のオフライン版**。2,369件で、どの日も3件から8件あるため、`today()`はネットワークなしで動きます（[オフライン](../README.md#what-is-bundled-and-what-loads-from-pages--同梱のデータと-pages-から読むデータ)）。
 
-- **ページに日本の暦**。`japaneseHoliday`と`japaneseHolidaysOf`（国民の祝日、`JAPANESE_HOLIDAY_YEARS`は2000年から2099年、祝日法による）、`oldCalendarDate`（旧暦、`OLD_CALENDAR_YEARS`は1900年から2100年、日本標準時の朔と中気による）、`rokuyoOf`と`ROKUYO`（六曜）は、表から引かず日付から計算します。決められない日は`null`です。`calendarIcon({ japanese: true })`は`sun`と`roll`の横の欄に描きます（[方法と空欄になる場合](./japanese-calendar.ja.md)）。
+- **日本の暦をページに**。`japaneseHoliday`と`japaneseHolidaysOf`（国民の祝日、`JAPANESE_HOLIDAY_YEARS`は2000年から2099年、祝日法による）、`oldCalendarDate`（旧暦、`OLD_CALENDAR_YEARS`は1900年から2100年、日本標準時の朔と中気による）、`rokuyoOf`と`ROKUYO`（六曜）は、表から引かず日付から計算します。決められない日は`null`です。`calendarIcon({ japanese: true })`は`sun`と`roll`の横の欄に描きます（[方法と空欄になる場合](./japanese-calendar.ja.md)）。
 
 - **オールスター戦と野球の記録**。オールスター戦335試合（NHL、NBA、MLB、プロボウル、CFL）の日、会場、得点、最優秀選手と、Retrosheetの試合記録から数えたノーヒットノーランと完全試合290件（"Don Larsen of the New York Yankees pitched a perfect game against the Brooklyn Dodgers, winning 2–0 in the World Series."）があります。永久欠番397件（NHLは当時のチーム名）も含め、`visualOf`はどのバナーや用具の絵を使えるかを返します。
 
