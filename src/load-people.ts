@@ -1,5 +1,7 @@
 import { fetchShard } from "./load-feed.ts";
 import type { LoadOptions } from "./load-feed.ts";
+import { validTagIds } from "./sports-tag-ids.ts";
+import type { SportsTag } from "./sports-tags.ts";
 
 /**
  * A person a reader can look up by name: `n` the name (a label, never identity), `q` the Wikidata id, `p` the archive's person id, `ids` the ids of the person's facts.
@@ -10,7 +12,7 @@ import type { LoadOptions } from "./load-feed.ts";
  * console.log(person.n);
  * ```
  */
-export interface NamedPerson { readonly n: string; readonly q: string | null; readonly p: number | null; readonly ids: readonly string[] }
+export interface NamedPerson { readonly n: string; readonly q: string | null; readonly p: number | null; readonly ids: readonly string[]; readonly tagIds?: readonly SportsTag[] }
 
 /**
  * A name folded for searching: accents and case gone, split into its words (letters and digits).
@@ -58,7 +60,7 @@ export async function loadPeopleNames(letter: string, options: LoadOptions): Pro
   if (!/^(?:[a-z]|_)$/.test(letter)) throw new RangeError("Expected one letter, a to z, or _");
   const value = await fetchShard(`facts/index/names/${letter}.json`, options) as { schemaVersion?: number; dataVersion?: string; people?: unknown } | null;
   if (!value || value.schemaVersion !== 1 || value.dataVersion !== options.dataVersion || !Array.isArray(value.people)) throw new TypeError("Invalid or incompatible names index");
-  return value.people.filter((row): row is NamedPerson => Boolean(row) && typeof (row as NamedPerson).n === "string" && Array.isArray((row as NamedPerson).ids));
+  return value.people.filter((row): row is NamedPerson => Boolean(row) && typeof (row as NamedPerson).n === "string" && Array.isArray((row as NamedPerson).ids) && validTagIds((row as NamedPerson).tagIds));
 }
 
 /**
@@ -123,7 +125,11 @@ export async function loadTeamPicker(options: LoadOptions): Promise<PickerTeam[]
  * console.log(typeof words);
  * ```
  */
-export type Vocabulary = Readonly<Record<"countries" | "sports" | "leagues" | "decades" | "awards" | "positions" | "honours" | "series" | "titles" | "birthcountries" | "hosts", Readonly<Record<string, number>>>> & { readonly awardNames: Readonly<Record<string, string>> };
+export type Vocabulary = Readonly<Record<"countries" | "sports" | "leagues" | "decades" | "awards" | "positions" | "honours" | "series" | "titles" | "birthcountries" | "hosts", Readonly<Record<string, number>>>> & {
+  readonly awardNames: Readonly<Record<string, string>>;
+  /** Counts by browse tag. Present on current shards. */
+  readonly tags?: Readonly<Partial<Record<SportsTag, number>>>;
+};
 
 /**
  * The vocabulary of the facts (`index/vocabulary.json`): one small file, for a menu of what can be asked.

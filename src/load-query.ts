@@ -2,6 +2,8 @@ import { monthDayOf } from "./dates.ts";
 import { indexIds, loadFactIndex, loadFactShard } from "./load-feed.ts";
 import type { FactShard, LoadOptions } from "./load-feed.ts";
 import type { OnThisDayRecord } from "./schema.ts";
+import { findTags, selectedTagIds } from "./sports-tags.ts";
+import type { SportsTag } from "./sports-tags.ts";
 
 /**
  * The best facts of one league or one sport on a calendar day, as full facts, most famous first (`picks/`): up to twenty-four. The pool was narrowed to the league or the
@@ -90,11 +92,15 @@ export interface FactQuery {
   readonly honour?: string;
   readonly series?: string;
   readonly tag?: string;
+  /** One or more browse tag IDs. A fact may match any of them. */
+  readonly kindTag?: SportsTag | readonly SportsTag[];
+  /** An ID, label, reading or search phrase from the browse vocabulary. */
+  readonly query?: string;
   readonly day?: string;
 }
 
 /**
- * Where each field of a query is indexed: the folder under `indexes/` and the file's name.
+ * Where each structured field other than the browse tag fields is indexed: the folder under `indexes/` and the file's name.
  * @param query - A query over the facts' tags.
  * @returns The index file each field of the query is read from; throws a `RangeError` for a value that cannot be a name.
  * @example
@@ -128,7 +134,7 @@ export function indexesFor(query: FactQuery): { readonly folder: string; readonl
 
 /**
  * The ids of the facts that match every field of a query: the facts' indexes (ids only) read and intersected, smallest first. One file request for each field.
- * A value no fact has reports the file's HTTP status (404) rather than an empty answer, so a mistyped country is not "no facts".
+ * Unknown browse phrases return no matches. Other fields retain their existing index HTTP errors for missing values.
  * @param query - A query: every field given must hold.
  * @param options - The public feed's base URL, its data version and the `fetch` to use.
  * @returns The ids that match every field, smallest index first.
@@ -142,8 +148,20 @@ export function indexesFor(query: FactQuery): { readonly folder: string; readonl
  */
 export async function queryFactIds(query: FactQuery, options: LoadOptions): Promise<string[]> {
   const wanted = indexesFor(query);
-  if (!wanted.length) throw new RangeError("A query needs at least one field");
-  const lists = await Promise.all(wanted.map(({ folder, name }) => indexIds(folder, name, options)));
+  const queryTags = query.query?.trim() ? findTags(query.query).map(({ id }) => id) : undefined;
+  const selected = selectedTagIds(query.kindTag);
+  const groups = [queryTags, selected].filter((group) => group !== undefined);
+  if (groups.some((group) => !group.length)) return [];
+  if (!wanted.length && !groups.length) {
+    if (query.query !== undefined || query.kindTag !== undefined) return [];
+    throw new RangeError("A query needs at least one field");
+  }
+  const kinds = new Map<SportsTag, Promise<readonly string[]>>();
+  for (const id of groups.flat()) kinds.set(id, kinds.get(id) ?? indexIds("kinds", id, options));
+  const lists = await Promise.all([
+    ...wanted.map(({ folder, name }) => indexIds(folder, name, options)),
+    ...groups.map(async (ids) => [...new Set((await Promise.all(ids.map((id) => kinds.get(id)!))).flat())].sort()),
+  ]);
   lists.sort((a, b) => a.length - b.length);
   const [first = [], ...rest] = lists;
   const others = rest.map((ids) => new Set(ids));

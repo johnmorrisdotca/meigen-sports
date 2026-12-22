@@ -1,3 +1,4 @@
+import { tagIdsOf } from "./sports-tag-ids.ts";
 import { renderCaption } from "./templates/render.ts";
 import type { Citation, EntityRef, MeigenRecord } from "./types.ts";
 
@@ -176,6 +177,12 @@ function mergeEntities(left: readonly EntityRef[], right: readonly EntityRef[]):
   return out;
 }
 
+function keepBrowseTags(result: MeigenRecord, ...inputs: MeigenRecord[]): MeigenRecord {
+  if (!inputs.some((record) => record.tagIds)) return result;
+  const all = [...tagIdsOf({ ...result, tagIds: undefined }), ...inputs.flatMap(tagIdsOf)];
+  return { ...result, tagIds: [...new Set(all)].sort() };
+}
+
 function absorb(keeper: MeigenRecord, extra: MeigenRecord): MeigenRecord {
   const extraTags: string[] = [];
   if (isFinalMatch(keeper) || isFinalMatch(extra)) extraTags.push("final", "championship");
@@ -195,14 +202,14 @@ function absorb(keeper: MeigenRecord, extra: MeigenRecord): MeigenRecord {
     const fromExtra = finalCaptionFromMatch(extra.text);
     text = fromKeeper ?? fromExtra ?? keeper.text;
   }
-  return {
+  return keepBrowseTags({
     ...keeper,
     types,
     tags,
     text,
     entities: mergeEntities(keeper.entities, extra.entities),
     additionalSources,
-  };
+  }, keeper, extra);
 }
 
 function prefer(a: MeigenRecord, b: MeigenRecord): [MeigenRecord, MeigenRecord] {
@@ -302,12 +309,12 @@ function absorbBoundaries(records: readonly MeigenRecord[]): { records: MeigenRe
 function withFinalWording(record: MeigenRecord): MeigenRecord {
   if (!isFinalMatch(record)) return record;
   const text = finalCaptionFromMatch(record.text) ?? record.text;
-  return {
+  return keepBrowseTags({
     ...record,
     text,
     types: uniq([...record.types, "championship-win"]),
     tags: uniq([...record.tags, "final", "championship"]),
-  };
+  }, record);
 }
 
 /**

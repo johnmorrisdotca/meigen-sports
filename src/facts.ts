@@ -1,6 +1,8 @@
 import { isDate, monthDayOf } from "./dates.ts";
 import type { FactFilters, OnThisDayRecord, TeamRef } from "./schema.ts";
 import { captionFromFact } from "./sentences.ts";
+import { tagIdsOf } from "./sports-tag-ids.ts";
+import { findTags, selectedTagIds } from "./sports-tags.ts";
 import { countriesOf, derivedTags, isNamespaced } from "./tags.ts";
 
 function sportSlug(value: string | null | undefined): string | null {
@@ -132,10 +134,17 @@ function matches(record: OnThisDayRecord, filters: FactFilters): boolean {
 export function factsFor(records: readonly OnThisDayRecord[], filters: FactFilters = {}): OnThisDayRecord[] {
   if (filters.date) monthDayOf(filters.date);
   if (filters.from != null && filters.to != null && filters.from > filters.to) return [];
+  const queryTags = filters.query?.trim() ? findTags(filters.query).map(({ id }) => id) : undefined;
+  const selected = selectedTagIds(filters.kindTag);
   const seen = new Set<string>();
   const out: OnThisDayRecord[] = [];
   for (const record of records) {
     if (!matches(record, filters) || seen.has(record.recordId)) continue;
+    if (queryTags || selected) {
+      const ids = tagIdsOf(record);
+      if (queryTags && !queryTags.some((id) => ids.includes(id))) continue;
+      if (selected && !selected.some((id) => ids.includes(id))) continue;
+    }
     seen.add(record.recordId);
     out.push(record);
   }

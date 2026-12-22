@@ -74,6 +74,7 @@ def lay_out(facts: list[dict], meta: dict) -> int:
     # The one order the layout reads the facts in (where a club or a person is described by several, the first or the last decides): the archive's
     # own facts, then the priority list's, then the dump's, each by day.
     facts = sorted(facts, key=layout_order)
+    by_kind: dict[str, list[str]] = {tag_id: [] for tag_id in convert_index.stamp_sports_tags(facts)}
     if convert_shared.OUT.exists():
         for old in convert_shared.OUT.rglob("*.json"):
             old.unlink()
@@ -95,6 +96,8 @@ def lay_out(facts: list[dict], meta: dict) -> int:
             by_league[row["league"]].append(row)
         for tag in convert_finish.tag_set(row):
             by_cat[tag].append(row)
+        for tag_id in row["tagIds"]:
+            by_kind[tag_id].append(row["recordId"])
         for side in (row.get("home"), row.get("away")):
             if not side:
                 continue
@@ -239,6 +242,8 @@ def lay_out(facts: list[dict], meta: dict) -> int:
     for cat, rows in by_cat.items():
         convert_index.write_index(f"indexes/tags/{cat}.json", [r["recordId"] for r in uniq_of(rows)], files)
         convert_index.write_shard(f"feeds/tags/{cat}.json", feed_of(f"tag:{cat}"), files)
+    for tag_id, ids in by_kind.items():
+        convert_index.write_index(f"indexes/kinds/{tag_id}.json", ids, files)
     for namespace, folder in convert_shared.TAG_INDEXES:
         for value, rows in by_namespace[namespace].items():
             convert_index.write_index(f"indexes/{folder}/{value}.json", [r["recordId"] for r in uniq_of(rows)], files)
@@ -267,11 +272,14 @@ def lay_out(facts: list[dict], meta: dict) -> int:
         key = person.get("qid") or (f"p{person['personId']}" if person.get("personId") else None)
         if not key or not person.get("name"):
             continue
-        entry = people_by_key.setdefault(key, {"n": person["name"], "q": person.get("qid"), "p": person.get("personId"), "ids": []})
+        entry = people_by_key.setdefault(key, {"n": person["name"], "q": person.get("qid"), "p": person.get("personId"), "ids": [], "tagIds": {"biography", "history"}})
         entry["ids"].append(row["recordId"])
+        if "induction" in row["tagIds"]:
+            entry["tagIds"].add("induction")
     by_letter: dict[str, list[dict]] = defaultdict(list)
     for entry in people_by_key.values():
         entry["ids"] = sorted(set(entry["ids"]))
+        entry["tagIds"] = sorted(entry["tagIds"])
         # In the file of the first letter of his first name and of his last (a reader types either): `nameLetters` in src/load-people.ts says the same.
         for letter in convert_index.name_letters(entry["n"]):
             by_letter[letter].append(entry)
@@ -307,6 +315,7 @@ def lay_out(facts: list[dict], meta: dict) -> int:
     vocabulary["trophies"] = {"generic": convert_shared.TROPHIES["generic"], "awards": {s: convert_shared.TROPHIES["awards"].get(s, convert_shared.TROPHIES["generic"]) for s in sorted(vocabulary["awards"])},
                               "titles": {s: convert_shared.TROPHIES["titles"].get(s, convert_shared.TROPHIES["generic"]) for s in sorted(vocabulary["titles"])}}
     vocabulary["awardNames"] = {slug: convert_shared.AWARD_NAMES[slug] for slug in sorted(vocabulary["awards"]) if slug in convert_shared.AWARD_NAMES}
+    vocabulary["tags"] = {tag_id: files[f"indexes/kinds/{tag_id}.json"]["records"] for tag_id in by_kind}
     vocabulary_body = json.dumps(vocabulary, ensure_ascii=False, separators=(",", ":")) + "\n"
     (convert_shared.OUT / "index/vocabulary.json").write_text(vocabulary_body, encoding="utf-8")
     files["index/vocabulary.json"] = {"sha256": hashlib.sha256(vocabulary_body.encode()).hexdigest(), "bytes": len(vocabulary_body.encode()), "records": len(vocabulary) - 4}

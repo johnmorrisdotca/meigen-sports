@@ -4,6 +4,11 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-22
+
+- Search quotations and sports history by kind in English, Japanese and French, with tag IDs and counts in the feeds.
+- The README is in English and Japanese in one file, with its pictures and examples on their own pages, and there are 40 keywords.
+
 ## [1.1.1] - 2026-12-22
 
 - Calendar icons come from koyomi-calendars `^0.4.1` (previously `^0.1.0`): leap days in years 1 to 99 show the right weekday, and a weekend page names its two days in the page's own language.

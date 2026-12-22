@@ -71,7 +71,7 @@ test("the words are the item's: its name, its place and its winner, each only wh
 test("no event is of para sport, and nothing about a person's sex, ethnicity, religion, politics, family or health is in an event", () => {
   const keys = new Set<string>();
   for (const r of events) for (const k of Object.keys(r)) keys.add(k);
-  assert.deepEqual([...keys].filter((k) => !/^(?:recordId|category|tags|basis|eventDate|datePrecision|sport|competition|league|source|sitelinks|eventLabel|eventPlace|winnerName|wikidata|wikipedia|hostCountries|text|textJa)$/.test(k)), [], "only the fields of the schema");
+  assert.deepEqual([...keys].filter((k) => !/^(?:recordId|category|tags|basis|eventDate|datePrecision|sport|competition|league|source|sitelinks|eventLabel|eventPlace|winnerName|wikidata|wikipedia|hostCountries|text|textJa|tagIds)$/.test(k)), [], "only the fields of the schema");
   for (const r of events) {
     assert.doesNotMatch(`${r.eventLabel} ${r.sport}`, /\b(?:para\w*|paralympic\w*|wheelchair|deaf\w*|blind|sitting|goalball|boccia)\b/i, r.recordId);
     assert.doesNotMatch(r.sport ?? "", /(?:^|-)(?:women|men|female|male|girls|boys|para)(?:-|$)/, r.recordId);
