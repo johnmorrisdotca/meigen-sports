@@ -118,7 +118,7 @@ test("full search uses the kind index for labels, Japanese script, kana and Fren
   const hall = await queryFacts({ query: "Hall of Fame inductees" }, feed(), 1);
   assert.ok(hall[0]?.hallOfFameYear);
   const people = await findPeopleByName("Wayne Gretzky", feed());
-  assert.ok(people.find(({ q }) => q === "Q5604")?.tagIds?.includes("induction"));
+  assert.ok(people.find(({ q }) => q === "Q209518")?.tagIds?.includes("induction"));
 });
 
 test("structured filters combine with any-of browse IDs, and unknown phrases make no requests", async () => {
