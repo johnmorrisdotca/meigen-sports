@@ -262,7 +262,7 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
     const set = (menu: HTMLSelectElement, key: string): void => { const v = a.get(key); if (v && [...menu.options].some((o) => o.value === v)) menu.value = v; };
     set(sport, "sport"); set(league, "league"); set(tag, "tag"); set(country, "country"); set(decade, "decade"); set(award, "award"); set(honour, "honour");
     from.value = a.get("from") ?? ""; to.value = a.get("to") ?? ""; onlyDay.checked = a.get("day") === "1";
-    kindQuery.value = a.get("kindQuery") ?? "";
+    kindQuery.value = a.get("kindQuery") ?? kindQuery.value;
     const teamId = Number(a.get("team"));
     team = Number.isInteger(teamId) && teamId > 0 ? teams.find((t) => t.franchiseId === teamId) ?? null : null;
     teamInput.value = team?.name ?? "";

@@ -120,7 +120,7 @@ test("a country, a decade and a day filter the favourites, and every choice is i
 
 test("favourites search accepts a Japanese kind phrase and restores it from the address", async ({ page }) => {
   await page.goto("/?lang=en");
-  const search = page.getByRole("searchbox", { name: "Search by kind" });
+  const search = page.getByRole("combobox", { name: "Search by kind" });
   await search.fill("引退");
   await page.locator("#fav-find").click();
   await expect(page).toHaveURL(/kindQuery=/);
