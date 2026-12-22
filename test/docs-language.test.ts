@@ -10,8 +10,8 @@ import { describe, it } from "vitest";
 type Allowed = { file: string; reason: string; both?: boolean; quoted?: string[]; between?: [string, string] };
 
 const ALLOWED: Allowed[] = [
- { file: "README.md", between: ["<!-- family:start", "<!-- family:end -->"], reason: "The shared family block preserves each sibling's proper name." },
- { file: "README.md", quoted: ["<sub>名言</sub>", "名言", "めいげん"], reason: "The package's own Japanese name and reading are the subject." },
+ { file: "README.md", both: true, reason: "The README is the one page in both languages: each English paragraph is followed by its Japanese." },
+ { file: "docs/showcase.ja.md", quoted: ["Don Larsen of the New York Yankees pitched a perfect game against the Brooklyn Dodgers, winning 2–0 in the World Series.", "his 3rd game of five or more goals", "On November 22, 1986, Wayne Gretzky of the Edmonton Oilers scored his 500th NHL goal into an empty net against the Canucks, in his 575th game."], reason: "Example sentences the package itself writes, shown as it writes them." },
  { file: "docs/translations.md", both: true, reason: "This document is the paired translation/back-translation review table." },
  { file: "docs/calendar-icons.md", both: true, reason: "The theme name table shows each Japanese label beside its English one." },
  { file: "docs/display-layouts.md", both: true, reason: "The layout name table shows each Japanese label beside its English one." },

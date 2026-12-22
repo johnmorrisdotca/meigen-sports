@@ -5,6 +5,9 @@
 <p align="center"><strong>Source-verified sports quotations and dated events in sports history.</strong><br>
 A typed data package with one small runtime dependency, koyomi-calendars, for the calendar icons. Read the included data offline, filter it by date, sport or source, or load versioned static JSON feeds. MIT code; source data keeps its own rights.</p>
 
+<p align="center"><strong>出典を確認した、スポーツの名言と日付入りの歴史の出来事。</strong><br>
+型の付いたデータのパッケージです。小さな実行時の依存は、カレンダーを描くkoyomi-calendarsの1つだけです。同梱のデータをオフラインで読み、日付、競技、出典で絞り込むことも、版の付いた静的JSONフィードを読み込むこともできます。コードはMITで、元データの権利はそれぞれに残ります。</p>
+
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/meigen-sports/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/meigen-sports/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/meigen-sports"><img alt="npm" src="https://img.shields.io/npm/v/@johnmorrisdotca/meigen-sports?color=2f5d4a"></a>
@@ -21,144 +24,23 @@ A typed data package with one small runtime dependency, koyomi-calendars, for th
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/hero-icons-dark.webp">
 <img alt="A today card for October 20 with a red pinned calendar page and the sentence for Mickey Mantle's birthday, over all eighteen calendar-page themes in a grid: pins, loops, long shadow, heavy, cartoon, flip, stack, line, curl, soft, desk, thin, frame, badge, sun disc, wall roll, plain and squircle." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/hero-icons-light.webp" width="760">
 </picture>
-<br><em>A today card, and the eighteen calendar pages, all drawn by <code>calendarIcon</code>: the same fact on October 20.</em>
+<br><em>A today card, and the eighteen calendar pages, all drawn by <code>calendarIcon</code>: the same fact on October 20.</em><br><em>今日のカードと18種類のカレンダー。どれも<code>calendarIcon</code>で描いた、10月20日の同じ出来事です。</em>
 </p>
 
-## The best of it
-
-The pictures of calendar pages, layouts, cards, banners and sports are drawn by the package's own functions (`pnpm images:showcase` draws them again), each in light and dark.
-
-- **Eighteen calendar pages** (`calendarIcon`): pins, loops, long shadow, heavy, cartoon, flip, stack, line, curl, soft, desk, thin, frame, badge, squircle, and the three tear-off pages sun disc, wall roll and plain (with a weekend page of a Saturday and a Sunday on one page, `calendarWeekend`, and a moon phase, `calendarMoon`), each in light and dark, in English and Japanese, from 16 to 1024 pixels wide. [Every theme at every size and date](./docs/calendar-gallery.md) · [Gallery in Japanese](./docs/calendar-gallery.ja.md) · [how each is drawn](./docs/calendar-icons.md).
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/themes-dark.webp">
-<img alt="All eighteen calendar pages in rows of six, each named under its picture: pins, loops, long shadow, heavy, cartoon, flip, stack, line, curl, soft, desk, thin, frame, badge, sun disc, wall roll, plain and squircle, for March 20, 2026." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/themes-light.webp" width="760">
-</picture>
-<br><em>Eighteen themes, one call each.</em>
-</p>
-
-```js
-import { CALENDAR_THEMES, calendarIcon } from "@johnmorrisdotca/meigen-sports";
-
-const row = CALENDAR_THEMES.map((theme) => calendarIcon({ theme, month: 3, day: 20, year: 2026, scheme: "dark", size: 96 }));
-console.log(row.length); // 18
-console.log(CALENDAR_THEMES.join(" ")); // pins loops shadow heavy cartoon flip stack line curl soft desk thin frame badge sun roll plain squircle
-```
-
-- **Tear-off pages and weekend pages**: `sun`, `roll` and `plain` look like a day-by-day tear-off calendar, with the weekday, month and holiday in side columns (the holiday names are yours: `holidays`), a slot in the sun for any mark (`mark`), a moon phase on `plain`, and a Saturday and the Sunday after it on one page for `sun` and `roll` (`weekend: "split"`, `calendarWeekend`, `calendarMoon`). [How they work](./docs/calendar-icons.md#tear-off-pages-sun-roll-and-plain).
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/tearoff-dark.webp">
-<img alt="Three tear-off pages, a sun disc for 1 January 2027 in Japanese, a wall roll for 24 February 2027 and a plain pad on a kraft stand, and under them the weekend pages of the sun disc and the wall roll." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/tearoff-light.webp" width="760">
-</picture>
-<br><em>Three tear-off pages, and the weekend page of two of them.</em>
-</p>
-
-```js
-import { calendarIcon, calendarWeekend } from "@johnmorrisdotca/meigen-sports";
-
-const weekend = calendarWeekend(2026, 10, 31); // a Saturday: the Sunday is the next month
-console.log(weekend?.sunday.month, weekend?.sunday.day); // 11 1
-console.log(calendarIcon({ theme: "roll", month: 10, day: 31, year: 2026, weekend: "split" }).includes("Sunday Nov 1 2026")); // true
-```
-
-- **Four ways to lay out a day** (`displayMarkup`): a calendar card, a year list of events, births and deaths, a compact list, and one featured fact. The helpers return HTML; the optional `styles.css` colours it from the page ([layouts](./docs/display-layouts.md)).
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/layouts-dark.webp">
-<img alt="Four layouts of November 20 facts in two columns: a calendar card with a pinned page and three facts, a compact list of four years, a year list with Events, Births and Deaths tabs, and one large featured fact." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/layouts-light.webp" width="760">
-</picture>
-<br><em>The four layouts over the same day.</em>
-</p>
-
-```js
-import { DISPLAY_LAYOUTS, displayMarkup } from "@johnmorrisdotca/meigen-sports";
-
-const items = [{ text: "The 2011 MLS Cup went to LA Galaxy, who beat Houston Dynamo 1–0.", year: "2011" }];
-console.log(DISPLAY_LAYOUTS.join(" ")); // calendar years compact featured
-console.log(displayMarkup({ layout: "featured", items }).includes("2011 MLS Cup")); // true
-```
-
-- **Today cards**: the day's facts, worded for the day they are read on, beside a calendar page in any theme and either language. `today` picks the day in the reader's time zone; the library never reads the clock.
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/today-dark.webp">
-<img alt="Three today cards: October 20 with a pins page and Mickey Mantle's birthday, November 20 with a desk page and the 2022 Grey Cup, and July 4 with a line page and the 1954 World Cup in Japanese." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/today-light.webp" width="760">
-</picture>
-<br><em>Three days, three themes, one in Japanese.</em>
-</p>
-
-```js
-import { calendarDayInZone, calendarIcon, displayMarkup, renderRun, today } from "@johnmorrisdotca/meigen-sports";
-import offline from "@johnmorrisdotca/meigen-sports/offline";
-
-const now = "2026-10-20T15:00:00Z";
-const [month, day] = calendarDayInZone("America/Toronto", now).split("-").map(Number);
-const facts = renderRun(today(offline, "America/Toronto", now).slice(0, 3), { seed: "card", locale: "en", asOf: "2026-10-20" });
-const card = displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month, day, year: 2026 }), items: facts.map((fact) => ({ text: fact.text })) });
-console.log(month, day); // 10 20
-console.log(facts.length, card.includes("meigen-cal")); // 3 true
-```
-
-- **Banners**: an icon beside one featured fact, as wide as the page. Two lines of your own CSS, no new API ([how](./docs/display-layouts.md#banners)).
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/banners-dark.webp">
-<img alt="Three wide banners, each a calendar page beside one large fact with its year: a long-shadow page for Katie Ledecky's birthday, a heavy page for the 1954 World Cup final and a soft page for Rickey Henderson's birthday." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/banners-light.webp" width="760">
-</picture>
-<br><em>A banner is an icon and the featured layout.</em>
-</p>
-
-- **Facts by sport**: every sport has its own feed (`loadFactShard("feeds/sports/<sport>.json")`, 253 sports), one small file each, so a site fetches only the sports it shows. Cards of six of them, each drawn on the page of its own day:
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/sports-dark.webp">
-<img alt="Six cards, each the best short fact of a sport on the calendar page of its own day: hockey with loops, baseball with cartoon, basketball with flip, soccer with frame, football with curl and tennis with badge." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/sports-light.webp" width="760">
-</picture>
-<br><em>Hockey, baseball, basketball, soccer, football and tennis.</em>
-</p>
+## The best of it / 見どころ
 
 - **Today in sports history**: 126,810 facts on all 366 calendar days, each with a sport, its people and teams, and its source. Among them are **44,570 births and deaths of sports people** in 146 sports, from the Wikidata dump (CC0), each with its Q id: a day's people are of every sport, not only the five leagues ([coverage of people](./docs/coverage-people.md)); and **28,205 events and competition editions** (the Olympic Games, World Cups, Grand Prix, Giro, Wimbledon and the rest: began, ended or took place on the day, with the place and the winner where Wikidata states them) ([coverage of events](./docs/coverage-events.md)); and **961 facts of para sports** (wheelchair basketball, tennis, curling and rugby, goalball, boccia, sitting volleyball, para athletics and swimming and the Paralympic Games: famous people and the editions and team results, with the sport's name only and never a class or a health word) ([para sports](./docs/para-sports.md)).
+  **今日のスポーツの歴史**。366日すべてに126,810件の出来事があり、どれにも競技、人物とチーム、出典があります。そのうち**スポーツ選手の生没44,570件**は146競技で、Wikidataのダンプ（CC0）から、それぞれのQ番号と一緒に取っています。その日の人物は5つのリーグに限らず、すべての競技が対象です（[人物の収録範囲](./docs/coverage-people.md)、英語）。**出来事と大会の開催は28,205件**です（五輪、ワールドカップ、グランプリ、ジロ、ウィンブルドンなど。その日に始まった、終わった、開かれたもので、Wikidataにあれば場所と優勝者も入ります。[出来事の収録範囲](./docs/coverage-events.md)、英語）。**パラスポーツの出来事は961件**です（車いすのバスケットボール、テニス、カーリング、ラグビー、ゴールボール、ボッチャ、シッティングバレーボール、パラ陸上、パラ水泳、パラリンピック。有名な人物と、大会や団体の結果で、競技名だけを載せ、クラスや健康に関する言葉は載せません。[パラスポーツ](./docs/para-sports.ja.md)）。
 
-- **Birthdays, deaths and finals as sentences**, with the club and honours, the score and venue, the title and the season's record; neighbours in a list never share a template (`renderRun`). A fact read on a day that is not its own says its full date ("On July 4, 1945, …", "born on July 7, 1960"); "today" and "on this day" are for its own day only, and a missing value is never printed as "(none)".
+The calendar pages, layouts, cards, banners, tags and moving pictures are in [The best of it](docs/showcase.md), and short code for each step in [Examples](docs/examples.md).
 
-- **A fame list of 2,000 people**, ranked 1 to 2000 by world fame (Wikipedia language editions first, then Olympic medals, world titles and halls of fame): `fameRank` on the birth and the death of each, `significance` reads it, and `catalogue.json` publishes the list under `fame` ([how the score is made](docs/fame.md)).
+カレンダー、並べ方、カード、バナー、タグ、動く画像は[見どころ](docs/showcase.ja.md)に、手順ごとの短いコードは[例](docs/examples.ja.md)にあります。
 
-- **Picks by fame, by chance or both**: `pickFacts(facts, { date, filters, n, mode, fixed, seed })` takes the most famous facts (`ranked`), a seeded draw (`random`) or the most famous few and a draw after them (`mixed`); the pool is filtered first and ranked after, so a CFL legend leads the CFL's own pick. The same seed gives the same facts ([picking facts](./docs/guides/picking-facts.md)).
-
-- **An offline set in the package**: 2,369 facts, three to eight for every day, so `today()` works with no network ([offline](#what-is-bundled-and-what-loads-from-pages)).
-
-- **The Japanese calendar on a page**: `japaneseHoliday` and `japaneseHolidaysOf` (the public holidays, `JAPANESE_HOLIDAY_YEARS` 2000 to 2099, by the Act on National Holidays), `oldCalendarDate` (the old lunisolar calendar, `OLD_CALENDAR_YEARS` 1900 to 2100, from the new moon and the principal terms in Japan Standard Time) and `rokuyoOf` and `ROKUYO` (the six-day cycle) are computed from the date, never looked up, and a date they cannot settle is `null`; `calendarIcon({ japanese: true })` draws them in the side columns of `sun` and `roll` ([how, and when a cell stays empty](./docs/japanese-calendar.md)).
-- **All-Star Games and baseball feats**: 335 All-Star Games (the NHL, NBA and MLB games, the Pro Bowl, the CFL game) with day, venue, score and most valuable players, and 290 no-hitters and perfect games counted from Retrosheet's game logs ("Don Larsen of the New York Yankees pitched a perfect game against the Brooklyn Dodgers, winning 2–0 in the World Series."); with 397 retired numbers (the NHL's named by the club of the day), `visualOf` says which banner and gear a fact may be drawn with.
-- **Player feats**: 130 facts of five or more goals in an NHL game (64), the 500th NHL goal of each of the 50 players who scored one, and NBA games of 70 or more points (16), from English Wikipedia's complete lists, so "his 3rd game of five or more goals" is a count and never a guess ("On November 22, 1986, Wayne Gretzky of the Edmonton Oilers scored his 500th NHL goal into an empty net against the Canucks, in his 575th game.").
-- **Tags for everything a fact is about, and a flag where it is unambiguous**: every fact carries `sport:handball`, `country:RO`, `decade:1990s`, `award:hart-memorial-trophy`, `honour:champion` and more in its `tags`, each built from a field the fact holds and never guessed ([the vocabulary and its counts](./docs/tags.md)). A person has the countries Wikidata gives (`countries`, ISO 3166), a `flag` code only when he represents one country, a `birthCountry`, and the titles of his Wikipedia articles (`wikipediaUrl` builds the address in the reader's language, English next, then Wikidata); a game of two teams of one country has its flag too (`flagOf`). `queryFacts({ country: "RO", day: "03-04" })` is the Romanian facts of a calendar day, from static indexes of ids; `findPeopleByName` finds a person by first or last name in one small file. No tag says sex, gender, ethnicity, religion, politics, family or health. The demo can draw a flag and the very trophy beside a fact (`trophy` names the emblem; [which awards have a likeness](./docs/tags.md#trophies)): `?flags=1&trophies=1`; the same switch hangs a retired number or a championship as a banner. `visualOf(fact)` says which banner (`retired` with its number, `title` with its year) and which dougu-sports `gear` (`GEAR_BY_SPORT`) goes with a fact, and draws nothing; a person's `jerseyNumber` is the tag `number:99`.
-- **A date Wikidata itself disagrees about is marked, not hidden**: where Wikidata holds two or more equal-rank values for a birth or a death and names no preferred one, the fact keeps the date it had, says `dateDisputed: true`, lists the other days (`dateAlternatives`, and `birthDateAlternatives` / `deathDateAlternatives` for a date it only carries), carries the tag `date:disputed` and a short `dateNote`; 716 facts of 524 people. A sentence never says "today" unless every alternative falls on that month and day, and the demo shows a small "date disputed" marker with the other days in its tooltip. The list is [`data-sources/disputed-dates.json`](./data-sources/disputed-dates.json), made by `pipeline/audit_dates.py`.
-- **Feeds by team, player, sport and tag**, and **the people and the events of each day across sports**: one small static file each, loaded with `loadFactShard` (`loadFactPeopleDay` for a day's people: up to forty births and deaths, at most three of one sport; `loadFactEventsDay` for its events, the same), so a site fetches only what it shows.
-
-<p align="center">
-<img alt="The Meigen Sports demo on a desk: a date, a sport, a quotation and on-this-day facts." src="docs/images/hero-desktop.png" width="720">
-</p>
-
-<table align="center">
-<tr>
-<td align="center" valign="top">
-<img alt="The demo on a phone, in English." src="docs/images/hero-phone.png" width="190"><br><em>On a phone</em>
-</td>
-<td align="center" valign="top">
-<img alt="The demo on a phone, in Japanese." src="docs/images/hero-phone-ja.png" width="190"><br><em>In Japanese</em>
-</td>
-</tr>
-</table>
-
-## In 30 seconds
+## In 30 seconds / 30秒で使う
 
 Install the package and read the versioned data bundled with it:
+
+パッケージをインストールして、同梱の版の付いたデータを読みます。
 
 ```sh
 npm install @johnmorrisdotca/meigen-sports
@@ -173,89 +55,54 @@ historyOnDate(history, "2022-11-20", { sports: ["soccer"] }).length; // 1
 quoteForDate(quotes, "2026-10-14")?.speaker; // "James Dwight"
 ```
 
-## What is bundled and what loads from Pages
+## What is bundled and what loads from Pages / 同梱のデータと Pages から読むデータ
 
 One build ships both places. The package and the GitHub Pages site are made from the same facts, and `node scripts/check-build.ts` fails a release when they are not the same build (it compares the package version, the data folder and a SHA-256 of the facts manifest).
 
-| | In the npm package, works offline | On GitHub Pages, needs a network |
+1回のビルドで両方を出します。パッケージとGitHub Pagesのサイトは同じ出来事から作り、`node scripts/check-build.ts`は同じビルドでないリリースを失敗にします（パッケージの版、データのフォルダー、出来事の一覧のSHA-256を比べます）。
+
+| | In the npm package, works offline<br>npmパッケージ内（オフラインで動く） | On GitHub Pages, needs a network<br>GitHub Pages上（ネットワークが必要） |
 | --- | --- | --- |
-| On-this-day facts | **2,369 facts**: the best three to eight for each of the 366 calendar days, chosen by significance and fame and varied by kind, sport, person and club (`@johnmorrisdotca/meigen-sports/offline`) | **126,810 facts** on all 366 days, in static JSON under `data/v1/0.1.0/facts/` (days, the people and the events of each day across sports, teams, players, leagues, sports, tags, 100 `store/` files that together hold every fact), read through the `load*` functions |
-| Quotations | 30 (22 Gutenberg excerpts, 8 Wikiquote sports lines tagged `famous-quotes`) | the same 30 in `quotes.json` |
-| History starter | 1,052 dated rows on 142 days (`@johnmorrisdotca/meigen-sports/history`; World Cup matches and Wikidata events), kept for compatibility | `all.json`, `days/`, `sports/`, `entities/` |
+| On-this-day facts<br>今日の出来事 | **2,369 facts**: the best three to eight for each of the 366 calendar days, chosen by significance and fame and varied by kind, sport, person and club (`@johnmorrisdotca/meigen-sports/offline`)<br>366日それぞれに、重要度と知名度で選び、種類、競技、人、クラブを散らした3件から8件 | **126,810 facts** on all 366 days, in static JSON under `data/v1/0.1.0/facts/` (days, the people and the events of each day across sports, teams, players, leagues, sports, tags, 100 `store/` files that together hold every fact), read through the `load*` functions<br>366日すべて。`data/v1/0.1.0/facts/`の静的JSON（日、競技をまたいだ日ごとの人物と出来事、チーム、選手、リーグ、競技、タグ、全件を合わせて持つ100個の`store/`ファイル）を`load*`関数で読みます |
+| Quotations<br>名言 | 30 (22 Gutenberg excerpts, 8 Wikiquote sports lines tagged `famous-quotes`)<br>30件（Gutenbergの抜粋22件、`famous-quotes`タグのWikiquoteのスポーツの言葉8件） | the same 30 in `quotes.json`<br>同じ30件が`quotes.json`にあります |
+| History starter<br>歴史の初期セット | 1,052 dated rows on 142 days (`@johnmorrisdotca/meigen-sports/history`; World Cup matches and Wikidata events), kept for compatibility<br>142日分の日付入り1,052行（ワールドカップの試合とWikidataの出来事）。互換性のために残しています | `all.json`, `days/`, `sports/`, `entities/` |
 
 `today(offline, timeZone, nowIso)` always answers from the package. The packed package is about 1 MB. GitHub Pages serves the full facts in static shards, about 270 MB in total. The demo uses the bundled data when the feeds are unreachable and shows that it did. `data/v1/latest.json` names the current build (`package`, `build`, `offlineRecords`, `factRecords`) and its manifests so a site can verify that the feeds match its installed package.
 
+`today(offline, timeZone, nowIso)`はいつもパッケージのデータで答えます。パックしたパッケージは約1 MBです。GitHub Pagesは全件を静的な分割ファイルで配り、合計は約270 MBです。デモはフィードに届かないとき同梱データを使い、そのことを表示します。`data/v1/latest.json`は現在のビルド（`package`、`build`、`offlineRecords`、`factRecords`）と一覧ファイルを示すので、サイトはインストールしたパッケージと合うかを確かめられます。
+
 This is a sourced collection with coverage gaps, not a complete daily almanac: [docs/golden-facts.md](./docs/golden-facts.md) lists the famous facts the data must hold, and those it is known not to hold yet. Quotes have unknown utterance dates and are never assigned invented anniversaries.
 
-## Who it is for
+これは出典のある収集で、抜けがあります。毎日がそろった暦ではありません。[docs/golden-facts.md](./docs/golden-facts.md)（英語）に、データに必要な有名な出来事と、まだないと分かっているものを載せています。名言は発言日が分からないため、記念日を作って付けることはしません。
+
+## Who it is for / 対象
 
 Use Meigen Sports in a site, app or research tool that needs cited historical sports text and dated sports events, with predictable selectors and no runtime database dependency. The API exposes original source links, rights information, stable entity IDs and date roles alongside each record.
 
-## Features
+出典のあるスポーツの歴史の文章と日付入りの出来事を、結果の決まった選び方で使い、実行時のデータベースを必要としないサイト、アプリ、調査ツール向けです。APIは各記録と一緒に、元の出典へのリンク、権利の情報、変わらないIDと日付の役割を返します。
+
+## Features / 機能
 
 - Source-verified quotations from three historical books and English Wikiquote sports pages, and dated sporting facts from Wikidata and openfootball.
+  3冊の歴史的な本と英語版Wikiquoteのスポーツのページから出典を確認した名言と、Wikidataとopenfootballの日付入りのスポーツの出来事。
 - Deterministic quotation selection and explicit-date history filters; the library does not read the clock or choose randomly.
+  結果の決まった名言の選択と、日付を指定する歴史の絞り込み。ライブラリは時計を読まず、ランダムにも選びません。
 - Sport, entity, source, kind, type, language and text filters.
+  競技、対象、出典、種類、型、言語、文字での絞り込み。
 - Versioned static JSON shards for calendar days, sports and stable entities, validated by an explicit loader.
+  日、競技、対象ごとの版の付いた静的JSON。読み込む関数が内容を確かめます。
 - Source rights and provenance travel with each row. The package's MIT code licence does not relicense its data. Source lifecycle and usage notes ship in `data-sources/sources.json` and `data-sources/README.md`.
+  出典の権利と来歴は各行と一緒に渡ります。パッケージのMITのコードのライセンスは、データのライセンスを変えません。元データの扱いと利用の注意は`data-sources/sources.json`と`data-sources/README.md`に入っています。
 - Initial coverage includes all 964 matches from 22 FIFA World Cup editions (1930–2022), plus 88 published Wikidata event facts (10 World Cup start/end rows merged into the same-day match). The included sample does not contain collected player milestones or world records.
+  最初の収録は、ワールドカップ22大会（1930年から2022年）の全964試合と、公開済みのWikidataの出来事88件（うちワールドカップの開始・終了の10行は同じ日の試合にまとめています）です。同梱の例には、選手の節目や世界記録は集めていません。
 - Eighteen original calendar-page drawings (`calendarIcon`, `CALENDAR_THEMES`, `CALENDAR_THEME_ALIASES`, `calendarWeekend`, `calendarMoon`): pins, loops, shadow, heavy, cartoon, flip, stack, line, curl, soft, desk, thin, frame, badge, sun, roll, plain and squircle; the ten names of 0.12 still work. Each names the date in the way its look does, in light or dark. Optional CSS lives at `@johnmorrisdotca/meigen-sports/styles.css`. See [docs/calendar-icons.md](./docs/calendar-icons.md).
+  独自に描いた18種類のカレンダー（`calendarIcon`、`CALENDAR_THEMES`、`CALENDAR_THEME_ALIASES`、`calendarWeekend`、`calendarMoon`）。pins、loops、shadow、heavy、cartoon、flip、stack、line、curl、soft、desk、thin、frame、badge、sun、roll、plain、squircleで、0.12の10個の名前も使えます。それぞれの見た目で日付を書き、明るい表示と暗い表示があります。任意のCSSは`@johnmorrisdotca/meigen-sports/styles.css`です。[docs/calendar-icons.md](./docs/calendar-icons.md)（英語）をご覧ください。
 
-## Moving pictures
-
-Slow on purpose (half speed), and in a row only the centre one moves.
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/centre-days-dark.webp">
-<img alt="A row of seven calendar pages for March 20, where only the centre flip page changes, day by day from February 26 to March 3." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/centre-days-light.webp" width="760">
-</picture>
-<br><em>The centre page turns from day to day; the others stay.</em>
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/centre-themes-dark.webp">
-<img alt="A row of seven calendar pages for March 20, where only the centre page changes, through all eighteen themes in turn." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/centre-themes-light.webp" width="760">
-</picture>
-<br><em>The centre page changes theme; the others stay.</em>
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/hero-today-dark.webp">
-<img alt="A calendar card turning from one day of the year to the next, each day with a fact from sports history: a 1967 football final, birthdays of Julius Erving and Katie Ledecky, the 1954 World Cup, Mickey Mantle's birthday, a Grey Cup." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/hero-today-light.webp" width="760">
-</picture>
-<br><em>Today in sports history, a day at a time: 126,810 facts on all 366 days, each with its source.</em>
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/sentences-dark.webp">
-<img alt="Four fact cards one after another, each a sentence with its tag and source: Mickey Mantle's birthday, the 2022 Grey Cup with its score, venue and title count, the 1967 AFL Championship, and Mike Bossy's death." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/sentences-light.webp" width="720">
-</picture>
-<br><em>Four of the sentences the facts are worded into.</em>
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/offline-dark.webp">
-<img alt="A year as twelve rows of days filling in month by month, each day shaded by how many bundled facts it holds, with a count rising to 2,369 facts." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/offline-light.webp" width="720">
-</picture>
-<br><em>The bundled offline set, a month at a time.</em>
-</p>
-
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/feeds-dark.webp">
-<img alt="The four kinds of feed in turn, each with the call that loads it, its fact count and size, and sentences from it: a team, a player, a sport and a tag." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/feeds-light.webp" width="720">
-</picture>
-<br><em>One request for each: a team, a player, a sport, a tag.</em>
-</p>
-
-## What is inside
+## What is inside / 収録内容
 
 Every number about the data is counted by the build from the facts themselves and written to [`catalogue.json`](https://johnmorrisdotca.github.io/meigen-sports/data/v1/0.1.0/catalogue.json) (in the package as `@johnmorrisdotca/meigen-sports/catalogue.json`, typed as `Catalogue`): the facts by kind, sport, league, decade, year and calendar day, the people (deceased, or "not known to be deceased", never "living"), the sources with their licences, the extracts the facts were made from with their checksums, the bundled offline set, and the **gaps**: the days, sports, leagues and decades that are thin, and what is partial or waiting. [The catalogue page](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) lets you switch between each chart and its table in English and Japanese.
+
+データに関する数はすべて、ビルドが出来事そのものから数えて[`catalogue.json`](https://johnmorrisdotca.github.io/meigen-sports/data/v1/0.1.0/catalogue.json)に書きます（パッケージでは`@johnmorrisdotca/meigen-sports/catalogue.json`、型は`Catalogue`）。種類、競技、リーグ、年代、年、暦の日ごとの件数、人物（死去済み、または「死去したとは分かっていない」で、「存命」とは書きません）、ライセンス付きの出典、出来事の元になった抽出とそのチェックサム、同梱のオフライン版、そして**不足**（少ない日、競技、リーグ、年代と、一部だけのものや待っているもの）です。[一覧のページ](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html)では、各グラフと表を英語と日本語で切り替えられます。
 
 <p align="center">
 <a href="https://johnmorrisdotca.github.io/meigen-sports/catalogue.html">
@@ -264,10 +111,10 @@ Every number about the data is counted by the build from the facts themselves an
 <img alt="Four charts of what the data holds: facts by kind as bars, facts by decade as columns, the 366 days of the year as a shaded grid with the thin days outlined, and the share of each source." src="https://raw.githubusercontent.com/johnmorrisdotca/meigen-sports/main/docs/images/catalogue-light.webp" width="720">
 </picture>
 </a>
-<br><em>What is inside, counted by the build.</em>
+<br><em>What is inside, counted by the build.</em><br><em>ビルドが数えた収録内容。</em>
 </p>
 
-## Use it in your project
+## Use it in your project / プロジェクトで使う
 
 ```js
 import { historyOnDate, selectRecords } from "@johnmorrisdotca/meigen-sports";
@@ -279,7 +126,11 @@ const openfootballOnly = selectRecords(soccerHistory, { includeSources: ["openfo
 
 `date` accepts an exact `YYYY-MM-DD` or a calendar `MM-DD`. An exact date also excludes later records. Empty results are possible and expected where the current dataset has no coverage.
 
+`date`には正確な`YYYY-MM-DD`か、暦の`MM-DD`を指定できます。正確な日付は、それより後の記録も除きます。今のデータにない所では、空の結果になることがあります。
+
 To load a public static shard, supply its base URL, data version and fetch function. The path is appended as `data/v1/<version>/...`; no database credentials or endpoint are involved.
+
+公開している静的ファイルを読むには、基準のURL、データの版、fetch関数を渡します。パスは`data/v1/<version>/...`を後ろに付けます。データベースの認証情報や接続先は使いません。
 
 ```js no-run
 import { loadDay } from "@johnmorrisdotca/meigen-sports/load";
@@ -294,7 +145,11 @@ day.records.length; // 2
 
 The network example loads the history starter. For the larger on-this-day feed, use `loadFactDay` or one of the [full-feed loaders](./docs/guides/picking-facts.md).
 
+このネットワークの例は歴史の初期セットを読みます。より大きい今日の出来事のフィードには、`loadFactDay`か[全件の読み込み関数](./docs/guides/picking-facts.md)を使います。
+
 A sentence is worded for the day it is read on. Give `render` the day being shown (`asOf`, never read from the clock): on the fact's own day it may say "today" and "on this day" and keeps the year; on any other day, and with no `asOf`, it says the full date at the precision the record holds.
+
+文は、読む日に合わせて作ります。`render`に表示する日（`asOf`。時計からは読みません）を渡します。出来事の当日なら"today"や"on this day"と言って年を残し、ほかの日や`asOf`がない場合は、記録が持つ精度で日付を全部書きます。
 
 ```js
 import { render } from "@johnmorrisdotca/meigen-sports";
@@ -312,6 +167,8 @@ console.log(render(game, { asOf: "2026-10-20", locale: "ja" }).text); // 1945年
 
 A calendar page is drawn as SVG. Pass the month, day and year; the library never reads the clock.
 
+カレンダーはSVGで描きます。月、日、年を渡してください。ライブラリは時計を読みません。
+
 ```js
 import { CALENDAR_THEMES, calendarIcon, calendarThemeOf } from "@johnmorrisdotca/meigen-sports";
 console.log(CALENDAR_THEMES.length); // 18
@@ -321,25 +178,31 @@ console.log(calendarIcon({ month: 3, day: 20, year: 2026, theme: "pins" }).inclu
 
 A day's facts can be laid out four ways. The helper returns HTML; the optional stylesheet colours it from the page.
 
+1日の出来事は4つの並べ方にできます。関数はHTMLを返し、任意のスタイルシートがページに合わせて色を付けます。
+
 ```js
 import { displayLayoutOf, displayMarkup } from "@johnmorrisdotca/meigen-sports";
 console.log(displayLayoutOf("years")); // years
 console.log(displayMarkup({ layout: "featured", items: [{ text: "A fact", year: "1995" }] }).includes("1995")); // true
 ```
 
-## Use it anywhere
+## Use it anywhere / どこでも使う
 
 The demo is [live on GitHub Pages](https://johnmorrisdotca.github.io/meigen-sports/), the [documentation site](https://johnmorrisdotca.github.io/meigen-sports/docs/) has a page for every export and for each way of using the package, in English and in Japanese, and the [embed page](https://johnmorrisdotca.github.io/meigen-sports/embed.html) is made for an `<iframe>`. Every example below and in the guides is a file in [`examples/`](./examples) that `pnpm test:usage` builds or runs against the package as npm packs it, and opens in a browser.
 
-| How | Guide |
+デモは[GitHub Pagesで公開中](https://johnmorrisdotca.github.io/meigen-sports/)です。[ドキュメントサイト](https://johnmorrisdotca.github.io/meigen-sports/docs/)には、すべてのエクスポートと使い方ごとのページが英語と日本語であり、[埋め込みページ](https://johnmorrisdotca.github.io/meigen-sports/embed.html)は`<iframe>`用です。下の例とガイドの例はすべて[`examples/`](./examples)のファイルで、`pnpm test:usage`がnpmでパックしたパッケージに対してビルドか実行をし、ブラウザーで開きます。
+
+| How / 使い方 | Guide / ガイド |
 |---|---|
-| A script tag from jsDelivr or unpkg | [Plain HTML and CDNs](./docs/guides/html-and-cdn.md) |
-| An ES module in Vite or webpack | [Vite and webpack](./docs/guides/bundlers.md) |
-| React, Vue, Svelte, Angular | [Frameworks](./docs/guides/frameworks.md) |
-| An iframe of the embed page | [Embed it in an iframe](./docs/guides/embed-in-an-iframe.md) |
-| TypeScript types, Node, a server | [TypeScript and Node](./docs/guides/typescript-and-node.md) |
+| A script tag from jsDelivr or unpkg<br>jsDelivrかunpkgのscriptタグ | [Plain HTML and CDNs](./docs/guides/html-and-cdn.md)<br>[日本語](./docs/guides/ja/html-and-cdn.md) |
+| An ES module in Vite or webpack<br>ViteやwebpackのESモジュール | [Vite and webpack](./docs/guides/bundlers.md)<br>[日本語](./docs/guides/ja/bundlers.md) |
+| React, Vue, Svelte, Angular | [Frameworks](./docs/guides/frameworks.md)<br>[日本語](./docs/guides/ja/frameworks.md) |
+| An iframe of the embed page<br>埋め込みページのiframe | [Embed it in an iframe](./docs/guides/embed-in-an-iframe.md)<br>[日本語](./docs/guides/ja/embed-in-an-iframe.md) |
+| TypeScript types, Node, a server<br>TypeScriptの型、Node、サーバー | [TypeScript and Node](./docs/guides/typescript-and-node.md)<br>[日本語](./docs/guides/ja/typescript-and-node.md) |
 
 On a server or in a script, the same functions run with no DOM and no clock:
+
+サーバーやスクリプトでは、同じ関数がDOMも時計も使わずに動きます。
 
 ```mjs
 import { calendarIcon, displayMarkup, renderRun, today } from "@johnmorrisdotca/meigen-sports";
@@ -353,6 +216,8 @@ console.log(facts.length, page.includes("meigen-cal"));
 ```
 
 In a page, an iframe of the embed page needs no code of your own; the address chooses the day (`date`), the calendar page (`theme`), the language (`lang`), the layout (`layout`) and the sport (`sport`):
+
+ページでは、埋め込みページのiframeなら自分のコードは不要です。アドレスで日（`date`）、カレンダー（`theme`）、言語（`lang`）、並べ方（`layout`）、競技（`sport`）を選びます。
 
 ```html
 <!doctype html>
@@ -377,6 +242,8 @@ In a page, an iframe of the embed page needs no code of your own; the address ch
 
 In React, a component is the same few lines (Vue, Svelte and Angular are in the [frameworks guide](./docs/guides/frameworks.md)):
 
+Reactでは、コンポーネントも同じ数行です（Vue、Svelte、Angularは[フレームワークのガイド](./docs/guides/ja/frameworks.md)にあります）。
+
 ```tsx
 import { calendarDayInZone, calendarIcon, displayMarkup, renderRun, today } from "@johnmorrisdotca/meigen-sports";
 import offline from "@johnmorrisdotca/meigen-sports/offline";
@@ -392,112 +259,19 @@ export function TodayCard({ now = "2026-10-20T15:00:00Z", timeZone = "America/To
 }
 ```
 
-## Examples
+## Examples / 例
 
-The snippets under **In 30 seconds** and **Use it in your project** are run by `pnpm test:readme` against the built package. A network load of the public feed is marked `no-run` until Pages is serving that version. The shorter ones below are the steps of a card, each a pure function of what you pass in: [From a date to a sentence](./docs/guides/from-a-date-to-a-sentence.md) walks through them.
+Short examples for the day in a time zone, the facts of a day, Japanese sentences, a quotation for a date, types, layouts, a script tag, Vue, Svelte and Angular are in [Examples](docs/examples.md).
 
-### Which day, in a time zone
+タイムゾーンの日、その日の出来事、日本語の文、日付ごとの名言、型、並べ方、scriptタグ、Vue、Svelte、Angularの短い例は、[例](docs/examples.ja.md)にあります。
 
-```js
-import { calendarDayInZone, isDate, monthDayOf } from "@johnmorrisdotca/meigen-sports";
-
-// 03:00 UTC on 21 October is still the 20th in Toronto and already the 21st in Tokyo.
-console.log(calendarDayInZone("America/Toronto", "2026-10-21T03:00:00Z"), calendarDayInZone("Asia/Tokyo", "2026-10-21T03:00:00Z")); // 10-20 10-21
-console.log(isDate("2026-10-20"), monthDayOf("2022-11-20")); // true 11-20
-```
-
-### Which facts of the day
-
-```js
-import { factsFor } from "@johnmorrisdotca/meigen-sports";
-import offline from "@johnmorrisdotca/meigen-sports/offline";
-
-const all = factsFor(offline, { date: "11-20" });
-const soccer = factsFor(offline, { date: "11-20", sport: "soccer" });
-console.log(all.length > 0, soccer.every((fact) => fact.sport === "soccer")); // true true
-```
-
-### In Japanese
-
-```js
-import { factsFor, renderRun } from "@johnmorrisdotca/meigen-sports";
-import offline from "@johnmorrisdotca/meigen-sports/offline";
-
-const facts = factsFor(offline, { date: "10-20" }).slice(0, 3);
-const sentences = renderRun(facts, { seed: "card", locale: "ja", asOf: "2026-10-20" });
-console.log(sentences.length, /[぀-ヿ一-鿿]/.test(sentences[0].text)); // 3 true
-```
-
-### A quotation for a date
-
-```js
-import { quoteForDate } from "@johnmorrisdotca/meigen-sports";
-import quotes from "@johnmorrisdotca/meigen-sports/quotes";
-
-// The same date always gives the same quotation; a quotation has no utterance date, so it is never given an anniversary.
-console.log(quoteForDate(quotes, "2026-10-14")?.speaker); // James Dwight
-```
-
-### Typed
-
-```ts
-import { factsFor, type OnThisDayRecord } from "@johnmorrisdotca/meigen-sports";
-import offline from "@johnmorrisdotca/meigen-sports/offline";
-
-const facts: OnThisDayRecord[] = factsFor(offline, { date: "10-20" });
-console.log(facts.length > 0); // true
-```
-
-### The layouts and the calendar pages
-
-```js
-import { CALENDAR_THEMES, DISPLAY_LAYOUTS } from "@johnmorrisdotca/meigen-sports";
-
-console.log(DISPLAY_LAYOUTS.join(" ")); // calendar years compact featured
-console.log(CALENDAR_THEMES.length, CALENDAR_THEMES.slice(0, 3).join(" ")); // 18 pins loops shadow
-```
-
-### With a script tag
-
-```html
-<div id="card"></div>
-<script type="module">
-  import { calendarIcon, displayMarkup } from "https://cdn.jsdelivr.net/npm/@johnmorrisdotca/meigen-sports/+esm";
-  document.getElementById("card").innerHTML = displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month: 10, day: 20, year: 2026 }), items: [{ text: "A fact", year: "1995" }] });
-</script>
-```
-
-### In Vue, Svelte and Angular
-
-```vue
-<script setup>
-import { computed } from "vue";
-import { calendarIcon, displayMarkup } from "@johnmorrisdotca/meigen-sports";
-const html = computed(() => displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month: 10, day: 20, year: 2026 }), items: [{ text: "A fact" }] }));
-</script>
-<template><div v-html="html"></div></template>
-```
-
-```svelte
-<script>
-  import { calendarIcon, displayMarkup } from "@johnmorrisdotca/meigen-sports";
-  const html = displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month: 10, day: 20, year: 2026 }), items: [{ text: "A fact" }] });
-</script>
-<div>{@html html}</div>
-```
-
-```ts no-check
-// Angular: displayMarkup escapes every fact's text, but Angular's own sanitiser would strip the calendar's SVG, so the string is trusted explicitly.
-this.html = this.sanitizer.bypassSecurityTrustHtml(displayMarkup({ layout: "calendar", icon: calendarIcon({ theme: "pins", month: 10, day: 20, year: 2026 }), items: [] }));
-```
-
-The full components, with the facts of the day, are in the [frameworks guide](./docs/guides/frameworks.md).
-
-## Search by kind
+## Search by kind / 種類で探す
 
 [日本語](./docs/categories.ja.md)
 
 The favourites panel and the library accept tag IDs, names and search phrases in English, Japanese and French. Search for “Hall of Fame inductees” to find facts about members, or “Olympic champions” to find Olympic events with a named winner. The full feed also has jersey number retirements.
+
+お気に入りの欄とライブラリは、英語、日本語、フランス語のタグのID、名前、検索の言葉を受け付けます。「Hall of Fame inductees」で殿堂入りした人の出来事を、「Olympic champions」で優勝者が分かる五輪の種目を探せます。全件のフィードには永久欠番もあります。
 
 ```js
 import { factsFor, tagCounts } from "@johnmorrisdotca/meigen-sports";
@@ -509,79 +283,112 @@ console.log(tagCounts(inducted).induction > 0); // true
 
 Use `factsFor` with the offline set, `selectRecords` with quotations or starter history, and `queryFactIds` or `queryFacts` from `/load` with the full feed. Pass `kindTag` to match any of one or more IDs alongside the other filters. `TAGS` lists the vocabulary, `findTags` resolves a phrase to tags and `SportsTag` types their IDs.
 
+オフライン版には`factsFor`、名言と歴史の初期セットには`selectRecords`、全件のフィードには`/load`の`queryFactIds`か`queryFacts`を使います。`kindTag`を渡すと、ほかの条件と合わせて、指定したIDのどれかに合うものを選びます。`TAGS`は語彙の一覧、`findTags`は言葉をタグに変え、`SportsTag`はIDの型です。
+
 Each record's `tagIds` includes the parent IDs, and `tags` carries history and source metadata. Use `tagIdsOf` for records from older feeds. The catalogue JSON gives the full and offline counts in `tags` and `offline.tags`, and `tagCounts` counts the records you pass it. The offline set is a selection from the full feed, so some kinds only appear in the full feed.
+
+各記録の`tagIds`は上位のIDも含み、`tags`は歴史と出典の情報を持ちます。古いフィードの記録には`tagIdsOf`を使います。catalogueのJSONは`tags`と`offline.tags`に全件とオフライン版の件数を持ち、`tagCounts`は渡した記録を数えます。オフライン版は全件からの抜粋なので、全件のフィードだけにある種類もあります。
 
 ## API
 
 The root export provides `isDate`, `monthDayOf`, `selectRecords`, `historyOnDate`, `quoteForDate`, `EXTRACT_CATEGORIES`, `FACT_CATEGORIES`, on-this-day helpers (`factsFor`, `today`, `calendarDayInZone`, `rankFeed`, `rankRecords`, `rankDay`, `bestOfDay`, `significance`, `LEGEND`, `pickFacts`, `PICK_MODES`, `randomFacts`, `tagsOf`, `kindTagsOf`, `uniqueRecordIds`, `withCaptions`, `captionFromFact`, `isRichFact`, `dayContext`, `factDate`, `dateNote`, `cleanLabel`; how lists are ranked and capped: [docs/ranking.md](./docs/ranking.md)), tags and links (`derivedTags`, `countriesOf`, `flagOf`, `slugOf`, `tagValues`, `isNamespaced`, `TAG_NAMESPACES`, `NAMESPACED_TAG`, `VALID_TAG`, `wikipediaUrl`, `wikipediaPageUrl`; [docs/tags.md](./docs/tags.md)), caption templates (`render`, `renderHistory`, `renderRun`, `templatesFor`, `TEMPLATES`, `TEMPLATE_TYPES`; `renderRun` words a list so that neighbours never repeat; `LEAGUE_LABEL` is the name a sentence gives a league code, `NHL` or `National Association`), same-event merge (`mergeHistoryEvents`, `finalCaptionFromMatch`, `uniqueHistoryIds`), calendar-page drawings (`calendarIcon`, `calendarThemeOf`, `CALENDAR_THEMES`, `CALENDAR_THEME_LABELS`; [docs/calendar-icons.md](./docs/calendar-icons.md)), display layouts (`displayMarkup`, `displayLayoutOf`, `displayKind`, `DISPLAY_LAYOUTS`, `DisplayItem`, `DisplayKind`, `DisplayLabels`, `DisplayLayout`, `DisplayOptions`; [docs/display-layouts.md](./docs/display-layouts.md)), the core record and feed types, on-this-day consume types (`OnThisDayRecord`, `TeamRef`, `PersonRef`), and `SCHEMA_VERSION` and `VERSION`.
 
-| Import | Contents |
+ルートのエクスポートは、日付と選択の関数、今日の出来事の関数、タグとリンク、文の型、同じ出来事のまとめ、カレンダーの描画、並べ方、基本の型、`SCHEMA_VERSION`と`VERSION`を提供します。名前は上の英語の段落にすべてあります。くわしくは[順位の付け方](./docs/ranking.md)、[タグ](./docs/tags.md)、[カレンダー](./docs/calendar-icons.md)、[並べ方](./docs/display-layouts.md)（いずれも英語）をご覧ください。`renderRun`は一覧の隣り合う文が同じ型にならないように言い表し、`LEAGUE_LABEL`は文で使うリーグ名（`NHL`や`National Association`）です。
+
+| Import / 読み込み先 | Contents / 内容 |
 | --- | --- |
-| `@johnmorrisdotca/meigen-sports` | Date helpers, deterministic selectors and public types |
-| `@johnmorrisdotca/meigen-sports/quotes` | Bundled quotation records |
-| `@johnmorrisdotca/meigen-sports/history` | Bundled dated history records (the starter) |
-| `@johnmorrisdotca/meigen-sports/offline` | `offline`, the best three to eight facts for every calendar day, and `OFFLINE_BUILD`, the build they were chosen from |
-| `@johnmorrisdotca/meigen-sports/load` | History starter loaders (`loadShard`, `loadDay`, `loadSport`, `loadEntity`), full-feed loaders and indexes, and loader types. See [choosing a feed](./docs/guides/picking-facts.md#choosing-a-feed). |
-| `@johnmorrisdotca/meigen-sports/categories` | `HISTORY_TYPES` and its evidence/readiness descriptions |
-| `@johnmorrisdotca/meigen-sports/catalogue.json` | Counts, coverage and gaps, typed as `Catalogue` |
-| `@johnmorrisdotca/meigen-sports/package.json` | Package metadata |
-| `@johnmorrisdotca/meigen-sports/styles.css` | Optional rules for a `calendarIcon` SVG (`.meigen-cal`) and the four fact layouts |
+| `@johnmorrisdotca/meigen-sports` | Date helpers, deterministic selectors and public types<br>日付の関数、結果の決まった選択、公開する型 |
+| `@johnmorrisdotca/meigen-sports/quotes` | Bundled quotation records<br>同梱の名言 |
+| `@johnmorrisdotca/meigen-sports/history` | Bundled dated history records (the starter)<br>同梱の日付入りの歴史の記録（初期セット） |
+| `@johnmorrisdotca/meigen-sports/offline` | `offline`, the best three to eight facts for every calendar day, and `OFFLINE_BUILD`, the build they were chosen from<br>`offline`（どの日も3件から8件の選り抜き）と、その元のビルド`OFFLINE_BUILD` |
+| `@johnmorrisdotca/meigen-sports/load` | History starter loaders (`loadShard`, `loadDay`, `loadSport`, `loadEntity`), full-feed loaders and indexes, and loader types. See [choosing a feed](./docs/guides/picking-facts.md#choosing-a-feed).<br>歴史の初期セットの読み込み関数（`loadShard`、`loadDay`、`loadSport`、`loadEntity`）、全件の読み込み関数と索引、型。[フィードの選び方](./docs/guides/ja/picking-facts.md)をご覧ください。 |
+| `@johnmorrisdotca/meigen-sports/categories` | `HISTORY_TYPES` and its evidence/readiness descriptions<br>`HISTORY_TYPES`と、根拠と準備状況の説明 |
+| `@johnmorrisdotca/meigen-sports/catalogue.json` | Counts, coverage and gaps, typed as `Catalogue`<br>件数、収録範囲、不足（型は`Catalogue`） |
+| `@johnmorrisdotca/meigen-sports/package.json` | Package metadata<br>パッケージの情報 |
+| `@johnmorrisdotca/meigen-sports/styles.css` | Optional rules for a `calendarIcon` SVG (`.meigen-cal`) and the four fact layouts<br>`calendarIcon`のSVG（`.meigen-cal`）と4つの並べ方の任意のCSS |
 
 The shapes of a record (`MeigenRecord`, `OnThisDayRecord`, `PersonRef`, `TeamRef`) and the 46 history tags are in [docs/record-schema.md](./docs/record-schema.md) and [docs/categories.md](./docs/categories.md): one fact is stored once and may carry several tags, and an entity label is never an identity key.
 
-## Versions
+記録の形（`MeigenRecord`、`OnThisDayRecord`、`PersonRef`、`TeamRef`）と46の歴史タグは、[docs/record-schema.md](./docs/record-schema.ja.md)と[docs/categories.md](./docs/categories.ja.md)にあります。1つの出来事は1回だけ保存し、複数のタグを持てます。名前の文字列を識別のキーにはしません。
+
+## Versions / 版
 
 From 1.0.0 the package follows [semantic versioning](https://semver.org/):
 
-| Version | What changes in it |
+1.0.0から、このパッケージは[セマンティックバージョニング](https://semver.org/)に従います。
+
+| Version / 版 | What changes in it / 変わるもの |
 | --- | --- |
-| Patch (1.0.**1**) | Fixes that change no id and no quotation. |
-| Minor (1.**1**.0) | New facts, quotations, sports, tags, layouts, themes, exports and options. Corrected quotation text or attribution, and corrected facts, are always named in the [changelog](./CHANGELOG.md). |
-| Major (**2**.0.0) | Removing an id or an export, or a breaking change to the API or to the shape of the feeds. |
+| Patch (1.0.**1**) | Fixes that change no id and no quotation.<br>IDと名言を変えない修正 |
+| Minor (1.**1**.0) | New facts, quotations, sports, tags, layouts, themes, exports and options. Corrected quotation text or attribution, and corrected facts, are always named in the [changelog](./CHANGELOG.md).<br>新しい出来事、名言、競技、タグ、並べ方、見た目、エクスポート、オプション。名言の本文や出典の訂正と、出来事の訂正は、必ず[変更履歴](./CHANGELOG.md)に書きます |
+| Major (**2**.0.0) | Removing an id or an export, or a breaking change to the API or to the shape of the feeds.<br>IDやエクスポートの削除、APIやフィードの形の互換性のない変更 |
 
 Ids are a promise. A fact's `recordId`, a tag id (the 46 history types), a sport or league code, a display layout, a calendar theme, a caption template type and every export of the package are never renamed so that they stop working, and an id is never reused for a different fact. A fact that has to be taken out (its rights are unclear, or the source was wrong) is named in the changelog, and its id is not given to another. The feeds' address, `data/v1/`, does not change inside a major version.
 
+IDは約束です。出来事の`recordId`、タグのID（46の歴史の型）、競技とリーグのコード、並べ方、カレンダーの見た目、文の型の種類、すべてのエクスポートは、使えなくなる名前変更をせず、IDを別の出来事に使い回しません。取り下げる必要がある出来事（権利が不明、出典が誤り）は変更履歴に書き、そのIDは別のものに付けません。フィードのアドレス`data/v1/`は、同じメジャー版の中では変わりません。
+
 If your pages need the words and facts to read exactly as they do today, pin an exact version (`"@johnmorrisdotca/meigen-sports": "1.0.0"`, or `meigen-sports@1.0.0` in a CDN address) rather than a range. Old versions stay on npm and on the CDN. The package does not keep old data inside itself.
 
-## Limits
+ページの言葉や出来事を今のまま保ちたい場合は、範囲ではなく正確な版（`"@johnmorrisdotca/meigen-sports": "1.0.0"`、CDNのアドレスでは`meigen-sports@1.0.0`）を指定してください。古い版はnpmとCDNに残ります。パッケージの中に古いデータは残しません。
+
+## Limits / 上限
 
 The 1,052-row history starter leaves 224 calendar days empty. Its exact coverage is in [data-sources/coverage.json](./data-sources/coverage.json). The full on-this-day feed covers all 366 days, with uneven coverage by sport, league and year. The [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html) shows those gaps. The [history model](./docs/history-model.md) describes the evidence needed for player timelines and record progression.
 
-## Theming
+1,052行の歴史の初期セットでは、224日が空です。正確な範囲は[data-sources/coverage.json](./data-sources/coverage.json)にあります。今日の出来事の全件フィードは366日すべてにありますが、競技、リーグ、年ごとの多さは偏っています。不足は[一覧](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html)で分かります。[歴史のモデル](./docs/history-model.ja.md)は、選手の年表や記録の移り変わりに必要な根拠を説明します。
+
+## Theming / テーマ
 
 Calendar pages are original SVG from `calendarIcon`. Optional layout rules ship as `@johnmorrisdotca/meigen-sports/styles.css`. The demo follows the family's cloth switch and keeps the chosen theme in `?icon=`.
 
-## Accessibility
+カレンダーは`calendarIcon`が作る独自のSVGです。並べ方の任意のCSSは`@johnmorrisdotca/meigen-sports/styles.css`です。デモはシリーズ共通の布の切り替えに従い、選んだ見た目を`?icon=`に残します。
+
+## Accessibility / アクセシビリティ
 
 Quotations are in a `blockquote`. Each record's source is a real link with its licence. The demo's header language switch and help switch are the family's. Nothing in the library moves or plays a sound.
 
-## Browser and runtime support
+名言は`blockquote`に入ります。各記録の出典は、ライセンス付きの本物のリンクです。デモのヘッダーの言語切り替えとヘルプの切り替えはシリーズ共通です。ライブラリは何も動かさず、音も出しません。
+
+## Browser and runtime support / 対応環境
 
 Any current browser, and Node 22 or later; also Deno, Bun, a worker and an edge function. Static loading takes the caller's `fetch`. The [CI workflow](./.github/workflows/ci.yml) lists the tested Node versions and platforms.
 
-## Languages
+今のブラウザーと、Node 22以降で動きます。Deno、Bun、worker、edge functionでも動きます。静的ファイルの読み込みには、呼ぶ側の`fetch`を使います。テストするNodeの版と環境は[CIのワークフロー](./.github/workflows/ci.yml)にあります。
+
+## Languages / 言語
 
 Quotations keep their original English text. The demo, the guides, calendar labels and sentence templates are available in English and Japanese, and the sentence templates and the embed card also in French. Source titles and record citations retain their original wording.
 
-## Roadmap
+名言は英語の原文のままです。デモ、ガイド、カレンダーの言葉、文の型は英語と日本語で使え、文の型と埋め込みカードはフランス語にも対応します。出典の題名と記録の引用元は元の言葉のままです。
+
+## Roadmap / 今後の予定
 
 - Expand coverage using reviewed, archived sources with evidence for the exact dates.
+  確認して保存した出典と、正確な日付の根拠を使って収録を増やします。
 - Fill eligible high-priority gaps listed in [golden facts](./docs/golden-facts.md) and the [catalogue](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html).
+  [必要な出来事の一覧](./docs/golden-facts.md)と[収録一覧](https://johnmorrisdotca.github.io/meigen-sports/catalogue.html)にある、優先度の高い条件を満たす不足を埋めます。
 - Version the schema before publishing richer player timelines or record progression.
+  よりくわしい選手の年表や記録の移り変わりを公開する前に、スキーマに版を付けます。
 
-## Architecture
+## Architecture / 構成
 
 The package keeps TypeScript code, bundled data and original source material apart. Readers use the bundled data or GitHub Pages' versioned static files. [Data pipeline](./docs/data-pipeline.md) describes the archive and review steps.
 
-## The name
+TypeScriptのコード、同梱データ、元の資料は分けて置きます。利用者は同梱データか、GitHub Pagesの版の付いた静的ファイルを使います。保存と確認の手順は[データの作り方](./docs/data-pipeline.ja.md)にあります。
+
+## The name / 名前
 
 *Meigen* (名言, めいげん) means a saying or quotation. Meigen Sports pairs historical sports quotations with dated events in sports history.
 
-## Where it comes from
+*Meigen*（名言、めいげん）は、心に残る言葉や引用のことです。Meigen Sportsは、歴史的なスポーツの名言と、日付入りのスポーツの出来事を組み合わせます。
+
+## Where it comes from / 出どころ
 
 Quotations from three historical books and English Wikiquote, dated facts from Wikidata, openfootball, Wikipedia and other open sources, each with its own licence: [NOTICE.md](./NOTICE.md) and [docs/open-sources.md](./docs/open-sources.md) have every source and its terms.
 
-## The family
+名言は3冊の歴史的な本と英語版Wikiquote、日付入りの出来事はWikidata、openfootball、Wikipediaなどの公開の出典から取っています。出典ごとにライセンスがあります。すべての出典と条件は[NOTICE.md](./NOTICE.md)と[docs/open-sources.md](./docs/open-sources.ja.md)にあります。
+
+## The family / シリーズ
 
 <!-- family:start (made by kazoku-family-readme from @johnmorrisdotca/kazoku-ui/family-template; change that, not this) -->
 Meigen Sports is one of forty-three packages, each made for the same site, each at
@@ -664,7 +471,7 @@ Meigen Sports is one of forty-three packages, each made for the same site, each 
 **This package is Meigen Sports.** The demos of all forty-three share one header and footer, so each links the rest.
 <!-- family:end -->
 
-## Development
+## Development / 開発
 
 ```sh
 pnpm install
@@ -680,20 +487,32 @@ pnpm images:showcase # redraw the calendar, layout, gallery and moving pictures
 
 The Vitest coverage floor covers lines, branches, functions and statements. Coverage thresholds may only rise. Playwright checks screenshots against Linux x64 Chromium baselines and runs axe in Chromium and WebKit. To refresh the baselines, run `TEST_PORT=7176 pnpm test:demo e2e/quality.demo.ts --project chromium-desk --update-snapshots` in the Playwright image pinned in the [CI workflow](./.github/workflows/ci.yml).
 
+Vitestのカバレッジの下限は、行、分岐、関数、文が対象で、上げることしかできません。Playwrightはスクリーンショットを Linux x64 Chromiumの基準画像と比べ、ChromiumとWebKitでaxeを実行します。基準画像を更新するには、[CIのワークフロー](./.github/workflows/ci.yml)で指定しているPlaywrightのイメージで`TEST_PORT=7176 pnpm test:demo e2e/quality.demo.ts --project chromium-desk --update-snapshots`を実行します。
+
 This package owns local ports 7175 to 7199 (see [CONTRIBUTING.md](./CONTRIBUTING.md)).
 
-## Contributing
+このパッケージはローカルポート7175から7199を使います（[CONTRIBUTING.md](./CONTRIBUTING.md)をご覧ください）。
+
+## Contributing / 貢献
 
 Bug reports and ideas go in the [issues](https://github.com/johnmorrisdotca/meigen-sports/issues); read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
-## Changes
+不具合の報告とアイデアは[issues](https://github.com/johnmorrisdotca/meigen-sports/issues)へ。先に[CONTRIBUTING.md](./CONTRIBUTING.md)をお読みください。
+
+## Changes / 変更履歴
 
 See [CHANGELOG.md](./CHANGELOG.md).
 
-## Credits
+[CHANGELOG.md](./CHANGELOG.md)をご覧ください。
+
+## Credits / クレジット
 
 Every source is credited in [NOTICE.md](./NOTICE.md), with original notices in [LICENSES/](./LICENSES/).
 
-## Licence
+すべての出典は[NOTICE.md](./NOTICE.md)に、元の表示は[LICENSES/](./LICENSES/)にあります。
+
+## Licence / ライセンス
 
 The code is [MIT](./LICENSE). Source data keeps its own licence, named in [NOTICE.md](./NOTICE.md), with its text in [LICENSES/](./LICENSES/).
+
+コードは[MIT](./LICENSE)ライセンスです。元データはそれぞれのライセンスのままで、[NOTICE.md](./NOTICE.md)に名前を、[LICENSES/](./LICENSES/)に本文を載せています。
