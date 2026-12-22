@@ -2,6 +2,7 @@ import { isDate, monthDayOf } from "./dates.ts";
 import type { OnThisDayRecord } from "./schema.ts";
 import type { FeedShard, MeigenRecord } from "./types.ts";
 import { VALID_TAG } from "./tags.ts";
+import { validTagIds } from "./sports-tag-ids.ts";
 
 /**
  * A caller-provided fetch keeps network policy, caching and cancellation with the application.
@@ -51,6 +52,7 @@ export function isRecord(value: unknown): value is MeigenRecord {
   if (typeof row.id !== "string" || !row.id || !["quote", "history"].includes(row.kind ?? "") || typeof row.text !== "string" || !row.text || typeof row.language !== "string") return false;
   if (!Array.isArray(row.types) || !row.types.length || !row.types.every((type) => typeof type === "string" && /^[a-z][a-z0-9-]*$/.test(type))) return false;
   if (!Array.isArray(row.sports) || !row.sports.every((v) => typeof v === "string") || !Array.isArray(row.tags) || !row.tags.every((v) => typeof v === "string") || !Array.isArray(row.entities)) return false;
+  if (!validTagIds(row.tagIds)) return false;
   if (!row.entities.every((e) => e && typeof e.id === "string" && typeof e.role === "string" && ["person", "team", "sport", "event", "series", "competition"].includes(e.kind))) return false;
   if (!(row.speaker === null || typeof row.speaker === "string") || !(row.dateRole === null || typeof row.dateRole === "string")) return false;
   try {
@@ -185,6 +187,7 @@ export function isFactRecord(value: unknown): value is OnThisDayRecord {
   const row = value as Partial<OnThisDayRecord>;
   if (typeof row.recordId !== "string" || !row.recordId || typeof row.category !== "string" || typeof row.datePrecision !== "string") return false;
   if (!Array.isArray(row.tags) || !row.tags.every((tag) => typeof tag === "string" && VALID_TAG.test(tag))) return false;
+  if (!validTagIds(row.tagIds)) return false;
   if (row.basis !== "source" && row.basis !== "derived") return false;
   if (row.basis === "derived" && (typeof row.derivedRule !== "string" || !row.derivedRule || !Array.isArray(row.derivedInputs) || !row.derivedInputs.length)) return false;
   if (typeof row.text !== "string" || !row.text.trim()) return false;

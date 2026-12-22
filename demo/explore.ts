@@ -1,4 +1,4 @@
-import { factsFor, LEAGUE_LABEL } from "../src/index.ts";
+import { factsFor, LEAGUE_LABEL, TAGS } from "../src/index.ts";
 import { findPeopleByName, loadCountry, loadFactShard, loadFactsById, loadTeamPicker, loadVocabulary, queryFactIds } from "../src/load.ts";
 import type { FactQuery, LoadOptions, NamedPerson, PickerTeam, Vocabulary } from "../src/load.ts";
 import type { FactFilters, OnThisDayRecord } from "../src/schema.ts";
@@ -23,9 +23,9 @@ export interface ExploreHost {
 
 interface State {
   sport: string; league: string; tag: string; country: string; decade: string; award: string; honour: string;
-  from: string; to: string; team: string; person: string; pname: string; day: boolean;
+  from: string; to: string; team: string; person: string; pname: string; day: boolean; kindQuery: string;
 }
-const KEYS = ["sport", "league", "tag", "country", "decade", "award", "honour", "from", "to", "team", "person", "pname"] as const;
+const KEYS = ["sport", "league", "tag", "country", "decade", "award", "honour", "from", "to", "team", "person", "pname", "kindQuery"] as const;
 const address = createAddressState();
 const SHOWN = 12;
 const STORE_FILES = 100;
@@ -97,6 +97,7 @@ function combo<T>(input: HTMLInputElement, list: HTMLUListElement, find: (text: 
 export function startExplore(host: ExploreHost): { restore: () => Promise<void>; refreshMenus: () => void } {
   const sport = select("fav-sport"), league = select("fav-league"), tag = select("fav-category"), country = select("fav-country"), decade = select("fav-decade");
   const award = select("fav-award"), honour = select("fav-honour");
+  const kindQuery = $<HTMLInputElement>("fav-kind-query"), kindOptions = $<HTMLDataListElement>("fav-kind-options");
   const from = $<HTMLInputElement>("fav-from"), to = $<HTMLInputElement>("fav-to"), onlyDay = $<HTMLInputElement>("fav-day");
   const teamInput = $<HTMLInputElement>("fav-team"), teamList = $<HTMLUListElement>("fav-team-list");
   const personInput = $<HTMLInputElement>("fav-person"), personList = $<HTMLUListElement>("fav-person-list");
@@ -110,6 +111,7 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
   function state(): State {
     return {
       sport: sport.value, league: league.value, tag: tag.value, country: country.value, decade: decade.value, award: award.value, honour: honour.value,
+      kindQuery: kindQuery.value.trim(),
       from: from.value.trim(), to: to.value.trim(), team: team ? String(team.franchiseId) : "", person: person ? (person.q ?? `p${person.p}`) : "", pname: person?.n ?? "", day: onlyDay.checked,
     };
   }
@@ -133,8 +135,14 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
   }
 
   function refreshMenus(): void {
-    if (!vocabulary) return;
     const lang = host.lang();
+    const counts = vocabulary?.tags;
+    const kinds = TAGS.filter(({ id }) => id !== "quotation" && (!counts || (counts[id] ?? 0) > 0));
+    kindOptions.replaceChildren(...kinds.map((kind) => {
+      const count = counts?.[kind.id];
+      return option(kind[lang], count === undefined ? kind[lang] : `${kind[lang]} (${count.toLocaleString(lang)})`);
+    }));
+    if (!vocabulary) return;
     const any = host.word("favAny");
     const byName = (a: readonly [string, string], b: readonly [string, string]): number => a[1].localeCompare(b[1], lang);
     fill(sport, host.word("allSports"), Object.entries(vocabulary.sports).map(([slug, n]) => [slug, `${host.word(slug) === slug ? titleOf(slug) : host.word(slug)} (${n.toLocaleString(lang)})`] as const).sort(byName));
@@ -164,6 +172,7 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
       ...(s.country ? { country: s.country } : {}), ...(s.sport ? { sport: s.sport } : {}), ...(s.league ? { league: s.league } : {}), ...(s.decade ? { decade: s.decade } : {}),
       ...(s.award ? { award: s.award } : {}), ...(s.honour ? { honour: s.honour } : {}), ...(s.tag ? { tag: s.tag } : {}), ...(team ? { team: team.franchiseId } : {}),
       ...(s.day ? { day: host.day() } : {}),
+      ...(s.kindQuery ? { query: s.kindQuery } : {}),
     };
     const years: FactFilters = { ...(Number(s.from) >= 1800 ? { from: Number(s.from) } : {}), ...(Number(s.to) >= 1800 ? { to: Number(s.to) } : {}) };
     const tags = [...(s.decade ? [`decade:${s.decade}`] : []), ...(s.award ? [`award:${s.award}`] : []), ...(s.honour ? [`honour:${s.honour}`] : [])];
@@ -171,6 +180,7 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
       ...years, ...(s.sport ? { sport: s.sport } : {}), ...(s.league ? { league: s.league } : {}), ...(s.tag ? { category: s.tag } : {}), ...(s.country ? { country: s.country } : {}),
       ...(tags.length ? { tags } : {}), ...(team ? { team: { franchiseId: team.franchiseId } } : {}), ...(person?.q ? { player: { qid: person.q } } : {}),
       ...(s.day ? { date: host.day() } : {}),
+      ...(s.kindQuery ? { query: s.kindQuery } : {}),
     };
     let rows: OnThisDayRecord[] = [];
     let total = 0;
@@ -209,6 +219,9 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
   for (const menu of [sport, league, tag, country, decade, award, honour]) menu.addEventListener("change", () => { void run(); });
   for (const input of [from, to, onlyDay]) input.addEventListener("change", () => { void run(); });
   document.querySelector("#fav-find")!.addEventListener("click", () => { void run(); });
+  kindQuery.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && !event.isComposing) void run();
+  });
 
   combo<PickerTeam>(teamInput, teamList,
     async (text) => {
@@ -249,6 +262,7 @@ export function startExplore(host: ExploreHost): { restore: () => Promise<void>;
     const set = (menu: HTMLSelectElement, key: string): void => { const v = a.get(key); if (v && [...menu.options].some((o) => o.value === v)) menu.value = v; };
     set(sport, "sport"); set(league, "league"); set(tag, "tag"); set(country, "country"); set(decade, "decade"); set(award, "award"); set(honour, "honour");
     from.value = a.get("from") ?? ""; to.value = a.get("to") ?? ""; onlyDay.checked = a.get("day") === "1";
+    kindQuery.value = a.get("kindQuery") ?? "";
     const teamId = Number(a.get("team"));
     team = Number.isInteger(teamId) && teamId > 0 ? teams.find((t) => t.franchiseId === teamId) ?? null : null;
     teamInput.value = team?.name ?? "";

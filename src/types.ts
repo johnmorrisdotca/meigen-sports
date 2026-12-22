@@ -1,3 +1,5 @@
+import type { SportsTag } from "./sports-tags.ts";
+
 /**
  * A verified reference to a person, team, sport or sporting event. Display names never imply identity.
  * @example
@@ -47,6 +49,8 @@ export interface Citation {
 export interface MeigenRecord {
  readonly id: string; readonly kind: "quote" | "history"; readonly text: string; readonly language: string;
  readonly types: readonly string[]; readonly sports: readonly string[]; readonly tags: readonly string[];
+ /** Browse tags, with parents included. Older shards may omit this field. */
+ readonly tagIds?: readonly SportsTag[];
  readonly date: string | null; readonly monthDay: string | null; readonly dateRole: string | null;
  readonly speaker: string | null; readonly entities: readonly EntityRef[]; readonly source: Citation;
  /** Extra citations when several sources describe the same event. The keeper keeps `source`. */
@@ -64,6 +68,8 @@ export interface MeigenRecord {
 export interface FeedContext {
  readonly sports?: readonly string[]; readonly entityIds?: readonly string[]; readonly kinds?: readonly MeigenRecord["kind"][];
  readonly language?: string; readonly query?: string;
+ /** One or more browse tag IDs. A record may match any of them. */
+ readonly kindTag?: SportsTag | readonly SportsTag[];
  readonly includeSources?: readonly string[]; readonly excludeSources?: readonly string[]; readonly types?: readonly string[]; readonly excludeTypes?: readonly string[];
 }
 /**

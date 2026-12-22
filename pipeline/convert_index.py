@@ -50,6 +50,22 @@ def stamp_tags(rows: list[dict]) -> None:
         row["tags"] = [*[t for t in row.get("tags") or [] if ":" not in t], *tags[row["recordId"]]]
 
 
+def stamp_sports_tags(rows: list[dict]) -> list[str]:
+    """Use the same browse tags as the TypeScript readers, without changing the source snapshot."""
+    fields = ("category", "tags", "sport", "stage", "eventLabel", "hallOfFameYear", "winnerName")
+    sent = [{k: row[k] for k in fields if k in row} for row in rows]
+    done = subprocess.run(
+        ["node", str(convert_shared.ROOT / "scripts/sports-tags-batch.ts")], input=json.dumps(sent, ensure_ascii=False),
+        capture_output=True, text=True, check=False, cwd=convert_shared.ROOT,
+    )
+    if done.returncode != 0:
+        raise SystemExit(f"sports-tags-batch failed: {done.stderr}")
+    result = json.loads(done.stdout)
+    for row, tag_ids in zip(rows, result["assignments"], strict=True):
+        row["tagIds"] = tag_ids
+    return result["ids"]
+
+
 def name_votes(rows: list[dict], persons: list[dict] | None = None) -> dict[tuple[int, str], int]:
     votes: dict[tuple[int, str], int] = defaultdict(int)
     # A club no game names is named by a person who played for it alone: one franchise id and one club ("Gregg Popovich ... San Antonio Spurs (1996-2024)").

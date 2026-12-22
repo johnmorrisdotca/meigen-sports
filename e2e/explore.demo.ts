@@ -118,6 +118,19 @@ test("a country, a decade and a day filter the favourites, and every choice is i
   await expect(page.locator("#fav-facts .record").first()).toBeVisible();
 });
 
+test("favourites search accepts a Japanese kind phrase and restores it from the address", async ({ page }) => {
+  await page.goto("/?lang=en");
+  const search = page.getByRole("searchbox", { name: "Search by kind" });
+  await search.fill("引退");
+  await page.locator("#fav-find").click();
+  await expect(page).toHaveURL(/kindQuery=/);
+  await expect(page.locator("#fav-status")).toContainText("of 397");
+  await expect(page.locator("#fav-facts [data-testid=fact-tags]").first()).toContainText("honour:retired-number");
+  await page.reload();
+  await expect(search).toHaveValue("引退");
+  await expect(page.locator("#fav-status")).toContainText("of 397");
+});
+
 test("the league menu names every league in full, in English and in Japanese, never a bare code", async ({ page }) => {
   for (const lang of ["en", "ja"]) {
     await page.goto(`/?lang=${lang}`);

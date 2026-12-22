@@ -1,3 +1,5 @@
+import type { SportsTag } from "./sports-tags.ts";
+
 /**
  * Categories a website should expect on an on-this-day record.
  * @example
@@ -222,6 +224,8 @@ export interface OnThisDayRecord {
   readonly category: FactCategory;
   /** Non-exclusive history-type ids (`HISTORY_TYPES`). May be empty. Never a second copy of the fact. */
   readonly tags: readonly string[];
+  /** Browse tags, with parents included. Older shards may omit this field. */
+  readonly tagIds?: readonly SportsTag[];
   /** `source` = a source states the fact. `derived` = computed from statistics; needs `derivedRule` and `derivedInputs`. */
   readonly basis: FactBasis;
   readonly derivedRule?: string;
@@ -429,6 +433,10 @@ export interface FactFilters {
   readonly tags?: readonly string[];
   /** Matches if the primary `category` or ANY history tag equals this id. */
   readonly category?: string;
+  /** One or more browse tag IDs. A fact may match any of them. */
+  readonly kindTag?: SportsTag | readonly SportsTag[];
+  /** An ID, label, reading or search phrase from the browse vocabulary. */
+  readonly query?: string;
   readonly date?: string;
   readonly from?: number;
   readonly to?: number;

@@ -68,7 +68,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:06f71e615e3ffc47",
@@ -128,7 +134,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:08d1d76142aff441",
@@ -188,7 +200,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:11412363a778d436",
@@ -248,7 +266,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:3afc1a56d1df0e3c",
@@ -344,6 +368,13 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
     ]
   },
   {
@@ -404,7 +435,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:3f16ffd254e1f8fb",
@@ -464,7 +501,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:42a854b034d27be5",
@@ -524,7 +567,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:484c29c956bcd15f",
@@ -584,7 +633,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:6616c1594905a21b",
@@ -644,7 +699,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:668a1f820b035b93",
@@ -736,6 +797,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -796,7 +863,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:80e19b05a4a33949",
@@ -856,7 +929,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:87e9b8395893d724",
@@ -916,7 +995,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:a50d9201113f33af",
@@ -976,7 +1061,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:e672bbc3057ebe68",
@@ -1036,7 +1127,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:ec09044dd8890452",
@@ -1096,7 +1193,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1930:f56ec968a0637974",
@@ -1156,7 +1259,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1930/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:0351723972762472",
@@ -1216,7 +1325,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:0934f6327a1db0b4",
@@ -1276,7 +1391,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:1b3544e48da8e2db",
@@ -1336,7 +1457,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:21dcbe0fce558b99",
@@ -1396,7 +1523,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:3a02acf9c5a83dd4",
@@ -1456,7 +1589,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:446d1bf1adb83203",
@@ -1516,7 +1655,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:4657775a8d1ee510",
@@ -1579,7 +1724,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:653cae057aed8d22",
@@ -1639,7 +1791,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:77b9f43d8187707f",
@@ -1699,7 +1857,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:78d8eef3c7cf77a7",
@@ -1759,7 +1923,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:9d6c45ad35016880",
@@ -1819,7 +1989,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:aa7324ae906b78bd",
@@ -1879,7 +2055,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:bbb4d54afc2fdaf3",
@@ -1939,7 +2121,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:cf15b09c4e37d8f9",
@@ -1999,7 +2187,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:e5400030cce7525e",
@@ -2059,7 +2253,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:fb7e0780543ccf0d",
@@ -2119,7 +2319,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1934:fe8eecf93bf78a9e",
@@ -2179,7 +2385,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1934/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:1afa0f27102a960b",
@@ -2239,7 +2451,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:22252e18bf3d40a1",
@@ -2299,7 +2517,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:287ac4cfac88f02e",
@@ -2359,7 +2583,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:2a71a94913942ced",
@@ -2419,7 +2649,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:2c480f28b21e33cf",
@@ -2479,7 +2715,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:2d2d9c7bd97ae314",
@@ -2539,7 +2781,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:4c3d0c3e0e3f060c",
@@ -2599,7 +2847,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:5630ea2320376873",
@@ -2659,7 +2913,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:56516418a11f9b6e",
@@ -2719,7 +2979,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:6a3690762030c3cf",
@@ -2779,7 +3045,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:6aa56c07a842528c",
@@ -2839,7 +3111,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:7629a81914bfbe88",
@@ -2899,7 +3177,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:768f1ab7cee2e28e",
@@ -2959,7 +3243,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:77af20cc98697647",
@@ -3019,7 +3309,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:8a4b667c075cea47",
@@ -3082,7 +3378,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:cb1bf37d4611a072",
@@ -3142,7 +3445,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:ecef969a60eed303",
@@ -3202,7 +3511,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1938:f5afd04c91efab9d",
@@ -3262,7 +3577,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1938/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:07c8aa204fd44415",
@@ -3322,7 +3643,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:0b6f826040d0ae72",
@@ -3382,7 +3709,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:1ab343e5dbfcc77f",
@@ -3474,6 +3807,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -3534,7 +3873,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:26fcdb9d36db0c85",
@@ -3594,7 +3939,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:284dd0b82c952c25",
@@ -3654,7 +4005,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:426fc3fac1eb1e43",
@@ -3714,7 +4071,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:468f36f1820f07d8",
@@ -3807,6 +4170,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -3867,7 +4236,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:75b66a7b9904976e",
@@ -3927,7 +4302,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:8de5262e2dea46f2",
@@ -3987,7 +4368,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:8fe01354a2a32411",
@@ -4047,7 +4434,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:959d4b95c2216ff4",
@@ -4107,7 +4500,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:9eecdae38a63f26c",
@@ -4167,7 +4566,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:af670cf8f7c0fae6",
@@ -4227,7 +4632,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:be8ccbd38e6f78c9",
@@ -4287,7 +4698,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:c32d14ec29560b20",
@@ -4347,7 +4764,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:c421aa0a5acdffdd",
@@ -4407,7 +4830,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:c71efbdfe6a17824",
@@ -4467,7 +4896,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:d64d1f830adaa512",
@@ -4527,7 +4962,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:db61ba5919dc1c71",
@@ -4587,7 +5028,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1950:ebbfb5822672e507",
@@ -4647,7 +5094,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1950/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:1e75387a8dc45be2",
@@ -4707,7 +5160,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:1f2201593de73e7b",
@@ -4767,7 +5226,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:2c4d2125cf2f11d4",
@@ -4827,7 +5292,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:3129d05186c86ec1",
@@ -4887,7 +5358,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:33a1bc03a363b474",
@@ -4947,7 +5424,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:4810b8211a28472f",
@@ -5007,7 +5490,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:499c757b8415387a",
@@ -5067,7 +5556,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:4f99015feaea28b6",
@@ -5127,7 +5622,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:60c10acf29f728b7",
@@ -5187,7 +5688,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:6850e93583aa17c4",
@@ -5247,7 +5754,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:754e99b345c33f97",
@@ -5307,7 +5820,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:79c5a1082d3bcf40",
@@ -5367,7 +5886,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:810d7ce291dc6706",
@@ -5427,7 +5952,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:876a9e7ad6463367",
@@ -5487,7 +6018,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:8fe6dfeb0d1d3db0",
@@ -5547,7 +6084,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:b2e7d6b9ed344349",
@@ -5607,7 +6150,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:b574575c6b389dcf",
@@ -5667,7 +6216,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:ba0e2e0bd07d8615",
@@ -5727,7 +6282,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:cfb265b48be5345f",
@@ -5787,7 +6348,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:d7c03b24c41227b7",
@@ -5847,7 +6414,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:e1de34722e09ac5f",
@@ -5907,7 +6480,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:e4d60bab5fc4a368",
@@ -5967,7 +6546,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:ed17aaa641931a96",
@@ -6027,7 +6612,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:ede06df0eb570483",
@@ -6087,7 +6678,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:f06b522cc5b24d2e",
@@ -6150,7 +6747,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1954:fc976a445852b003",
@@ -6210,7 +6814,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1954/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:063c6ea3c098a83d",
@@ -6270,7 +6880,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:080ba3e021334472",
@@ -6330,7 +6946,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:0ad9227fe27ffa5c",
@@ -6390,7 +7012,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:0f01912aa5d0dae7",
@@ -6450,7 +7078,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:14198d62cf031e71",
@@ -6510,7 +7144,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:20552cf114cc6a7b",
@@ -6573,7 +7213,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:2202b5632af52cfd",
@@ -6633,7 +7280,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:24d162f89e80ef6b",
@@ -6693,7 +7346,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:281576a6a811e865",
@@ -6753,7 +7412,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:2936bb36c435d962",
@@ -6813,7 +7478,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:3f72d02517e2b1f7",
@@ -6873,7 +7544,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:574002f56cc6817c",
@@ -6933,7 +7610,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:5c4ca0e515cf5769",
@@ -6993,7 +7676,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:5ca97a36206fdab1",
@@ -7053,7 +7742,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:658ed24dbdb13410",
@@ -7113,7 +7808,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:67e03c5f37b0f8de",
@@ -7173,7 +7874,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:6b36a7042a13b308",
@@ -7233,7 +7940,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:70c9773d045ef24c",
@@ -7293,7 +8006,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:73e80ed27a7e7624",
@@ -7353,7 +8072,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:7686895305f358e5",
@@ -7413,7 +8138,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:7816f376748b7bd7",
@@ -7473,7 +8204,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:785f611af9681158",
@@ -7533,7 +8270,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:84e29f19405b1bab",
@@ -7593,7 +8336,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:851cc1ec35174347",
@@ -7653,7 +8402,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:8e13fac5994a67a6",
@@ -7713,7 +8468,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:95448e30ca0a1e10",
@@ -7773,7 +8534,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:959d1bd1d168df9d",
@@ -7833,7 +8600,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:acdf224d73669edc",
@@ -7893,7 +8666,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:af17ddf467b8ce79",
@@ -7953,7 +8732,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:b0ccc6a4125c1ca1",
@@ -8013,7 +8798,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:b0f56e72d57c45f5",
@@ -8073,7 +8864,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:b71c25165e81cee1",
@@ -8133,7 +8930,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:b7f9ddb4c273a79e",
@@ -8193,7 +8996,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:e4d8d4bb65b49c00",
@@ -8253,7 +9062,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1958:f1b5b05176954a4b",
@@ -8313,7 +9128,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1958/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:053bae73db43e1b0",
@@ -8373,7 +9194,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:114f511f2bb5feae",
@@ -8433,7 +9260,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:1b081d8713e3d189",
@@ -8493,7 +9326,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:1b48a6c22e396168",
@@ -8553,7 +9392,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:246b09bee8a1982f",
@@ -8613,7 +9458,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:26ce633524ae2e0a",
@@ -8673,7 +9524,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:297d2d3e48a34fc3",
@@ -8733,7 +9590,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:2d5f4f44736f1167",
@@ -8793,7 +9656,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:314ccb1be4256861",
@@ -8853,7 +9722,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:4dad5405ba5162a0",
@@ -8913,7 +9788,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:4ffe66b3475bab66",
@@ -8973,7 +9854,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:598e2dbd56f6a1a6",
@@ -9033,7 +9920,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:6d026ee1873f7447",
@@ -9093,7 +9986,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:6dd6852d88605789",
@@ -9153,7 +10052,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:71d282bb30c11b8f",
@@ -9213,7 +10118,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:7c0a3824cf567b8d",
@@ -9273,7 +10184,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:81cf3c3c9b4dbb9a",
@@ -9333,7 +10250,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:82350e80acb2afb3",
@@ -9393,7 +10316,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:93de975743e6c44c",
@@ -9453,7 +10382,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:9665a28210f779cb",
@@ -9513,7 +10448,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:97976f972b352b3a",
@@ -9573,7 +10514,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:99e29e8c53710fa0",
@@ -9633,7 +10580,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:9a9ec683b389233c",
@@ -9696,7 +10649,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:9e3bfb45f50a07da",
@@ -9756,7 +10716,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:ae8a99c4a629a9ea",
@@ -9816,7 +10782,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:af53c0aad5d74162",
@@ -9876,7 +10848,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:b01aad5cd0e3bd5b",
@@ -9936,7 +10914,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:c81d98e34588f363",
@@ -9996,7 +10980,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:cae2a44937b97a2b",
@@ -10056,7 +11046,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:cfe2c9e639059eaa",
@@ -10116,7 +11112,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:dd1221d0a526eed0",
@@ -10176,7 +11178,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1962:ee0a7afc686812c1",
@@ -10236,7 +11244,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1962/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:005ecbdc076b883f",
@@ -10296,7 +11310,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:04b89916b2d6071c",
@@ -10356,7 +11376,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:05d1989ce7217daa",
@@ -10416,7 +11442,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:06a46c5b9589a1ec",
@@ -10476,7 +11508,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:153c54d54b08f2f9",
@@ -10536,7 +11574,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:19e2aa5bc01ebc99",
@@ -10632,6 +11676,13 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
     ]
   },
   {
@@ -10724,6 +11775,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -10784,7 +11841,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:3367dbcbbed5ad9b",
@@ -10844,7 +11907,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:4b1533277d7f1c24",
@@ -10904,7 +11973,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:4f96505a4c3b1569",
@@ -10964,7 +12039,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:71efdaae5094707d",
@@ -11024,7 +12105,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:746d576d19eeb4ef",
@@ -11084,7 +12171,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:829f0f3b191debc3",
@@ -11144,7 +12237,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:8a8fcf62d9d1f39a",
@@ -11204,7 +12303,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:8b23eda3468a721e",
@@ -11264,7 +12369,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:8e13c4dc54953b19",
@@ -11324,7 +12435,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:90af5d3a6eddb8b9",
@@ -11384,7 +12501,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:9ac70aacd08a4cc4",
@@ -11444,7 +12567,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:9dc0923af8158937",
@@ -11504,7 +12633,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:a937b0b326370042",
@@ -11564,7 +12699,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:aeeb6ddb75277157",
@@ -11624,7 +12765,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:b0d61092826958eb",
@@ -11684,7 +12831,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:ba1ab149cdbbf6c8",
@@ -11744,7 +12897,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:bb48bd216a5a1e05",
@@ -11804,7 +12963,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:c115a932c818acb9",
@@ -11864,7 +13029,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:c5a0985fb26a3424",
@@ -11924,7 +13095,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:c7e3a6f1b658d84d",
@@ -11984,7 +13161,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:d5803912796f2432",
@@ -12044,7 +13227,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:ddeb0d5d90df6fe0",
@@ -12104,7 +13293,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:f2b16ea78adad8cf",
@@ -12164,7 +13359,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1966:f8bf83a2ebe8c1ab",
@@ -12224,7 +13425,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1966/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:06adcb1b64560ff1",
@@ -12284,7 +13491,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:0cf80ba076185712",
@@ -12344,7 +13557,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:0eedba04f0aa27b5",
@@ -12404,7 +13623,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:1742bd3d1c7c3ca4",
@@ -12464,7 +13689,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:2ee3a637b4f1bc63",
@@ -12524,7 +13755,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:37677c87924c97e5",
@@ -12584,7 +13821,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:3e03c56844298962",
@@ -12644,7 +13887,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:40f90cf99562be63",
@@ -12704,7 +13953,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:45c24283836e6492",
@@ -12764,7 +14019,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:4ce6ed390e54e7ea",
@@ -12824,7 +14085,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:4cf6d582d7b6d627",
@@ -12884,7 +14151,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:4f21afd7adda3859",
@@ -12944,7 +14217,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:587480a968af4199",
@@ -13004,7 +14283,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:5dac0834ddcef1ed",
@@ -13064,7 +14349,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:5e9a7d7b9b350769",
@@ -13124,7 +14415,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:708efa1125481a3b",
@@ -13184,7 +14481,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:7f019dc3370deb62",
@@ -13244,7 +14547,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:800b684123e7b332",
@@ -13304,7 +14613,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:834c4aeb4172d359",
@@ -13364,7 +14679,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:9a64a9ba9862ee5b",
@@ -13424,7 +14745,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:a149ab0951d09775",
@@ -13484,7 +14811,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:a5006dcd52ae6496",
@@ -13544,7 +14877,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:a797fcdeb7df7828",
@@ -13604,7 +14943,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:a9bafcbb6807e769",
@@ -13664,7 +15009,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:a9dc3b84b01cbadf",
@@ -13724,7 +15075,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:aedf25d3a8148fba",
@@ -13784,7 +15141,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:c3b72ce222a47bc0",
@@ -13847,7 +15210,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:c41051f1cb37ae65",
@@ -13907,7 +15277,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:c6d38593423edb7d",
@@ -13967,7 +15343,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:d31876aa179f873a",
@@ -14027,7 +15409,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:db6d1ba556d59829",
@@ -14087,7 +15475,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1970:f37019403073fd20",
@@ -14147,7 +15541,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1970/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:0460c8811f51d1d1",
@@ -14207,7 +15607,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:0977216c6477565f",
@@ -14267,7 +15673,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:0a65028f6c195173",
@@ -14327,7 +15739,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:13eb686b63916a54",
@@ -14387,7 +15805,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:21dc3d8a2e435d2c",
@@ -14447,7 +15871,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:2db8938bca41fd4a",
@@ -14507,7 +15937,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:3914c3302ebf0753",
@@ -14567,7 +16003,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:3f694c03dd646572",
@@ -14630,7 +16072,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:43bc958fbd623143",
@@ -14690,7 +16139,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:4a10c422a4f0de8e",
@@ -14750,7 +16205,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:5109711ae521221b",
@@ -14810,7 +16271,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:55e188a7f4269d59",
@@ -14870,7 +16337,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:6415098b3f2ffafc",
@@ -14930,7 +16403,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:661dc2e510824ef5",
@@ -14990,7 +16469,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:6629581cf4ba6fc0",
@@ -15050,7 +16535,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:679873e43687d6b4",
@@ -15110,7 +16601,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:6d50f1020037e6dd",
@@ -15170,7 +16667,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:7673b9d5a931f634",
@@ -15230,7 +16733,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:7a09fd0a2d1a9a71",
@@ -15290,7 +16799,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:7b9412b84a3541b3",
@@ -15350,7 +16865,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:81952e74a4b60361",
@@ -15410,7 +16931,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:8276cd69bec67726",
@@ -15470,7 +16997,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:82ca480a996a06e2",
@@ -15530,7 +17063,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:83dbce46c4150cb0",
@@ -15590,7 +17129,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:8b56b59f40c55053",
@@ -15650,7 +17195,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:8e62d1f9ac7a6dfa",
@@ -15710,7 +17261,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:91cff403ff9b7171",
@@ -15770,7 +17327,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:94e5a8d6b42a6c89",
@@ -15830,7 +17393,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:9cd624b6d0977372",
@@ -15890,7 +17459,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:b3ca47b34bfb5998",
@@ -15950,7 +17525,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:b8ac3315224d6a1a",
@@ -16010,7 +17591,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:c140f26fff430dff",
@@ -16070,7 +17657,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:c9d46ca51c041c31",
@@ -16130,7 +17723,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:d1c4a9ecdcdfa1cf",
@@ -16190,7 +17789,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:fb948f4cc8ebf236",
@@ -16250,7 +17855,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:fbcd0d0d1fbeba60",
@@ -16310,7 +17921,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:fd78805c1dacb1e0",
@@ -16370,7 +17987,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1974:ff73a57469838998",
@@ -16430,7 +18053,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1974/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:0a56b189f8a3ea00",
@@ -16490,7 +18119,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:1029f9b58b7e926d",
@@ -16550,7 +18185,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:152ce6022912a159",
@@ -16610,7 +18251,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:191436ac578467bc",
@@ -16670,7 +18317,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:197355e1ad943e1b",
@@ -16730,7 +18383,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:1ca890803411f6b4",
@@ -16790,7 +18449,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:1f7166e3374535de",
@@ -16850,7 +18515,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:24b209b7058fdb60",
@@ -16910,7 +18581,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:38aa691431d9db98",
@@ -16970,7 +18647,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:3923100fe3085c82",
@@ -17030,7 +18713,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:39970630411fc51f",
@@ -17090,7 +18779,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:3a9633e219be43b0",
@@ -17150,7 +18845,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:3bb0338d3eb79279",
@@ -17210,7 +18911,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:3bed087e24e0d5fb",
@@ -17270,7 +18977,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:3d5c24ec3f7778e4",
@@ -17330,7 +19043,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:43232e064962ab55",
@@ -17390,7 +19109,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:4ff4d1d54a050ddb",
@@ -17450,7 +19175,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:5c7cfeaffe1d0e62",
@@ -17510,7 +19241,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:6022340e612c8556",
@@ -17570,7 +19307,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:6421b2d3b3578e5d",
@@ -17630,7 +19373,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:75f387696d7266fa",
@@ -17690,7 +19439,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:7c15f4f0c1c3a011",
@@ -17750,7 +19505,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:7f02c7046b13ca36",
@@ -17810,7 +19571,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:8117a0ff95b33706",
@@ -17870,7 +19637,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:888c5f4ce7ba8d12",
@@ -17930,7 +19703,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:907d1c7d468c4643",
@@ -17990,7 +19769,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:9b5fd5610763d34b",
@@ -18050,7 +19835,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:9e6914a4e2c61b14",
@@ -18110,7 +19901,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:b1f5bc0ad1ab144f",
@@ -18170,7 +19967,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:c205eb48bf6c6723",
@@ -18230,7 +20033,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:c3d526a7e0c2ffc6",
@@ -18290,7 +20099,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:c4c16c439a9e1793",
@@ -18350,7 +20165,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:c61271f13d073935",
@@ -18410,7 +20231,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:c78bf7eaa2d85d26",
@@ -18470,7 +20297,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:d479544c336f7c65",
@@ -18530,7 +20363,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:da815e900e5c5028",
@@ -18590,7 +20429,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:eeb7019023d36d3b",
@@ -18653,7 +20498,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1978:fff19b25a1124123",
@@ -18713,7 +20565,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1978/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:020e420c8ba916b5",
@@ -18773,7 +20631,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:094a230a4465e89c",
@@ -18833,7 +20697,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:1375084545e0046c",
@@ -18893,7 +20763,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:141fbc3d81d1f595",
@@ -18953,7 +20829,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:1b839e80b2ab6aab",
@@ -19013,7 +20895,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:20395754c072f313",
@@ -19073,7 +20961,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:207fcf2efbccc7e4",
@@ -19133,7 +21027,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:28b0e7a31fe17bef",
@@ -19193,7 +21093,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:2b11586db154e17a",
@@ -19253,7 +21159,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:2d4c35f0c5d7ed58",
@@ -19313,7 +21225,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:2dfab0479bff24df",
@@ -19373,7 +21291,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:32b0c70f16925e2f",
@@ -19433,7 +21357,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:3bef62d0ff390a7e",
@@ -19493,7 +21423,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:3cb9f06575cf679f",
@@ -19553,7 +21489,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:3de2ef07c40cb31c",
@@ -19613,7 +21555,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:3e846efd1ede3772",
@@ -19673,7 +21621,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:4a2567b70ca89214",
@@ -19736,7 +21690,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:4bef5df85033fc23",
@@ -19796,7 +21757,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:4d77b0d54fcb456c",
@@ -19856,7 +21823,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:515f15920ec066f3",
@@ -19916,7 +21889,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:51c384aab1f8e820",
@@ -19976,7 +21955,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:53ee8dcdcd187330",
@@ -20036,7 +22021,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:5f6014f66f7a1542",
@@ -20096,7 +22087,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:66f1a6dc7aa82149",
@@ -20156,7 +22153,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:68283f014f1a8a45",
@@ -20216,7 +22219,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:68d1a70cbd417b9d",
@@ -20276,7 +22285,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:6acbf4170775f548",
@@ -20336,7 +22351,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:70878a17f30e8fea",
@@ -20396,7 +22417,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:7374dc35dccf1095",
@@ -20456,7 +22483,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:7657b49d629f4ed4",
@@ -20516,7 +22549,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:780517b14a13c907",
@@ -20576,7 +22615,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:7c0f9eee222baaa8",
@@ -20636,7 +22681,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:7ef5e33013c2f4bc",
@@ -20696,7 +22747,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:803cd8d002051e3c",
@@ -20756,7 +22813,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:8f42d98efabe16b3",
@@ -20816,7 +22879,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:a17a1967757ede51",
@@ -20876,7 +22945,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:a1c1f8f2a962dbbf",
@@ -20936,7 +23011,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:b05b7404da5f625c",
@@ -20996,7 +23077,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:b11a2fab15244eb2",
@@ -21056,7 +23143,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:b615cead2a5f6d36",
@@ -21116,7 +23209,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:b7f8d9e894af903d",
@@ -21176,7 +23275,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:bc241c2adaab629d",
@@ -21236,7 +23341,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:bcea190bae3ad9b6",
@@ -21296,7 +23407,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:c25f402bc2b5455f",
@@ -21356,7 +23473,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:c45e3080714562b6",
@@ -21416,7 +23539,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:c4ecb5f1965715c6",
@@ -21476,7 +23605,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:d7e9debf15bd1fe4",
@@ -21536,7 +23671,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:e652dbbc5946eda3",
@@ -21596,7 +23737,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:ea0572d158d07044",
@@ -21656,7 +23803,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:ec9ed74c10575470",
@@ -21716,7 +23869,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:f7d9c7822eb5a973",
@@ -21776,7 +23935,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1982:faff68ebae646880",
@@ -21836,7 +24001,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1982/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:086a685cb113b8cf",
@@ -21896,7 +24067,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:0a4282da26800383",
@@ -21956,7 +24133,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:12d68b750f57fba3",
@@ -22016,7 +24199,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:141ae392c15f1344",
@@ -22076,7 +24265,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:1a01fefe82b12c63",
@@ -22172,6 +24367,13 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
     ]
   },
   {
@@ -22232,7 +24434,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:293da4a53cfdb190",
@@ -22292,7 +24500,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:2b8f495aa11ac1bc",
@@ -22352,7 +24566,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:2c11e304c14ee778",
@@ -22412,7 +24632,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:2e7eb73e37ca9170",
@@ -22472,7 +24698,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:2f3333163b9c94e6",
@@ -22532,7 +24764,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:31473e81c1ce3318",
@@ -22624,6 +24862,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -22684,7 +24928,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:4067a56e7358d2c5",
@@ -22744,7 +24994,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:4476dd41cd327b17",
@@ -22804,7 +25060,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:4997ce9888b9f2e8",
@@ -22864,7 +25126,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:4a18870df387b31b",
@@ -22924,7 +25192,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:50b2781b012ceb51",
@@ -22984,7 +25258,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:512c0e43d30c6616",
@@ -23044,7 +25324,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:61aa8feb0d8e770b",
@@ -23104,7 +25390,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:63f58e88d670a1d1",
@@ -23164,7 +25456,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:6429afff874536ca",
@@ -23224,7 +25522,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:68ca719fd1308c73",
@@ -23284,7 +25588,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:6e70b2d1bd69aede",
@@ -23344,7 +25654,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:721801ab1c8fb22c",
@@ -23404,7 +25720,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:7550353c31046449",
@@ -23464,7 +25786,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:811dd7d890648fef",
@@ -23524,7 +25852,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:81e2d2f178ed1776",
@@ -23584,7 +25918,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:8308d327f34114a5",
@@ -23644,7 +25984,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:83fc67b3c793ba12",
@@ -23704,7 +26050,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:84eb68f777cb5f7f",
@@ -23764,7 +26116,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:8781c26ad1726fe3",
@@ -23824,7 +26182,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:8c5dbb54cccb7722",
@@ -23884,7 +26248,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:953f1b1f87046efd",
@@ -23944,7 +26314,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:965fa1adbedb6f98",
@@ -24004,7 +26380,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:966e800767dce9cf",
@@ -24064,7 +26446,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:967eb45fe6129420",
@@ -24124,7 +26512,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:a426b8b3a2c4fa82",
@@ -24184,7 +26578,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:a5bd10690122a164",
@@ -24244,7 +26644,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:a6c73d81bfe9c43b",
@@ -24304,7 +26710,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:abef82da3b3bcd73",
@@ -24364,7 +26776,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:ba8fe9b5eb7d5f18",
@@ -24424,7 +26842,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:be1c6acc017249d3",
@@ -24484,7 +26908,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:c4a22910062defd8",
@@ -24544,7 +26974,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:d48a05d66f296d66",
@@ -24604,7 +27040,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:d7655262d02b9f1d",
@@ -24664,7 +27106,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:e4329bbfc9c13303",
@@ -24724,7 +27172,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:e888f101fbf8a14b",
@@ -24784,7 +27238,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:ed02e5a02eca675d",
@@ -24844,7 +27304,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:f77113e8267e9ce4",
@@ -24904,7 +27370,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:f7a5e3c2dddac158",
@@ -24964,7 +27436,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1986:fc651252471d8fc7",
@@ -25024,7 +27502,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1986/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:05dd6898d1189864",
@@ -25084,7 +27568,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:0820f993411282e2",
@@ -25144,7 +27634,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:0b1572a5a5a6d595",
@@ -25204,7 +27700,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:0b5753bbed28512e",
@@ -25264,7 +27766,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:0c36e949b1265c53",
@@ -25324,7 +27832,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:0cf8c9275a3b33fe",
@@ -25384,7 +27898,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:1c3695026e715a13",
@@ -25444,7 +27964,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:276e1e611a08c4d8",
@@ -25504,7 +28030,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:277626c84a72dac0",
@@ -25564,7 +28096,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:27822a8789e6951a",
@@ -25624,7 +28162,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:27bc781631f3ff87",
@@ -25687,7 +28231,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:2c69379d0900ae3b",
@@ -25747,7 +28298,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:37aaf2b5083b92f3",
@@ -25807,7 +28364,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:3bda98b54e40ea66",
@@ -25867,7 +28430,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:40dd65cd75fa1e07",
@@ -25927,7 +28496,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:449a6d3a732d5f6e",
@@ -25987,7 +28562,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:4e0cb66e18d17cc2",
@@ -26047,7 +28628,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:55345213b0d07f04",
@@ -26107,7 +28694,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:5cd297956089da8e",
@@ -26167,7 +28760,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:5edda2aeb8e2ad6e",
@@ -26227,7 +28826,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:6014a38fef7e20b4",
@@ -26287,7 +28892,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:60274ec5de1d24e5",
@@ -26347,7 +28958,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:676d9fafee2372d9",
@@ -26407,7 +29024,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:6cc13aebb69e4435",
@@ -26467,7 +29090,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:6dc65ac94eaa9b4a",
@@ -26527,7 +29156,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:6ec00237745df8bf",
@@ -26587,7 +29222,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:7409fc11245a569d",
@@ -26647,7 +29288,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:7869f68a71dc4e8c",
@@ -26707,7 +29354,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:82bb73fa7e8c673e",
@@ -26767,7 +29420,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:85ab33da48417b7d",
@@ -26827,7 +29486,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:92c853f51798e0ec",
@@ -26887,7 +29552,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:98aba9b394b74781",
@@ -26947,7 +29618,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:9b5c2fa678bafa74",
@@ -27007,7 +29684,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:9bc84c7843024864",
@@ -27067,7 +29750,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:9bd751bfbe1db20a",
@@ -27127,7 +29816,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:9c996af16b1d4570",
@@ -27187,7 +29882,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:acec1044a3ddbb9c",
@@ -27247,7 +29948,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:ae2ff2d362c23fc0",
@@ -27307,7 +30014,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:ae9b9a16c5167ebf",
@@ -27367,7 +30080,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:b2dbe82c9a144842",
@@ -27427,7 +30146,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:b48757caa11e351b",
@@ -27487,7 +30212,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:b5a6d1fa23820ca3",
@@ -27547,7 +30278,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:c0c31463aeead0d0",
@@ -27607,7 +30344,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:c4567f4c20e038dc",
@@ -27667,7 +30410,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:c71073df94ff6a81",
@@ -27727,7 +30476,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:ccf7d2736e8802b0",
@@ -27787,7 +30542,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:cd36b3d04e3e0bc6",
@@ -27847,7 +30608,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:d4e44fe7e0561cde",
@@ -27907,7 +30674,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:d680a444c021a3c3",
@@ -27967,7 +30740,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:f1ad50e1fdd56667",
@@ -28027,7 +30806,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:f272ce885b0eec79",
@@ -28087,7 +30872,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1990:f6bb70a30776bc6e",
@@ -28147,7 +30938,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1990/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:013cb2a7ab27b259",
@@ -28207,7 +31004,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:02e131342df2885e",
@@ -28267,7 +31070,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:05a063833f210050",
@@ -28327,7 +31136,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:05e5635fa6446cf3",
@@ -28387,7 +31202,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:0858b732894df07e",
@@ -28447,7 +31268,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:0d809d37c0bc158f",
@@ -28507,7 +31334,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:0ef51e1e19d2344a",
@@ -28567,7 +31400,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:1166026a5c65dbc4",
@@ -28630,7 +31469,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:1b5dd955bc7c0b3f",
@@ -28690,7 +31536,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:1e05496adb2acf19",
@@ -28750,7 +31602,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:241dab4c351c41b9",
@@ -28810,7 +31668,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:282b409d55bb99af",
@@ -28870,7 +31734,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:2c909c855a29edae",
@@ -28930,7 +31800,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:33a72b8c430cd3c7",
@@ -28990,7 +31866,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:3d73d333cc863b5e",
@@ -29050,7 +31932,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:40dd70e68e68d059",
@@ -29110,7 +31998,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:47e3dcdec070e769",
@@ -29170,7 +32064,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:544ddeef71edb3d5",
@@ -29230,7 +32130,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:54c0bda6d59da767",
@@ -29290,7 +32196,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:55c7fcb1ef1a7330",
@@ -29350,7 +32262,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:5a763800f9922bc6",
@@ -29410,7 +32328,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:605fffdcdc8b3ce5",
@@ -29470,7 +32394,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:62a749ebb845ddf4",
@@ -29530,7 +32460,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:677580fd16fb4d61",
@@ -29590,7 +32526,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:69cd865f9b385ab2",
@@ -29650,7 +32592,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:6c1f5c3260a52fc5",
@@ -29710,7 +32658,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:7338024dbfdeee12",
@@ -29770,7 +32724,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:748d8dd3939f0b99",
@@ -29830,7 +32790,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:79a1e01dd59581f2",
@@ -29890,7 +32856,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:8092b1ce5ae357cf",
@@ -29950,7 +32922,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:8a54a7b6c090e6c1",
@@ -30010,7 +32988,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:8cfcbe32ba0144aa",
@@ -30070,7 +33054,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:8f900435cb860916",
@@ -30130,7 +33120,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:94ebc5614a57fce3",
@@ -30190,7 +33186,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:97f658079076ef8f",
@@ -30250,7 +33252,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:9ce377ddfad9e902",
@@ -30310,7 +33318,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:a290e7663fe2949e",
@@ -30370,7 +33384,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:a5bc177d651c3a72",
@@ -30430,7 +33450,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:a5d568c3e2caa6f0",
@@ -30490,7 +33516,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:a911142abdb117b2",
@@ -30550,7 +33582,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:a9738526a10fb2d6",
@@ -30610,7 +33648,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:b1a2c71e0f8c943d",
@@ -30670,7 +33714,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:b5aff1b9b91aa99d",
@@ -30730,7 +33780,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:bb611e40a090e8c9",
@@ -30790,7 +33846,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:bd127784f6ad3339",
@@ -30850,7 +33912,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:c73b3f3a194d5aeb",
@@ -30910,7 +33978,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:d1f894680fa340bb",
@@ -30970,7 +34044,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:d7fd6b5000f6da01",
@@ -31030,7 +34110,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:dd2d83ab7e4e9c35",
@@ -31090,7 +34176,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:deb288d794128db2",
@@ -31150,7 +34242,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:e45d27fc14b0df6f",
@@ -31210,7 +34308,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1994:fea32310e7286578",
@@ -31270,7 +34374,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1994/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:005c35dd89c90471",
@@ -31330,7 +34440,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:00ed82ac9642fbc3",
@@ -31390,7 +34506,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:068d7fbc61f74f58",
@@ -31450,7 +34572,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:0a60d95730cbb7e0",
@@ -31510,7 +34638,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:0c90c263f212d2fc",
@@ -31570,7 +34704,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:10a08b46da40d955",
@@ -31630,7 +34770,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:11a5b410d0b11842",
@@ -31690,7 +34836,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:12f7dd7534da73e8",
@@ -31750,7 +34902,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:33557cd46b7d4c93",
@@ -31810,7 +34968,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:39e6eb43b8b3eed7",
@@ -31870,7 +35034,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:3cfb53876a661435",
@@ -31930,7 +35100,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:3fc051a448fdf0a4",
@@ -31990,7 +35166,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:40a759fe3bb847d3",
@@ -32050,7 +35232,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:476abc782a98634f",
@@ -32110,7 +35298,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:486205de0d15040d",
@@ -32170,7 +35364,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:4d5f12ebae177ed7",
@@ -32230,7 +35430,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:4eadbeb8f79722ec",
@@ -32290,7 +35496,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:590f3af660530127",
@@ -32350,7 +35562,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:5a250e5f2142851c",
@@ -32410,7 +35628,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:615cc63a4ae34d64",
@@ -32470,7 +35694,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:639fa45f6147a264",
@@ -32530,7 +35760,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:6801282764416c12",
@@ -32590,7 +35826,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:69259ebaa1f12751",
@@ -32650,7 +35892,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:6a2275664cea2f1d",
@@ -32710,7 +35958,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:6a9f0706155d4d5b",
@@ -32770,7 +36024,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:6e2ccaf6b8e428ae",
@@ -32830,7 +36090,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:703ebc9ba23941a2",
@@ -32890,7 +36156,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:70c57a876f7af87b",
@@ -32950,7 +36222,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:713bebaa544db5cd",
@@ -33010,7 +36288,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:71592c06898952d9",
@@ -33070,7 +36354,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:742a93f6daae97e9",
@@ -33130,7 +36420,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:7625d3693ccb43d2",
@@ -33190,7 +36486,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:7c1c5f87f5c4a580",
@@ -33250,7 +36552,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:80c657e01ba6a75c",
@@ -33310,7 +36618,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:84b7cb08b9b0c2d9",
@@ -33370,7 +36684,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:85bbd0285ddb9fa1",
@@ -33430,7 +36750,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:86b781292d83eb6c",
@@ -33490,7 +36816,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:88433f1ac1504df2",
@@ -33550,7 +36882,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:8a3be6ad4e1cdbac",
@@ -33610,7 +36948,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:917826a3f14df586",
@@ -33670,7 +37014,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:9f0e8753808b6dfa",
@@ -33733,7 +37083,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:a078f79122f1a128",
@@ -33793,7 +37150,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:a0b0357b5300d554",
@@ -33853,7 +37216,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:afd5487d62db6889",
@@ -33913,7 +37282,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:afd71a6f4f224cd5",
@@ -33973,7 +37348,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:b7cf85178393560e",
@@ -34033,7 +37414,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:b867d1b4dd0abc1e",
@@ -34093,7 +37480,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:c4a85210242d108f",
@@ -34153,7 +37546,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:c5d5ab68940cc783",
@@ -34213,7 +37612,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:c65c88e30e6db46e",
@@ -34273,7 +37678,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:cc93542c8a016045",
@@ -34333,7 +37744,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:d3fcb71916aef972",
@@ -34393,7 +37810,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:d4ee06a42003e6aa",
@@ -34453,7 +37876,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:da7989130811d8de",
@@ -34513,7 +37942,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:db6bcc81781eaa5a",
@@ -34573,7 +38008,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:dbc8ea01d68f1be0",
@@ -34633,7 +38074,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:e61456f1bd058e9f",
@@ -34693,7 +38140,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:e8af234dc47d98f6",
@@ -34753,7 +38206,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:eb14160ac46bc646",
@@ -34813,7 +38272,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:f2c6767aa05fc79a",
@@ -34873,7 +38338,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:f495c9a20a8d7a24",
@@ -34933,7 +38404,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:f620a015626350b1",
@@ -34993,7 +38470,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:fa82ea57ad60c696",
@@ -35053,7 +38536,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/1998:fc4f15ef07e48059",
@@ -35113,7 +38602,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/1998/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:08334a8a47a4218f",
@@ -35176,7 +38671,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:1935b5de7ca1f0a7",
@@ -35236,7 +38738,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:19378f719892af9f",
@@ -35296,7 +38804,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:1a00fa36683c3c76",
@@ -35356,7 +38870,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:1e02f873727530f0",
@@ -35416,7 +38936,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:1e309f0afddc88bb",
@@ -35476,7 +39002,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:1e47fabcf57d0ed8",
@@ -35536,7 +39068,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:2100905751e3a840",
@@ -35596,7 +39134,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:22c3bd648eccc77e",
@@ -35656,7 +39200,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:2477cd52fa64bfdd",
@@ -35716,7 +39266,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:27cf622c0e4f5504",
@@ -35776,7 +39332,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:28bc845a646393c2",
@@ -35836,7 +39398,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:29ca5c0c2bf465d5",
@@ -35896,7 +39464,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:2b786a8880efcf0e",
@@ -35956,7 +39530,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:36564e414fe2e8d3",
@@ -36016,7 +39596,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:3ae932eec932f34b",
@@ -36076,7 +39662,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:3d140a907c494684",
@@ -36136,7 +39728,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:3d237b50612a92d8",
@@ -36196,7 +39794,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:4979720c63bb3da1",
@@ -36256,7 +39860,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:4c0bca9588bc5349",
@@ -36316,7 +39926,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:50e6ea16885a5a6f",
@@ -36376,7 +39992,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:5219ac62f070128e",
@@ -36436,7 +40058,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:532d0a1724a624aa",
@@ -36496,7 +40124,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:59ea0c0ee9acab36",
@@ -36556,7 +40190,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:5d0ec4b136830354",
@@ -36616,7 +40256,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:6198ecc9fa9bc975",
@@ -36676,7 +40322,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:6b25f361700ee2ad",
@@ -36736,7 +40388,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:6f917eb65659b4c4",
@@ -36796,7 +40454,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:718489af332958d0",
@@ -36856,7 +40520,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:726573f1c5c7e457",
@@ -36916,7 +40586,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:74579234e8f69648",
@@ -36976,7 +40652,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:76479cdcb87283d6",
@@ -37036,7 +40718,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:7a6f1e2c5ed9164b",
@@ -37096,7 +40784,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:7ac95d5b1b4eeac4",
@@ -37156,7 +40850,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:7fbd7059daf31d6e",
@@ -37216,7 +40916,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:8db825ac4eb3d924",
@@ -37276,7 +40982,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:9197d9a14a025210",
@@ -37336,7 +41048,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:91def763d33d5bb2",
@@ -37396,7 +41114,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:982d608fa6161686",
@@ -37456,7 +41180,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:9caeec58a3e29c8e",
@@ -37516,7 +41246,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:9e096f4bf5a1a4c2",
@@ -37576,7 +41312,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:a753defdfbdbf148",
@@ -37636,7 +41378,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:b0b7653bc1ccc74b",
@@ -37696,7 +41444,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:b4a4c16e88c586b4",
@@ -37756,7 +41510,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:b985aead1d811526",
@@ -37816,7 +41576,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:bdcaaf48120b9a27",
@@ -37876,7 +41642,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:c63a2014ce960e81",
@@ -37936,7 +41708,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:c82de0eadac051e1",
@@ -37996,7 +41774,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:c917009bf1aae729",
@@ -38056,7 +41840,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:c9e6cd929f78dab7",
@@ -38116,7 +41906,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:cae2a6d536b60174",
@@ -38176,7 +41972,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:cb503ddbd34c7d05",
@@ -38236,7 +42038,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:d0eaf485d54a4134",
@@ -38296,7 +42104,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:da4a8caaf994d12f",
@@ -38356,7 +42170,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:da4cbbb994e434bb",
@@ -38416,7 +42236,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:de219b277232c9ad",
@@ -38476,7 +42302,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:df51ee281b72c81b",
@@ -38536,7 +42368,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:e560451259d1c494",
@@ -38596,7 +42434,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:e64c0bf92c560b74",
@@ -38656,7 +42500,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:ed3beee137de3de1",
@@ -38716,7 +42566,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:f1835efd9f693504",
@@ -38776,7 +42632,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:f591d8a2cfb84e82",
@@ -38836,7 +42698,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:f9487f92a57e37da",
@@ -38896,7 +42764,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2002:fbb1e224db631079",
@@ -38956,7 +42830,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2002/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:0816a3bb084494fe",
@@ -39016,7 +42896,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:09a8e03ae5b7271f",
@@ -39076,7 +42962,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:10b2320aa1ee2a28",
@@ -39136,7 +43028,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:12f739ae8b64f30f",
@@ -39196,7 +43094,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:166302e58818498a",
@@ -39256,7 +43160,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:1685a5ce0012f130",
@@ -39316,7 +43226,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:19a041446db87bde",
@@ -39376,7 +43292,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:24b664251fb32a28",
@@ -39436,7 +43358,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:25f66ec7b5d6a655",
@@ -39496,7 +43424,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:266bb4a5a9e86926",
@@ -39556,7 +43490,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:26c3935ec1339d45",
@@ -39616,7 +43556,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:2a1625a004162839",
@@ -39676,7 +43622,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:2a646b26171484a1",
@@ -39736,7 +43688,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:2c4a6422aa44b296",
@@ -39796,7 +43754,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:2f17fb9a1c126f5a",
@@ -39856,7 +43820,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:318a12ee52f82ccc",
@@ -39916,7 +43886,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:33c7ea0b6d59b08c",
@@ -39976,7 +43952,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:359516e081262bce",
@@ -40036,7 +44018,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:3932094088dac8e5",
@@ -40096,7 +44084,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:416c49b030089b6a",
@@ -40156,7 +44150,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:538a149adbbb9f9c",
@@ -40216,7 +44216,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:54747995b16d9c5c",
@@ -40276,7 +44282,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:5d2974fc762b7a37",
@@ -40336,7 +44348,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:64876c9ba9e737c4",
@@ -40396,7 +44414,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:657822b852c1fa26",
@@ -40456,7 +44480,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:6b074c3f4a68a72c",
@@ -40516,7 +44546,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:6cd54ca04e345499",
@@ -40576,7 +44612,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:6fa6a6bdf25a13ad",
@@ -40639,7 +44681,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:6ffc618f8992ab11",
@@ -40699,7 +44748,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:720ae4aa516b197f",
@@ -40759,7 +44814,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:74c0a67c1e35aa7b",
@@ -40819,7 +44880,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:78f1e87919715117",
@@ -40879,7 +44946,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:7a4b5cb9f1c74c47",
@@ -40939,7 +45012,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:898c6a8106814a9c",
@@ -40999,7 +45078,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:92b65ac80376d7d1",
@@ -41059,7 +45144,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:96f0d9f4a14cb723",
@@ -41119,7 +45210,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:98186c22536d5c1e",
@@ -41179,7 +45276,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:99770bc8999540de",
@@ -41239,7 +45342,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:a38862f6aafc5ebe",
@@ -41299,7 +45408,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:a456ce96c4cbaa4a",
@@ -41359,7 +45474,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:a9be14de73bc7c04",
@@ -41419,7 +45540,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:af1c2de74937a5f2",
@@ -41479,7 +45606,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:b681d309ee2a6342",
@@ -41539,7 +45672,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:b84ca67d00b6a4ff",
@@ -41599,7 +45738,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:ba8a370d66f7c3f7",
@@ -41659,7 +45804,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:bd075be1654c7213",
@@ -41719,7 +45870,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:bd2807ad47859c61",
@@ -41779,7 +45936,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:be8c7a5dff6d69a3",
@@ -41839,7 +46002,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:c2066a30f2cc6e78",
@@ -41899,7 +46068,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:c85f389e50e43fa6",
@@ -41959,7 +46134,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:ca83bf1c9a6ac49b",
@@ -42019,7 +46200,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:caf04035010436e9",
@@ -42079,7 +46266,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:cfe06b24e85c6df1",
@@ -42139,7 +46332,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:d89bda7b736e772f",
@@ -42199,7 +46398,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:dc1926d6ee04440a",
@@ -42259,7 +46464,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:dd8a610af7d6057f",
@@ -42319,7 +46530,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:e0faac7350325c53",
@@ -42379,7 +46596,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:eeca49ef0159d61f",
@@ -42439,7 +46662,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:eee59ee7b7f07190",
@@ -42499,7 +46728,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:efc43d09cd75ea89",
@@ -42559,7 +46794,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:f757c76629f20bbe",
@@ -42619,7 +46860,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:f8835713d75f3f86",
@@ -42679,7 +46926,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:fa3739912e390df4",
@@ -42739,7 +46992,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2006:fc7e0cdc86b9faaf",
@@ -42799,7 +47058,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2006/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:012bae541036b2a6",
@@ -42859,7 +47124,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:0298461581757814",
@@ -42919,7 +47190,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:02e5449165680da6",
@@ -42979,7 +47256,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:0b7c81e2488e6be3",
@@ -43039,7 +47322,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:0e837a1344975384",
@@ -43099,7 +47388,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:0e99ff0d54432b62",
@@ -43159,7 +47454,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:1217518c35954c87",
@@ -43219,7 +47520,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:13ea7ece18d74df1",
@@ -43279,7 +47586,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:13ff13405dbecee9",
@@ -43339,7 +47652,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:1f2619a1a23afb10",
@@ -43399,7 +47718,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:219ed176d33646f2",
@@ -43459,7 +47784,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:2237b6cf00215c4a",
@@ -43519,7 +47850,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:238afb0772d4b1a3",
@@ -43579,7 +47916,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:2ff461e134dc54d6",
@@ -43642,7 +47985,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:354a043fe4aecf2f",
@@ -43702,7 +48052,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:3c61fca1c0e58218",
@@ -43762,7 +48118,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:4ac5f7b539bebd72",
@@ -43822,7 +48184,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:4c011ca955bc4950",
@@ -43882,7 +48250,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:4efabeb3a522a814",
@@ -43942,7 +48316,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:5289b15db08fcbc7",
@@ -44002,7 +48382,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:566635baca78608c",
@@ -44062,7 +48448,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:5e7cc4992e2bd2e6",
@@ -44122,7 +48514,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:63ab8b6651275d8d",
@@ -44182,7 +48580,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:651051a38b83c86b",
@@ -44242,7 +48646,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:687bfe7867da191a",
@@ -44302,7 +48712,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:6af7397b63395612",
@@ -44362,7 +48778,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:793d95718ed055d9",
@@ -44422,7 +48844,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:7c60eee68cd238f2",
@@ -44482,7 +48910,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:7ecda1da5b890b71",
@@ -44542,7 +48976,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:7ff4f3cf8f499814",
@@ -44602,7 +49042,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:84786f59c31bca54",
@@ -44662,7 +49108,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:88439d9de205b410",
@@ -44722,7 +49174,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:8a1d60b418223285",
@@ -44782,7 +49240,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:8be2ed7c05a56032",
@@ -44842,7 +49306,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:914fefb0f2efc0aa",
@@ -44902,7 +49372,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:961a8fc4e286845e",
@@ -44962,7 +49438,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:9875a280d8a286b6",
@@ -45022,7 +49504,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:a0239300d4186c87",
@@ -45082,7 +49570,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:a8a0638e442ff127",
@@ -45142,7 +49636,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:af6b524bcd034f06",
@@ -45202,7 +49702,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:b6b3a446445f0977",
@@ -45262,7 +49768,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:b6fe6bb450e1fa37",
@@ -45322,7 +49834,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:bd309a579e5ddef3",
@@ -45382,7 +49900,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:c4c9706cd6905027",
@@ -45442,7 +49966,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:c9bfd7df0ccc0eee",
@@ -45502,7 +50032,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:cc4b2ac4268b703a",
@@ -45562,7 +50098,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:ce91c07e65dd159d",
@@ -45622,7 +50164,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:ce953456d159dc23",
@@ -45682,7 +50230,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:cfb25347989f1ce2",
@@ -45742,7 +50296,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:d0e19ce34cbc24ee",
@@ -45802,7 +50362,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:d1146622a22ce5e0",
@@ -45862,7 +50428,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:d1a641a7cdb02d4d",
@@ -45922,7 +50494,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:d2d44b0607b26c89",
@@ -45982,7 +50560,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:d3038e76648a4948",
@@ -46042,7 +50626,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:dcb736b6594222d0",
@@ -46102,7 +50692,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:e1a1f2ef6bf3520a",
@@ -46162,7 +50758,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:e1a25090e70c1e13",
@@ -46222,7 +50824,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:e31f3b5e61c386df",
@@ -46282,7 +50890,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:e37c7a7333b63b61",
@@ -46342,7 +50956,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:e5f424502db0337d",
@@ -46402,7 +51022,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:ed6757bb88c46acb",
@@ -46462,7 +51088,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:ef1627e9e2bd8a98",
@@ -46522,7 +51154,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:fa843a2c77fd5648",
@@ -46582,7 +51220,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2010:fe56e7e2a333074e",
@@ -46642,7 +51286,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2010/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:00376b7d1aa067af",
@@ -46702,7 +51352,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:04bb499d36999583",
@@ -46762,7 +51418,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:0ca87061597668f8",
@@ -46822,7 +51484,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:0e4c747938bc5e2f",
@@ -46882,7 +51550,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:128436f701e23d17",
@@ -46942,7 +51616,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:1328c85643825696",
@@ -47002,7 +51682,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:15f55d5acc174cd3",
@@ -47065,7 +51751,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:1614c8bb7ef23cd7",
@@ -47125,7 +51818,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:16cd7a88ec2ec559",
@@ -47185,7 +51884,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:17c2328074c4bbb4",
@@ -47245,7 +51950,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:1b0befce47f4e2f0",
@@ -47305,7 +52016,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:1da6b55ca8ef0e49",
@@ -47365,7 +52082,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:1e276643b498e178",
@@ -47425,7 +52148,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:28763be6aad93d01",
@@ -47485,7 +52214,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:2abeef622c02c0fa",
@@ -47545,7 +52280,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:305287b6eae43a81",
@@ -47605,7 +52346,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:36c046174f5092b1",
@@ -47665,7 +52412,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:3b676e48d41796da",
@@ -47725,7 +52478,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:46d182782dd177b4",
@@ -47785,7 +52544,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:471bde8fe8026656",
@@ -47845,7 +52610,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:4a83611916741599",
@@ -47905,7 +52676,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:4e5025ab9d21ddb1",
@@ -47965,7 +52742,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:4fa06a7c5a5fb171",
@@ -48025,7 +52808,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:516f124ec9263b0b",
@@ -48085,7 +52874,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:57939ca03a2c29fe",
@@ -48145,7 +52940,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:57b03218e249bac4",
@@ -48205,7 +53006,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:5a95c77eb5fb9efe",
@@ -48265,7 +53072,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:5dd0902c3c64b69b",
@@ -48325,7 +53138,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:63cbb467dbea4294",
@@ -48385,7 +53204,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:6d8c5cf85c83ba94",
@@ -48445,7 +53270,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:708ca620aaa35d7f",
@@ -48505,7 +53336,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:709bb2734ef243ba",
@@ -48565,7 +53402,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:7384b170f4ac6136",
@@ -48625,7 +53468,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:79e908d3b0a7b9f6",
@@ -48685,7 +53534,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:8300be92777105b3",
@@ -48745,7 +53600,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:83819986027dd07e",
@@ -48805,7 +53666,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:86071fe6831d0013",
@@ -48865,7 +53732,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:8bc5fc678ae15162",
@@ -48925,7 +53798,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:8c7e81e7043576da",
@@ -48985,7 +53864,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:95a7751c62b39b7b",
@@ -49045,7 +53930,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:96d08879e274feee",
@@ -49105,7 +53996,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:9e17387a96227dbf",
@@ -49165,7 +54062,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:a1ec018bd04f64db",
@@ -49225,7 +54128,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:a295b814c9e6d4fc",
@@ -49285,7 +54194,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:a318799778d62465",
@@ -49345,7 +54260,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:b4d56e284b681aab",
@@ -49405,7 +54326,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:ba88dec9008dac99",
@@ -49465,7 +54392,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:bd61e72bb8ff7e7a",
@@ -49525,7 +54458,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:c2a17fe6f3d66919",
@@ -49585,7 +54524,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:c56e38cca0661dc0",
@@ -49645,7 +54590,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:cd2db620bbac8762",
@@ -49705,7 +54656,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:cf32507055c4748c",
@@ -49765,7 +54722,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:d2b02bb3b5067d0b",
@@ -49825,7 +54788,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:d35e41e179b83065",
@@ -49885,7 +54854,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:d4350c637ca3f0d0",
@@ -49945,7 +54920,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:e2427860a8a034ab",
@@ -50005,7 +54986,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:e37570ff6684202f",
@@ -50065,7 +55052,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:e6f3e482ec87755f",
@@ -50125,7 +55118,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:e89f5b9ce33aa43c",
@@ -50185,7 +55184,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:ec465bbe3e0c11be",
@@ -50245,7 +55250,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:ed49be7ce58f4a22",
@@ -50305,7 +55316,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:f3dc6e97fbeef384",
@@ -50365,7 +55382,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:f4130a5bb22a2e02",
@@ -50425,7 +55448,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2014:fb9cb6930a49027b",
@@ -50485,7 +55514,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2014/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:001e5200a9ff5e2b",
@@ -50545,7 +55580,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:0895d085524528a7",
@@ -50605,7 +55646,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:0d84484ddd90665c",
@@ -50665,7 +55712,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:0e38c41e324aeab4",
@@ -50725,7 +55778,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:11bf4d6c282d7fff",
@@ -50785,7 +55844,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:12f6179d535333c2",
@@ -50845,7 +55910,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:14c3c541c38ee7e5",
@@ -50905,7 +55976,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:168901415f4bc863",
@@ -50965,7 +56042,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:168c962cec61faf1",
@@ -51025,7 +56108,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:1920e27e8977ca27",
@@ -51085,7 +56174,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:207785f810f764c8",
@@ -51145,7 +56240,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:22969defb5b49595",
@@ -51208,7 +56309,14 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:27a3be0431cd4a7d",
@@ -51268,7 +56376,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:2a9e33b112b87f4c",
@@ -51328,7 +56442,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:2c959d1768e6d1e1",
@@ -51388,7 +56508,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:2fb94f68abbc9d45",
@@ -51448,7 +56574,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:3133c7c852c3585c",
@@ -51508,7 +56640,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:3b8e5ee159cf5a84",
@@ -51568,7 +56706,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:400373aaf74ee320",
@@ -51628,7 +56772,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:42cb37f48756247f",
@@ -51688,7 +56838,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:499bbb2a358798a5",
@@ -51748,7 +56904,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:49e527ac0fc650a1",
@@ -51808,7 +56970,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:4a90e6c0b7349ec1",
@@ -51868,7 +57036,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:59ac27b3ffee0f6c",
@@ -51928,7 +57102,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:5ea9d7d3c43d6b71",
@@ -51988,7 +57168,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:64e2b8f6fc8050e2",
@@ -52048,7 +57234,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:66c12d54cdd0ee63",
@@ -52108,7 +57300,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:77e71de5fe36cd9e",
@@ -52168,7 +57366,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:7deac2291b40d241",
@@ -52228,7 +57432,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:7f51f8a5b2badd92",
@@ -52288,7 +57498,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:7f8515eb67e6219c",
@@ -52348,7 +57564,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:81d8ee4832ca06a3",
@@ -52408,7 +57630,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:835dfb32c78b786a",
@@ -52468,7 +57696,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:9ad695a60140c6d9",
@@ -52528,7 +57762,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:9b17ad9059507ce2",
@@ -52588,7 +57828,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:9becf05bd6ceef7e",
@@ -52648,7 +57894,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:9d9cc1d0b9f7f1fd",
@@ -52708,7 +57960,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:9f2f65ec6e8bd17f",
@@ -52768,7 +58026,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:a7f012df356a13f9",
@@ -52828,7 +58092,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:abeb3de39e2eb21f",
@@ -52888,7 +58158,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:acbef943a3b6ea2a",
@@ -52948,7 +58224,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:af38baf08fbf9505",
@@ -53008,7 +58290,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:b1598b0cba0ac8d2",
@@ -53068,7 +58356,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:b24b5f0de22601f6",
@@ -53128,7 +58422,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:b5bdf9ec7c92ec01",
@@ -53188,7 +58488,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:bffd23d65be70f22",
@@ -53248,7 +58554,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:c5d42e23be305bdc",
@@ -53308,7 +58620,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:c64a7bab43041fda",
@@ -53368,7 +58686,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:cbcd6a23588c3147",
@@ -53428,7 +58752,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:cc54655f44d2f233",
@@ -53488,7 +58818,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:cecefb344951bb89",
@@ -53548,7 +58884,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:d06bdf551d4ac202",
@@ -53608,7 +58950,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:d07938bfbafde223",
@@ -53668,7 +59016,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:d2760f12425d285c",
@@ -53728,7 +59082,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:d4b79164b4e3845a",
@@ -53788,7 +59148,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:dd224003ac0a1304",
@@ -53848,7 +59214,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:e0a00f49e5774d71",
@@ -53908,7 +59280,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:e7bb3854c898c842",
@@ -53968,7 +59346,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:eab801c0bdb8816c",
@@ -54028,7 +59412,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:ee35bffaed8f817c",
@@ -54088,7 +59478,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:f1404906de06deee",
@@ -54148,7 +59544,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:f48a75962cda46b4",
@@ -54208,7 +59610,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:f7ebb548d4cda732",
@@ -54268,7 +59676,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2018:fe699b4b80f8b62a",
@@ -54328,7 +59742,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2018/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:073fdd2fe76a2a53",
@@ -54388,7 +59808,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:12abf7b1710f35eb",
@@ -54448,7 +59874,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:1a2989fca5ce2387",
@@ -54508,7 +59940,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:1d20e1e4bc7a71d7",
@@ -54568,7 +60006,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:253788f345b3df92",
@@ -54628,7 +60072,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:2d927303b3e22fb0",
@@ -54688,7 +60138,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:30c5ab0600cbf78a",
@@ -54748,7 +60204,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:3223e597cf3694dd",
@@ -54808,7 +60270,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:336289586df6ec54",
@@ -54868,7 +60336,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:39fc76f029a69958",
@@ -54928,7 +60402,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:407a1cf846aeaa62",
@@ -54988,7 +60468,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:4566fa46e1e17c1c",
@@ -55048,7 +60534,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:48e162827ba075f2",
@@ -55108,7 +60600,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:4d8cb4414ba488e8",
@@ -55168,7 +60666,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:55b070a4a90ba9b5",
@@ -55228,7 +60732,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:5772c65aa25a924f",
@@ -55288,7 +60798,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:5c4ab92799125ffc",
@@ -55348,7 +60864,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:5d575eb2ed088968",
@@ -55408,7 +60930,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:5f2906be28572838",
@@ -55468,7 +60996,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:60ae2fb42f1026bc",
@@ -55528,7 +61062,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:60f4d314351c6f43",
@@ -55588,7 +61128,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:6380036dd336b069",
@@ -55648,7 +61194,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:649b727521b7ad62",
@@ -55708,7 +61260,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:66abfc4388e5b39a",
@@ -55768,7 +61326,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:6715634cdb1ec18f",
@@ -55828,7 +61392,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:6717ae016dd37d60",
@@ -55888,7 +61458,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:69f9399f1ee720d0",
@@ -55948,7 +61524,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:7200369fd957056d",
@@ -56008,7 +61590,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:72fe06f6dcfe618d",
@@ -56068,7 +61656,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:7399c9ddbd8db71f",
@@ -56128,7 +61722,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:7e9dc23d5f439f62",
@@ -56188,7 +61788,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:7f3bdc077b3db398",
@@ -56284,6 +61890,13 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "final",
+      "history",
+      "match"
     ]
   },
   {
@@ -56344,7 +61957,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:83168fa7bf3d90bf",
@@ -56404,7 +62023,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:8855798f9d0248b3",
@@ -56464,7 +62089,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:88f83f6b3af49ba2",
@@ -56524,7 +62155,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:8b025463dbe366de",
@@ -56584,7 +62221,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:8cf27076a0146d18",
@@ -56676,6 +62319,12 @@ export const history: readonly MeigenRecord[] = [
           "https://www.wikidata.org/wiki/Wikidata:Licensing"
         ]
       }
+    ],
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
     ]
   },
   {
@@ -56736,7 +62385,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:8e7418dd604c4100",
@@ -56796,7 +62451,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:91740b83ee4bae92",
@@ -56856,7 +62517,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:9a32575b69886ba4",
@@ -56916,7 +62583,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:9be1fa1a6491be83",
@@ -56976,7 +62649,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:9d05ba88fdbeff5f",
@@ -57036,7 +62715,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:a75ae462e1dedffc",
@@ -57096,7 +62781,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:b07064e303f8c89a",
@@ -57156,7 +62847,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:b4e5e50e01fde262",
@@ -57216,7 +62913,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:b5be27ec087af8a4",
@@ -57276,7 +62979,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:b6ce573de0f07cf5",
@@ -57336,7 +63045,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:c85e2770efb5a895",
@@ -57396,7 +63111,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:caa125ae601c959b",
@@ -57456,7 +63177,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:d904b25b28ce86e5",
@@ -57516,7 +63243,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:d9c82306d76abd09",
@@ -57576,7 +63309,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:da64c38eb7fa935f",
@@ -57636,7 +63375,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:e4e05498ed18cbda",
@@ -57696,7 +63441,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:e593b3f8efb3c2be",
@@ -57756,7 +63507,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:ec610ea937b19cae",
@@ -57816,7 +63573,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:ef3398c7eafe84f3",
@@ -57876,7 +63639,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:f1112784564dec8c",
@@ -57936,7 +63705,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:f504ad4d401e6c10",
@@ -57996,7 +63771,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:f7b42709156dc335",
@@ -58056,7 +63837,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:f8ce16d3b1a12dea",
@@ -58116,7 +63903,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:fe32e4e9f064af46",
@@ -58176,7 +63969,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:openfootball:worldcup/2022:ff748c7daa032bcc",
@@ -58236,7 +64035,13 @@ export const history: readonly MeigenRecord[] = [
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/2022/worldcup.json",
         "https://github.com/openfootball/worldcup.json/blob/516d3825c3bd23fdc298c4014e84bde78f2d4965/LICENSE.md"
       ]
-    }
+    },
+    "tagIds": [
+      "championship",
+      "competition",
+      "history",
+      "match"
+    ]
   },
   {
     "id": "history:wikidata:Q1127675:P580",
@@ -58290,7 +64095,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1127675&oldid=2549675082",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1127675:P582",
@@ -58344,7 +64153,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1127675&oldid=2549675082",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1139930:P582",
@@ -58398,7 +64211,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1139930&oldid=2549674997",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1139931:P582",
@@ -58452,7 +64269,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1139931&oldid=2549675042",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1144500:P580",
@@ -58506,7 +64327,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1144500&oldid=2457278429",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1144500:P582",
@@ -58560,7 +64385,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1144500&oldid=2457278429",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1271324:P585",
@@ -58613,7 +64442,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1271324&oldid=2502435220",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1341797:P580",
@@ -58667,7 +64500,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1341797&oldid=2502899039",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q1341797:P582",
@@ -58721,7 +64558,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q1341797&oldid=2502899039",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q181278:P580",
@@ -58777,7 +64618,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q181278&oldid=2550177129",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q181278:P582",
@@ -58833,7 +64679,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q181278&oldid=2550177129",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q19672232:P580",
@@ -58887,7 +64738,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q19672232&oldid=2552885613",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q19672232:P582",
@@ -58941,7 +64796,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q19672232&oldid=2552885613",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q24906838:P580",
@@ -58995,7 +64854,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q24906838&oldid=2520117421",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q24906838:P582",
@@ -59049,7 +64912,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q24906838&oldid=2520117421",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q287405:P585",
@@ -59102,7 +64969,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q287405&oldid=2546265363",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q3087660:P585",
@@ -59155,7 +65026,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q3087660&oldid=2548462827",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q35546:P585",
@@ -59208,7 +65083,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q35546&oldid=2534182444",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q476709:P582",
@@ -59262,7 +65141,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q476709&oldid=2517937377",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q50805:P585",
@@ -59315,7 +65198,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q50805&oldid=2484199834",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q50817:P585",
@@ -59368,7 +65255,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q50817&oldid=2484199846",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q50892:P585",
@@ -59421,7 +65312,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q50892&oldid=2497678129",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q597314:P585",
@@ -59474,7 +65369,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q597314&oldid=2400787388",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q74109398:P585",
@@ -59527,7 +65426,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q74109398&oldid=2538327784",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q8080:P580",
@@ -59583,7 +65486,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8080&oldid=2517800872",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8080:P582",
@@ -59639,7 +65547,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8080&oldid=2517800872",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8088:P580",
@@ -59695,7 +65608,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8088&oldid=2522132431",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8088:P582",
@@ -59751,7 +65669,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8088&oldid=2522132431",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8098:P580",
@@ -59807,7 +65730,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8098&oldid=2549950209",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8098:P582",
@@ -59863,7 +65791,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8098&oldid=2549950209",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8111:P580",
@@ -59919,7 +65852,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8111&oldid=2522132443",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8111:P582",
@@ -59975,7 +65913,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8111&oldid=2522132443",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8118:P580",
@@ -60031,7 +65974,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8118&oldid=2504782818",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8118:P582",
@@ -60087,7 +66035,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8118&oldid=2504782818",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8128:P580",
@@ -60143,7 +66096,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8128&oldid=2519964162",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8128:P582",
@@ -60199,7 +66157,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8128&oldid=2519964162",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8132:P580",
@@ -60255,7 +66218,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8132&oldid=2504783141",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8132:P582",
@@ -60311,7 +66279,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8132&oldid=2504783141",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8138:P580",
@@ -60367,7 +66340,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8138&oldid=2551394550",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8138:P582",
@@ -60423,7 +66401,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8138&oldid=2551394550",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8143:P580",
@@ -60479,7 +66462,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8143&oldid=2504783342",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8143:P582",
@@ -60535,7 +66523,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8143&oldid=2504783342",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8150:P580",
@@ -60591,7 +66584,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8150&oldid=2547640242",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8150:P582",
@@ -60647,7 +66645,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8150&oldid=2547640242",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8403:P580",
@@ -60703,7 +66706,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8403&oldid=2547107089",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8403:P582",
@@ -60759,7 +66767,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8403&oldid=2547107089",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8407:P580",
@@ -60815,7 +66828,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8407&oldid=2554469891",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8407:P582",
@@ -60871,7 +66889,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8407&oldid=2554469891",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8411:P580",
@@ -60927,7 +66950,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8411&oldid=2549950404",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8411:P582",
@@ -60983,7 +67011,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8411&oldid=2549950404",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8415:P580",
@@ -61039,7 +67072,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8415&oldid=2549950546",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8415:P582",
@@ -61095,7 +67133,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8415&oldid=2549950546",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8420:P580",
@@ -61151,7 +67194,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8420&oldid=2522132361",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8420:P582",
@@ -61207,7 +67255,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8420&oldid=2522132361",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8429:P580",
@@ -61263,7 +67316,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8429&oldid=2514654870",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8429:P582",
@@ -61319,7 +67377,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8429&oldid=2514654870",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8438:P580",
@@ -61375,7 +67438,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8438&oldid=2549950629",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8438:P582",
@@ -61431,7 +67499,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8438&oldid=2549950629",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8444:P580",
@@ -61487,7 +67560,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8444&oldid=2525813294",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8444:P582",
@@ -61543,7 +67621,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8444&oldid=2525813294",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8450:P580",
@@ -61599,7 +67682,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8450&oldid=2549950759",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8450:P582",
@@ -61655,7 +67743,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8450&oldid=2549950759",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8456:P580",
@@ -61711,7 +67804,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8456&oldid=2553297093",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8456:P582",
@@ -61767,7 +67865,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8456&oldid=2553297093",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8470:P580",
@@ -61823,7 +67926,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8470&oldid=2549950892",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8470:P582",
@@ -61879,7 +67987,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8470&oldid=2549950892",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q847827:P585",
@@ -61932,7 +68045,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q847827&oldid=2518713411",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q8488:P580",
@@ -61988,7 +68105,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8488&oldid=2522132378",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8488:P582",
@@ -62044,7 +68166,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8488&oldid=2522132378",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8531:P580",
@@ -62100,7 +68227,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8531&oldid=2549951122",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8531:P582",
@@ -62156,7 +68288,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8531&oldid=2549951122",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8544:P580",
@@ -62212,7 +68349,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8544&oldid=2553275933",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8544:P582",
@@ -62268,7 +68410,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8544&oldid=2553275933",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8558:P580",
@@ -62324,7 +68471,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8558&oldid=2537805494",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8558:P582",
@@ -62380,7 +68532,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8558&oldid=2537805494",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8567:P580",
@@ -62436,7 +68593,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8567&oldid=2549951290",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8567:P582",
@@ -62492,7 +68654,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8567&oldid=2549951290",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8577:P580",
@@ -62548,7 +68715,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8577&oldid=2549951784",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8577:P582",
@@ -62604,7 +68776,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8577&oldid=2549951784",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8613:P580",
@@ -62660,7 +68837,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8613&oldid=2542325101",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q8613:P582",
@@ -62716,7 +68898,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q8613&oldid=2542325101",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q939560:P585",
@@ -62769,7 +68956,11 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q939560&oldid=2510235662",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history"
+    ]
   },
   {
     "id": "history:wikidata:Q9583:P580",
@@ -62825,7 +69016,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q9583&oldid=2517795689",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q9583:P582",
@@ -62881,7 +69077,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q9583&oldid=2517795689",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q9652:P580",
@@ -62937,7 +69138,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q9652&oldid=2517796472",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q9652:P582",
@@ -62993,7 +69199,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q9652&oldid=2517796472",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q995653:P580",
@@ -63049,7 +69260,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q995653&oldid=2550177752",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   },
   {
     "id": "history:wikidata:Q995653:P582",
@@ -63105,7 +69321,12 @@ export const history: readonly MeigenRecord[] = [
         "https://www.wikidata.org/w/index.php?title=Q995653&oldid=2550177752",
         "https://www.wikidata.org/wiki/Wikidata:Licensing"
       ]
-    }
+    },
+    "tagIds": [
+      "competition",
+      "history",
+      "olympic-games"
+    ]
   }
 ];
 export default history;
