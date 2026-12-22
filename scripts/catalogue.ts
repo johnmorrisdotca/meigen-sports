@@ -4,6 +4,8 @@ import { fileURLToPath } from "node:url";
 import type { Catalogue } from "../src/catalogue.ts";
 import type { MeigenRecord } from "../src/types.ts";
 import type { OnThisDayRecord } from "../src/schema.ts";
+import { tagCounts } from "../src/sports-tag-ids.ts";
+import { TAGS } from "../src/sports-tags.ts";
 import type { OfflineBuild } from "./offline.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -79,6 +81,7 @@ export function buildCatalogue(args: {
     schemaVersion: 1, package: args.packageVersion, dataVersion: offlineBuild.dataVersion, builtOn: args.inputs.builtOn ?? null, factsManifestSha256: offlineBuild.factsManifestSha256,
     totals: { facts: facts.length, quotations: records.filter((r) => r.kind === "quote").length, historyRows: records.filter((r) => r.kind === "history").length },
     byKind: sorted(kinds), bySport, byLeague, byDecade, byYear: sorted(years, "key"),
+    tagDefinitions: TAGS, tags: tagCounts(facts),
     days: {
       perDay: dayCounts, first: CALENDAR_DAYS[0]!, min: { day: CALENDAR_DAYS[least]!, facts: dayCounts[least]! }, max: { day: CALENDAR_DAYS[most]!, facts: dayCounts[most]! },
       empty: CALENDAR_DAYS.filter((_, i) => dayCounts[i] === 0), thin: CALENDAR_DAYS.filter((_, i) => dayCounts[i]! < THRESHOLDS.day),
@@ -89,7 +92,7 @@ export function buildCatalogue(args: {
     sources: [...sources].sort((a, b) => b[1].facts - a[1].facts || a[0].localeCompare(b[0])).map(([sourceId, s]) => ({ sourceId, ...s, share: Math.round((s.facts / facts.length) * 10000) / 10000 })),
     extracts,
     quotations: { total: records.filter((r) => r.kind === "quote").length, bySource: sorted(quoteSources) },
-    offline: { records: offline.length, days: offlineBuild.days, minPerDay: Math.min(...offlineCounts), maxPerDay: Math.max(...offlineCounts), shareOfFacts: Math.round((offline.length / facts.length) * 10000) / 10000 },
+    offline: { records: offline.length, days: offlineBuild.days, minPerDay: Math.min(...offlineCounts), maxPerDay: Math.max(...offlineCounts), shareOfFacts: Math.round((offline.length / facts.length) * 10000) / 10000, tags: tagCounts(offline) },
     gaps: { thresholds: THRESHOLDS, thinSports: below(bySport, THRESHOLDS.sport), thinLeagues: below(byLeague, THRESHOLDS.league), thinDecades: below(byDecade, THRESHOLDS.decade), notes: args.notes.gaps },
     rules: args.notes.rules,
     fame: fameOf(args.fame.rule, args.fame.rows),

@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync, unlinkSync } from "
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mergeHistoryEvents } from "../src/mergeEvents.ts";
+import { tagIdsOf } from "../src/sports-tag-ids.ts";
 import { buildOffline, loadFacts } from "./offline.ts";
 import { buildCatalogue, readCatalogueSources, readFame } from "./catalogue.ts";
 import type { OfflineBuild } from "./offline.ts";
@@ -79,7 +80,7 @@ export function convertSeed(): { quotes: MeigenRecord[]; history: MeigenRecord[]
         rightsEvidence,
       },
     };
-  }).sort(sortById);
+  }).map((row) => ({ ...row, tagIds: tagIdsOf(row) })).sort(sortById);
   const mapped = historyInput.map((r): MeigenRecord => {
     const entities: EntityRef[] = r.sports.map((sport) => ({ id: `sport:${sport}`, kind: "sport", role: "subject", label: sport }));
     entities.push({ id: r.event_id ?? r.external_id, kind: "event", role: "subject", ...(r.event_label ? { label: r.event_label } : {}) });
@@ -97,8 +98,8 @@ export function convertSeed(): { quotes: MeigenRecord[]; history: MeigenRecord[]
       },
     };
   });
-  const { records: history, report } = mergeHistoryEvents(mapped);
-  history.sort(sortById);
+  const { records: mergedHistory, report } = mergeHistoryEvents(mapped);
+  const history = mergedHistory.map((row) => ({ ...row, tagIds: tagIdsOf(row) })).sort(sortById);
   validateRecords([...quotes, ...history]);
   return { quotes, history, merged: report.merged };
 }

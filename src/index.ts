@@ -27,6 +27,9 @@ export type { RankOptions } from "./rank.ts";
 export type { PickMode, PickOptions } from "./pick.ts";
 export { countriesOf, derivedTags, flagOf, isNamespaced, NAMESPACED_TAG, slugOf, TAG_NAMESPACES, tagValues, VALID_TAG } from "./tags.ts";
 export type { TagNamespace } from "./tags.ts";
+export { TAGS, findTags } from "./sports-tags.ts";
+export type { SportsTag } from "./sports-tags.ts";
+export { tagCounts, tagIdsOf } from "./sports-tag-ids.ts";
 export { GEAR_BY_SPORT, visualOf } from "./visual.ts";
 export type { Visual } from "./visual.ts";
 export { wikipediaPageUrl, wikipediaUrl } from "./links.ts";
@@ -34,12 +37,14 @@ export type { WikipediaLanguage } from "./links.ts";
 export { finalCaptionFromMatch, mergeHistoryEvents, uniqueHistoryIds } from "./mergeEvents.ts";
 export type { MergeReport } from "./mergeEvents.ts";
 import { isDate, monthDayOf } from "./dates.ts";
+import { tagIdsOf } from "./sports-tag-ids.ts";
+import { findTags, selectedTagIds } from "./sports-tags.ts";
 
 /** Filter records by explicit context. Multiple filters intersect; values inside a filter match any.
  * Names are never used as identity matches. Returned arrays are new; input records are unchanged.
  * @param records - Caller-owned records or a bundled data entry.
  * @param context - Sport slugs, verified entity IDs, kinds, language or a plain text query.
- * @returns Matching records in their original order.
+ * @returns Matching records. Text matches precede browse tag matches, with input order kept within each group.
  * @example
  * ```ts
  * import { selectRecords } from "@johnmorrisdotca/meigen-sports";
@@ -49,7 +54,8 @@ import { isDate, monthDayOf } from "./dates.ts";
  */
 export function selectRecords(records: readonly MeigenRecord[], context: FeedContext = {}): MeigenRecord[] {
   const query = context.query?.trim().normalize("NFKC").toLocaleLowerCase("en");
-  return records.filter((record) =>
+  const kinds = selectedTagIds(context.kindTag);
+  const filtered = records.filter((record) =>
     (!context.includeSources?.length || context.includeSources.includes(record.source.sourceId)) &&
     (!context.excludeSources?.includes(record.source.sourceId)) &&
     (!context.types?.length || context.types.some((type) => record.types.includes(type))) &&
@@ -58,7 +64,16 @@ export function selectRecords(records: readonly MeigenRecord[], context: FeedCon
     (!context.entityIds?.length || record.entities.some((entity) => context.entityIds?.includes(entity.id))) &&
     (!context.kinds?.length || context.kinds.includes(record.kind)) &&
     (!context.language || record.language === context.language) &&
-    (!query || `${record.text} ${record.speaker ?? ""} ${record.source.title}`.normalize("NFKC").toLocaleLowerCase("en").includes(query)));
+    (!kinds || kinds.some((id) => tagIdsOf(record).includes(id))));
+  if (!query) return filtered;
+  const queryTags = findTags(query);
+  const textMatches: MeigenRecord[] = [], tagMatches: MeigenRecord[] = [];
+  for (const record of filtered) {
+    const text = `${record.text} ${record.speaker ?? ""} ${record.source.title}`.normalize("NFKC").toLocaleLowerCase("en");
+    if (text.includes(query)) textMatches.push(record);
+    else if (queryTags.some(({ id }) => tagIdsOf(record).includes(id))) tagMatches.push(record);
+  }
+  return [...textMatches, ...tagMatches];
 }
 
 /** Historical facts whose actual source date matches the requested day.

@@ -1,3 +1,5 @@
+import type { TAGS } from "./sports-tags.ts";
+
 /**
  * A count of facts by a name: a kind, a sport, a league, a decade, a year, a source.
  * @example
@@ -33,6 +35,9 @@ export interface Catalogue {
   readonly totals: { readonly facts: number; readonly quotations: number; readonly historyRows: number };
   /** Facts by kind (`category`). */
   readonly byKind: CatalogueCounts;
+  /** Browse vocabulary and full fact counts, with inherited tags included. */
+  readonly tagDefinitions: typeof TAGS;
+  readonly tags: CatalogueCounts;
   /** Facts by sport slug; `none` counts the facts with no sport. */
   readonly bySport: CatalogueCounts;
   /** Facts by league code; `none` counts the facts with no league. */
@@ -64,7 +69,7 @@ export interface Catalogue {
   /** The extracts the facts were rebuilt from, with their SHA-256 and the day each was last changed. */
   readonly extracts: readonly { readonly name: string; readonly sha256: string; readonly bytes: number; readonly modified: string | null }[];
   readonly quotations: { readonly total: number; readonly bySource: CatalogueCounts };
-  readonly offline: { readonly records: number; readonly days: number; readonly minPerDay: number; readonly maxPerDay: number; readonly shareOfFacts: number };
+  readonly offline: { readonly records: number; readonly days: number; readonly minPerDay: number; readonly maxPerDay: number; readonly shareOfFacts: number; readonly tags: CatalogueCounts };
   /** What is thin or missing: the thresholds, the days, sports, leagues and decades below them, and the notes on what is partial or waiting. */
   readonly gaps: {
     readonly thresholds: { readonly day: number; readonly sport: number; readonly league: number; readonly decade: number };

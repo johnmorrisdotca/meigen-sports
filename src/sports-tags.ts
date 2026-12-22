@@ -19,7 +19,9 @@ type TagDefinition = {
 export const TAGS = [
   { id: "quotation", en: "Quotation", ja: "引用", fr: "Citation", reading: "いんよう",
     search: { en: ["quotations", "quote", "quotes"], ja: ["名言", "めいげん"], fr: ["citations", "propos cités"] } },
-  { id: "biography", en: "Biography", ja: "人物", fr: "Biographie", reading: "じんぶつ",
+  { id: "history", en: "Sports history", ja: "スポーツの歴史", fr: "Histoire du sport", reading: "すぽーつのれきし",
+    search: { en: ["history", "historical facts"], ja: ["スポーツ史", "すぽーつし"], fr: ["histoire sportive"] } },
+  { id: "biography", en: "Biography", ja: "人物", fr: "Biographie", reading: "じんぶつ", parent: "history",
     search: { en: ["biographies", "life stories"], ja: ["人物紹介", "じんぶつしょうかい"], fr: ["biographies", "parcours"] } },
   { id: "birth", en: "Birth", ja: "誕生", fr: "Naissance", reading: "たんじょう", parent: "biography",
     search: { en: ["births", "birthday", "birthdays"], ja: ["誕生日", "たんじょうび"], fr: ["naissances", "anniversaire"] } },
@@ -27,13 +29,13 @@ export const TAGS = [
     search: { en: ["deaths", "death anniversaries"], ja: ["命日", "めいにち"], fr: ["morts", "anniversaires de décès"] } },
   { id: "induction", en: "Hall of Fame induction", ja: "殿堂入り", fr: "Entrée au Temple de la renommée", reading: "でんどういり", parent: "biography",
     search: { en: ["Hall of Fame inductees", "Hall of Famers", "Hall of Fame", "inductions"], ja: ["殿堂", "でんどう"], fr: ["Temple de la renommée", "intronisation"] } },
-  { id: "milestone", en: "Milestone", ja: "節目", fr: "Fait marquant", reading: "ふしめ",
+  { id: "milestone", en: "Milestone", ja: "節目", fr: "Fait marquant", reading: "ふしめ", parent: "history",
     search: { en: ["milestones", "notable achievements"], ja: ["快挙", "かいきょ"], fr: ["faits marquants", "exploits"] } },
   { id: "retirement", en: "Retirement", ja: "引退", fr: "Retrait", reading: "いんたい", parent: "milestone",
     search: { en: ["retirements", "retired"], ja: ["引退した", "いんたいした"], fr: ["retraits"] } },
   { id: "retired-number", en: "Jersey number retirement", ja: "永久欠番", fr: "Numéro retiré", reading: "えいきゅうけつばん", parent: "retirement",
     search: { en: ["retired jersey numbers", "jersey retirement"], ja: ["背番号の永久欠番", "せばんごうのえいきゅうけつばん"], fr: ["numéros retirés", "retrait de maillot"] } },
-  { id: "competition", en: "Competition", ja: "大会", fr: "Compétition", reading: "たいかい",
+  { id: "competition", en: "Competition", ja: "大会", fr: "Compétition", reading: "たいかい", parent: "history",
     search: { en: ["competitions", "tournaments"], ja: ["競技大会", "きょうぎたいかい"], fr: ["compétitions", "tournois"] } },
   { id: "match", en: "Match", ja: "試合", fr: "Match", reading: "しあい", parent: "competition",
     search: { en: ["matches", "game", "games"], ja: ["対戦", "たいせん"], fr: ["matchs", "rencontres"] } },
@@ -47,7 +49,7 @@ export const TAGS = [
     search: { en: ["Olympic champions", "Olympic winners"], ja: ["五輪優勝", "ごりんゆうしょう"], fr: ["victoires olympiques", "champions olympiques", "championnes olympiques"] } },
   { id: "paralympic-games", en: "Paralympic Games", ja: "パラリンピック", fr: "Jeux paralympiques", reading: "ぱらりんぴっく", parent: "competition",
     search: { en: ["Paralympics", "Paralympic events"], ja: ["パラリンピック大会", "ぱらりんぴっくたいかい"], fr: ["épreuves paralympiques"] } },
-  { id: "award", en: "Award", ja: "表彰", fr: "Récompense", reading: "ひょうしょう",
+  { id: "award", en: "Award", ja: "表彰", fr: "Récompense", reading: "ひょうしょう", parent: "history",
     search: { en: ["awards", "honours", "honors"], ja: ["受賞", "じゅしょう"], fr: ["récompenses", "distinctions"] } },
 ] as const satisfies readonly TagDefinition[];
 
@@ -90,4 +92,10 @@ for (const tag of TAGS) {
  */
 export function findTags(query: string): readonly Definition[] {
   return [...(tagsByTerm.get(normalizeTag(query)) ?? [])];
+}
+
+/** Undefined means no kind constraint; an empty list means none match. */
+export function selectedTagIds(tags?: SportsTag | readonly SportsTag[]): readonly SportsTag[] | undefined {
+  const selected = typeof tags === "string" ? [tags] : tags;
+  return selected?.length ? [...new Set(selected.filter((id) => sportsTagsById.has(id)))] : undefined;
 }
