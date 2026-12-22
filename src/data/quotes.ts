@@ -75,7 +75,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:10717:4981169b2ddfd63d",
@@ -141,7 +144,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:10717:5cd536853cfe2aa7",
@@ -207,7 +213,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:10717:6a4aef379c45285d",
@@ -274,7 +283,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:0183de63a9b42d70",
@@ -333,7 +345,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:025f5e7543c72729",
@@ -392,7 +407,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:489069db9276a55e",
@@ -451,7 +469,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:bb11aa02c0022e62",
@@ -510,7 +531,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:c8507332d2bc788b",
@@ -569,7 +593,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:d335d7225752e473",
@@ -628,7 +655,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:e0283c526045ac3e",
@@ -687,7 +717,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:39743:eb202592108821e5",
@@ -746,7 +779,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:035ce0b451a76182",
@@ -805,7 +841,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:1431a9e1497161af",
@@ -864,7 +903,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:392078076e79f48a",
@@ -923,7 +965,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:489b5af4bc1b0283",
@@ -982,7 +1027,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:4e7049c0520845b5",
@@ -1041,7 +1089,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:5d9ab511affffb9d",
@@ -1100,7 +1151,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:a3c3f71dcaa898ae",
@@ -1159,7 +1213,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:c3f385e3f59e1dde",
@@ -1218,7 +1275,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:e67915ed8c4f1fd8",
@@ -1277,7 +1337,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:gutenberg:58137:ea382d7c6632b8dc",
@@ -1336,7 +1399,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:126639:72357cc0dcf701c8",
@@ -1398,7 +1464,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:126639:8b0d2791932c6344",
@@ -1460,7 +1529,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:126639:a063b205bd185537",
@@ -1522,7 +1594,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:132196:4aeec126b88aaf4c",
@@ -1584,7 +1659,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:1598:8127e7d154aff131",
@@ -1647,7 +1725,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:227:59a5c6a0ef5f0cd3",
@@ -1709,7 +1790,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:29333:1f6233a86242975f",
@@ -1772,7 +1856,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   },
   {
     "id": "quote:wikiquote:6681:1084463777e4c04f",
@@ -1834,7 +1921,10 @@ export const quotes: readonly MeigenRecord[] = [
         "https://www.gov.uk/copyright/how-long-copyright-lasts",
         "https://www.gutenberg.org/policy/license.html"
       ]
-    }
+    },
+    "tagIds": [
+      "quotation"
+    ]
   }
 ];
 export default quotes;
