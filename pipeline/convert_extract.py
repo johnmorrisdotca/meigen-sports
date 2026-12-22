@@ -219,7 +219,7 @@ def build_facts() -> tuple[list[dict], dict]:
     para_rows, para_meta = convert_people.load_dump_para()
     para_added = convert_people.add_dump_people(chosen, [r for r in para_rows if r["category"] in ("player-birthday", "player-death")], para=True)
     para_events_added = convert_people.add_dump_events(chosen, [r for r in para_rows if r["category"] in convert_shared.EVENT_CATEGORIES])
-    # A person DS1 holds in a para sport is published only when the para pass chose him (its fame rule, the owner's decision of 2026-11-02): DS1 holds many more.
+    # DS1 holds more people in para sports than qualify for publication under the para pass's fame rule (adopted on 2026-11-02).
     para_people = {(row["category"], (row.get("person") or {}).get("qid")) for row in para_rows if row["category"] in ("player-birthday", "player-death")}
     for record_id in [i for i, rec in chosen.items() if rec.get("category") in ("player-birthday", "player-death") and rec.get("sport") in convert_shared.PARA_SLUGS and (rec["category"], (rec.get("person") or {}).get("qid")) not in para_people]:
         del chosen[record_id]

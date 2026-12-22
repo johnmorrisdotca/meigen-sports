@@ -96,7 +96,7 @@ python3 -I pipeline/coverage_events.py
 
 ## 7. パラ競技（同じダンプから）
 
-2026-11-02 のオーナーの決定で、車いす競技、ゴールボール、ボッチャ、ほかのパラ競技、パラリンピック大会は、競技の名前だけで載せます。`pipeline/wikidata_dump_para.py` が、これまでと同じ絞り込み済みのファイルと `data-sources/para-sports.json`（競技の一覧。Wikidata の項目で指定）を読み、`extract_wikidata_dump_para.json` を書きます。`convert_extract.py` が、人と出来事をほかと同じように加えます（`facts/manifest.json` の `sources.wikidataDumpPara`）。国と Wikipedia の題名のために `wikidata_links.py` も新しい抽出を読むので、抽出のあと、`pnpm data:facts` の前に実行します。
+2026-11-02 に決まったルールに沿って、車いす競技、ゴールボール、ボッチャ、ほかのパラ競技、パラリンピック大会の事実には、競技の名前だけを載せます。`pipeline/wikidata_dump_para.py` が、これまでと同じ絞り込み済みのファイルと `data-sources/para-sports.json`（競技の一覧。Wikidata の項目で指定）を読み、`extract_wikidata_dump_para.json` を書きます。`convert_extract.py` が、人と出来事をほかと同じように加えます（`facts/manifest.json` の `sources.wikidataDumpPara`）。国と Wikipedia の題名のために `wikidata_links.py` も新しい抽出を読むので、抽出のあと、`pnpm data:facts` の前に実行します。
 
 ```sh
 python3 -I pipeline/wikidata_dump_para.py --report

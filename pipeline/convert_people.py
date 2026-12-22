@@ -25,7 +25,7 @@ convert_shared = _sibling("convert_shared")
 
 
 def load_first_list_qids() -> set[str]:
-    """The 999 people of the owner's first list (`priority` 1 in data-sources/priority-people.csv), whose rows are kept even when DS1 holds no club or league for them."""
+    """The 999 people of the original priority list (`priority` 1 in data-sources/priority-people.csv), whose rows are kept even when DS1 holds no club or league for them."""
     path = convert_shared.ROOT / "data-sources/priority-people.csv"
     if not path.exists():
         return set()
@@ -180,7 +180,7 @@ def priority_rows(taken: dict[tuple[str, str, str], str]) -> list[dict]:
     as converter rows. The file's own sentences are not used: the library words every fact. What it adds is people DS1 has no club season for
     (boxing, tennis, athletics, wrestling, golf, soccer, cricket and the rest) and fame (sitelinks, a Wikidata description, a Hall of Fame year).
 
-    Left out: a fact the extract already holds (same person, kind and day: the DS1 row keeps its clubs), a para or deaflympic sport (the owner's rule),
+    Left out: a fact the extract already holds (same person, kind and day: the DS1 row keeps its clubs), a para or deaflympic sport,
     a sport that is not one (stunts, entertainment), a person with nothing sayable beyond name and year, and a birth or death on 1 January that
     English Wikipedia's lead does not state in words (Wikidata alone cannot tell a real 1 January from a year-only date written as one)."""
     path = convert_shared.ROOT / "data-sources/priority-facts.jsonl"

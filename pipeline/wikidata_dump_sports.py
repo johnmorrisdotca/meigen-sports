@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 # ---- sports --------------------------------------------------------------------------------------------------------------------------
-# A sport label that carries a sex marker is reduced to its sport (never stored); one that names a sport the owner does not publish is skipped.
+# A sport label that carries a sex marker is reduced to its sport (never stored); labels for sports outside this pass are skipped.
 SEX_PREFIX = re.compile(r"^(?:women'?s|womens|men'?s|mens|female|male|girls'?|boys'?|ladies'?)\s+", re.I)
 EXCLUDED_SPORT = re.compile(
     r"\b(?:para|paralympic|paralympics|deaf|deaflympic|deaflympics|wheelchair|blind|visually|special olympics|disabled|intellectual|sitting|goalball|"
@@ -12,7 +12,7 @@ EXCLUDED_SPORT = re.compile(
     r"|^(?:esports?|electronic sports?|poker|contract bridge|bridge|video game|gambling|dog walking|hunting|fishing|bullfighting|bullfighter|speedcubing)$",
     re.I,
 )
-# Para and wheelchair sport, in a sport name or an occupation name: the person is not published (the owner's rule: no para label, no health).
+# This pass skips people whose sport or occupation names a para or wheelchair sport to keep para labels and health information out.
 PARA = re.compile(r"\b(?:para\w*|paralympic\w*|wheelchair|deaf\w*|blind|visually|sitting|goalball|boccia|amputee|powerchair|disabled|special olympics)\b", re.I)
 # The sport codes the published facts already use (feeds/sports/*.json) keep their name; the rest are the label in kebab case.
 SPORT_SLUG = {

@@ -103,7 +103,7 @@ python3 -I pipeline/golden/add_from_dump.py [--write]   # golden facts for famou
 
 ## Para sports (wheelchair sports, goalball, boccia and the rest)
 
-The owner's decision of 2026-11-02. Does not contact DS1 or the network: it reads the same filtered dump files as the two passes above and `data-sources/para-sports.json`, and writes `extract_wikidata_dump_para.json` to `MEIGEN_EXTRACT_DIR`. The rules, the fame test and the counts are in the header of `wikidata_dump_para.py` and in [docs/para-sports.md](../docs/para-sports.md); the sport's name is stored, never a class code, an impairment or a health word, and a person's own description is never used.
+Does not contact DS1 or the network: it reads the same filtered dump files as the two passes above and `data-sources/para-sports.json`, and writes `extract_wikidata_dump_para.json` to `MEIGEN_EXTRACT_DIR`. The rules, the fame test and the counts are in the header of `wikidata_dump_para.py` and in [docs/para-sports.md](../docs/para-sports.md); since 2026-11-02 the sport's name is stored, never a class code, an impairment or a health word, and a person's own description is never used.
 
 ```sh
 python3 -I pipeline/wikidata_dump_para.py --report
