@@ -6,5 +6,5 @@ Every johnmorrisdotca package follows the
 In short: be kind, assume good faith, welcome newcomers, and keep criticism
 about the work rather than the person. Harassment of any kind is not accepted.
 
-Report unacceptable behaviour to the maintainer at john@johnmorris.ca. Every
+Report unacceptable behaviour to the maintainer. Every
 report is read and kept confidential.

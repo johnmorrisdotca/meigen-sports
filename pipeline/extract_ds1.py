@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Print the read-only DS1 extractor commands. Does not connect and does not write.
-John (or the coordinating session) runs the SQL. Page until nextCursor is null.
+The owner (or the coordinating session) runs the SQL. Page until nextCursor is null.
 """
 from __future__ import annotations
 from pathlib import Path

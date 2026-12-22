@@ -60,7 +60,7 @@ Open sports quotations and calendar facts, published as static data and a typed 
 - Public readers use GitHub static files: no database writes and no per-reader database calls from the demo or the package. Raw bytes are archived and backed up before curated data is loaded.
 - New code and tools use erasable TypeScript, Node 22.18 or later, pnpm.
 - The family template, stylesheet, README writer and docs-site generator come from `@johnmorrisdotca/kazoku-ui`.
-- First npm publication and trusted publisher setup are John's.
+- First npm publication and trusted publisher setup are the owner's.
 
 ## Tooling
 

@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 MIN_WORD_DF = 30  # a word of a shown description is one that at least this many other sports people's descriptions use
 
 # ---- words ---------------------------------------------------------------------------------------------------------------------------
-# A person whose description holds one of these is not published at all: crime, and para sport or health (John's rule: no para label, no health).
+# A person whose description holds one of these is not published at all: crime, and para sport or health (the owner's rule: no para label, no health).
 DESC_SKIP_PERSON = re.compile(
     r"\b(?:convicted|criminal|murder\w*|killer|terror\w*|assassin\w*|nazi|fascist|rape\w*|abus\w*|executed|prisoner|fugitive|hostage|victim|doping|"
     r"banned|scandal|disgraced|suspended|cheat\w*|fraud\w*|gangster|mafia|drug\w*|smuggl\w*|"
