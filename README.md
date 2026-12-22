@@ -145,7 +145,7 @@ day.records.length; // 2
 
 The network example loads the history starter. For the larger on-this-day feed, use `loadFactDay` or one of the [full-feed loaders](./docs/guides/picking-facts.md).
 
-このネットワークの例は歴史の初期セットを読みます。より大きい今日の出来事のフィードには、`loadFactDay`か[全件の読み込み関数](./docs/guides/picking-facts.md)を使います。
+このネットワークの例は歴史の初期セットを読みます。より大きい今日の出来事のフィードには、`loadFactDay`か[全件の読み込み関数](./docs/guides/ja/picking-facts.md)を使います。
 
 A sentence is worded for the day it is read on. Give `render` the day being shown (`asOf`, never read from the clock): on the fact's own day it may say "today" and "on this day" and keeps the year; on any other day, and with no `asOf`, it says the full date at the precision the record holds.
 
