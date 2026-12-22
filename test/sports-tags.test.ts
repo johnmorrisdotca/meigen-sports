@@ -39,7 +39,7 @@ test("tag names, readings and search words are indexed in every published langua
   for (const tag of TAGS) {
     assert.match(tag.id, /^[a-z]+(?:-[a-z]+)*$/);
     assert.match(tag.reading, /^[ぁ-ゖー]+$/);
-    const terms = [tag.id, tag.reading];
+    const terms: string[] = [tag.id, tag.reading];
     for (const lang of ["en", "ja", "fr"] as const) {
       assert.ok(tag[lang].trim());
       assert.ok(tag.search[lang].length);
