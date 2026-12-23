@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@johnmorrisdotca/koyomi-calendars':
-        specifier: ^0.4.1
-        version: 0.4.1
+        specifier: ^0.5.0
+        version: 0.5.0
     devDependencies:
       '@angular/common':
         specifier: ^22.2.4
@@ -31,17 +31,17 @@ importers:
         specifier: ^2.6.10
         version: 2.6.10
       '@johnmorrisdotca/dougu-sports':
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.3.0
+        version: 1.3.0
       '@johnmorrisdotca/hata':
-        specifier: 1.36.0
-        version: 1.36.0(react@19.3.1)(svelte@5.57.3(@typescript-eslint/types@8.71.2))(vue@3.5.44(typescript@5.9.3))
+        specifier: 1.37.0
+        version: 1.37.0(react@19.3.1)(svelte@5.57.3(@typescript-eslint/types@8.71.2))(vue@3.5.44(typescript@5.9.3))
       '@johnmorrisdotca/kazoku-ui':
-        specifier: ^1.9.0
-        version: 1.9.0(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)
+        specifier: ^1.10.1
+        version: 1.10.1(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)
       '@johnmorrisdotca/senshu-jerseys':
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.3.0
+        version: 1.3.0
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.64.1
@@ -396,12 +396,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@johnmorrisdotca/dougu-sports@1.2.0':
-    resolution: {integrity: sha512-4R19X0MqnsYF8RU99rF/+poEDhfAtvdMzylPQ7rc1OhrrKtmmiywTF2f4CT1Yjqnq3a9OQ1+doQLn6keGQTwWg==}
+  '@johnmorrisdotca/dougu-sports@1.3.0':
+    resolution: {integrity: sha512-d4b4sndn5KMIA8AI6RFT/Cv3fOj2QOYEsK1emwxtgdiZhrR8vfj26oxRHeS3NO6ZuBY9Sn3eMnGZtb1nWjvPBg==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/hata@1.36.0':
-    resolution: {integrity: sha512-ve2fMbTniLPOCrTmJYkdEAEz9Yrf/yMBl4Fy/ZuNGQl5Z03Em2Soi8K/GXZoGu2+PDW12lva1PYdgINurQdZ2Q==}
+  '@johnmorrisdotca/hata@1.37.0':
+    resolution: {integrity: sha512-8I3ak7C/kDiV1256iFYdbvLL0DQos5YzmtqorCUhHGY0yFBfo8qiUzdaUGmGWW3pZ5W9DS+Ajf1W6ERb9mdLjw==}
     engines: {node: '>=24'}
     peerDependencies:
       react: '>=18'
@@ -415,8 +415,8 @@ packages:
       vue:
         optional: true
 
-  '@johnmorrisdotca/kazoku-ui@1.9.0':
-    resolution: {integrity: sha512-Q8Ee066wvrc521uUKaQZO2li/I1c2Ql0kr2t3NvzL++9F26bqrHuojvlgBlGNGFiInHy6thgyW9WRzAlUL+qNA==}
+  '@johnmorrisdotca/kazoku-ui@1.10.1':
+    resolution: {integrity: sha512-MRfI0C+yYnCuIdk37Dv3VEa5wabVXyi922Ngg7YpzwSbi+Hy6cJXMhoO4w3/ifq/WXF2V2lm0kWmcyedxGdmpw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -437,12 +437,12 @@ packages:
       typescript:
         optional: true
 
-  '@johnmorrisdotca/koyomi-calendars@0.4.1':
-    resolution: {integrity: sha512-YyIVjDqkWNXqJ2eriuzcge1hRXoLO2G2hYnUYk29Hnjufkbr61Yk4W0XtsiESEuHt50g/rOzZn/29u73Y1DJ+A==}
+  '@johnmorrisdotca/koyomi-calendars@0.5.0':
+    resolution: {integrity: sha512-uBNNBubaYPM8rgTWWGVDuoMxExz+b0rp++xJZ2La53ZhVRSr9xKwIh7Q7KC6713hDwe0DzCQdzyVz9NbCYyoUw==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/senshu-jerseys@1.2.0':
-    resolution: {integrity: sha512-+0Rc3/GkAlWo7JYDtz7reXDXoV0svNHvhJj4s27rIME3qOfRt9tuIv2KyAFWEz9WBIDigF1IY+DvQj+Ga0R7FQ==}
+  '@johnmorrisdotca/senshu-jerseys@1.3.0':
+    resolution: {integrity: sha512-AHEjfa+yhL1PKLu7oqowDH0mtCEhBYf/Lrk3qOWZTVZh3xS1bKrPEPZWNJ8pinO0GorE3riS3VgXwyV6LE2J5Q==}
     engines: {node: '>=22'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -1602,24 +1602,24 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@johnmorrisdotca/dougu-sports@1.2.0': {}
+  '@johnmorrisdotca/dougu-sports@1.3.0': {}
 
-  '@johnmorrisdotca/hata@1.36.0(react@19.3.1)(svelte@5.57.3(@typescript-eslint/types@8.71.2))(vue@3.5.44(typescript@5.9.3))':
+  '@johnmorrisdotca/hata@1.37.0(react@19.3.1)(svelte@5.57.3(@typescript-eslint/types@8.71.2))(vue@3.5.44(typescript@5.9.3))':
     optionalDependencies:
       react: 19.3.1
       svelte: 5.57.3(@typescript-eslint/types@8.71.2)
       vue: 3.5.44(typescript@5.9.3)
 
-  '@johnmorrisdotca/kazoku-ui@1.9.0(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)':
+  '@johnmorrisdotca/kazoku-ui@1.10.1(esbuild@0.25.12)(marked@18.1.3)(pagefind@1.6.0)(typescript@5.9.3)':
     optionalDependencies:
       esbuild: 0.25.12
       marked: 18.1.3
       pagefind: 1.6.0
       typescript: 5.9.3
 
-  '@johnmorrisdotca/koyomi-calendars@0.4.1': {}
+  '@johnmorrisdotca/koyomi-calendars@0.5.0': {}
 
-  '@johnmorrisdotca/senshu-jerseys@1.2.0': {}
+  '@johnmorrisdotca/senshu-jerseys@1.3.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

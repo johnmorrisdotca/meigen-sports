@@ -52,7 +52,7 @@ for (const language of ["en", "ja"]) {
   expect(await page.locator("#history .record").count()).toBeGreaterThanOrEqual(3);
   await page.locator("#sport").selectOption("boxing");
   await expect(page.locator("#quote blockquote")).toBeVisible();
-  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator("kazoku-language-picker .opener").click();
   await page.locator(`kazoku-language-picker button[data-v="${language === "en" ? "ja" : "en"}"]`).click();
   await page.keyboard.press("Escape");
   await expect(page.locator("html")).toHaveAttribute("lang", language === "en" ? "ja" : "en");
@@ -95,7 +95,7 @@ test("when the feeds cannot be reached the bundled offline set is shown, and the
   await expect(page.locator("#random-facts .record")).toHaveCount(10);
   await expect(page.locator("#feed-note")).toContainText("bundled offline set");
   await expect(page.locator("#feed-note")).toContainText(String(latest.offlineRecords));
-  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator("kazoku-language-picker .opener").click();
   await page.locator('kazoku-language-picker button[data-v="ja"]').click();
   await page.keyboard.press("Escape");
   await expect(page.locator("#feed-note")).toContainText("オフライン版");

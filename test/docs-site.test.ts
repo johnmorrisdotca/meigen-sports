@@ -11,7 +11,7 @@ const sha = (path: string) => createHash("sha256").update(readFileSync(path)).di
 const pkg = JSON.parse(read("package.json")) as { description: string; scripts: Record<string, string>; devDependencies?: Record<string, string>; dependencies?: Record<string, string> };
 
 test("the browser test matches the recorded file, byte for byte", () => {
-  assert.equal(sha("e2e/docs-site.demo.mjs"), "b101ed523d43416beae7193f0e00fc99fed1e9be63e4b4cfb0b1cb81ae02aff6");
+  assert.equal(sha("e2e/docs-site.demo.mjs"), "ee2405f2e4350420491151e77d54e1a2613966e269fa14d304a176c49ca8d350");
 });
 
 test("they are wired in: the scripts, the dev dependencies, the Pages step and the ignored examples folder", () => {
