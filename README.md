@@ -376,6 +376,8 @@ The package keeps TypeScript code, bundled data and original source material apa
 
 TypeScriptのコード、同梱データ、元の資料は分けて置きます。利用者は同梱データか、GitHub Pagesのバージョン付きの静的ファイルを使います。保存と確認の手順は[データの作り方](./docs/data-pipeline.ja.md)にあります。
 
+<a name="the-name"></a>
+
 ## The name / 名前
 
 *Meigen* (名言, めいげん) means a saying or quotation. Meigen Sports pairs historical sports quotations with dated events in sports history.
