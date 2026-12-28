@@ -68,8 +68,10 @@ test.describe("a reader who has not asked for less motion", () => {
     await expect(page.locator("#today-facts .record")).toHaveCount(3);
     await expect(page.locator('[data-testid="today-play"]')).toHaveAttribute("aria-pressed", "true");
     const seen = new Set<number>();
+    await page.locator("#tab-lookup").click();
     await page.locator("#sport").selectOption("boxing");
     await page.locator("#date").fill("2024-02-29"); await page.locator("#date").dispatchEvent("change");
+    await page.locator("#tab-browse").click();
     await expect.poll(async () => { seen.add(await current(page)); return seen.size; }, { timeout: 8000 }).toBe(3);
     await page.locator("kazoku-language-picker .opener").click();
     await page.locator('kazoku-language-picker button[data-v="ja"]').click();

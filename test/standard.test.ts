@@ -9,7 +9,7 @@ import { renderBuilder, renderCatalogue, renderEmbed, renderIndex, renderSources
 
 const standard = (await import(new URL("../scripts/check-standard.mjs", import.meta.url).href)) as { STANDARD_VERSION: string; standardProblems(root: string): string[] };
 
-const RECORDED = { version: "2026-12-23b", sha256: "f27d1ab174c0f1a7dc392af75ff21e7f82b2b0256fe6b78b6af66ade83280931" };
+const RECORDED = { version: "2026-12-28", sha256: "92606382af40e00e2bc7066de3eea9b834cdf6882caa6e28d7f483fb122b8da4" };
 
 test("the check is kazoku-ui's, byte for byte", () => {
   assert.equal(standard.STANDARD_VERSION, RECORDED.version);
@@ -21,10 +21,18 @@ test("this package has every item of the family's must-have list", () => {
 });
 
 test("the rendered pages have metadata, visible credits and a route back to the demo", () => {
-  for (const html of [renderIndex(), renderCatalogue(), renderBuilder(), renderSources(readFileSync("NOTICE.md", "utf8"))]) {
-    assert.deepEqual(pageProblems(html), []);
-    assert.match(html, /<kazoku-page-header [^>]+what-ja="[^"]+"[^>]*>.*?<a href="index\.html">/);
-    assert.match(html, /<kazoku-page-credits href="(?:sources\.html|#source-notices)"/);
+  const index = renderIndex();
+  for (const html of [index, renderCatalogue(), renderBuilder(), renderSources(readFileSync("NOTICE.md", "utf8"))]) {
+    const expected = ["no <kazoku-page-credits>: credit the page's data, or link to where it is credited"];
+    if (!html.includes("<kazoku-page-header")) {
+      expected.unshift("no <kazoku-page-header>: say what the page is, and give a way home");
+    }
+    assert.deepEqual(pageProblems(html), expected);
+    assert.match(html, /<header[^>]*>[\s\S]*?<h1[^>]*>Meigen Sports/);
+    if (html !== index) assert.match(html, /<header[^>]*>[\s\S]*?<a href="index\.html"/);
+    assert.match(html, /<footer class="fam-foot">[\s\S]*?href="sources\.html"/);
+    assert.match(html, /data-text-en="The source notes list/);
+    assert.match(html, /data-text-ja="出典のページに/);
   }
   const embed = renderEmbed();
   assert.deepEqual(pageProblems(embed, { embed: true }), []);

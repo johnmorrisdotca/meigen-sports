@@ -52,6 +52,8 @@ test("on the day itself a disputed death does not say today, because Wikidata al
   await page.goto("/?lang=en");
   await page.locator("#date").fill("2024-01-20");
   await page.locator("#date").dispatchEvent("change");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="people"]').click();
   const people = page.locator("#people-facts .record");
   await expect(people.first()).toBeVisible();
   const row = people.filter({ hasText: "Johnny Weissmuller" });

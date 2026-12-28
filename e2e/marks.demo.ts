@@ -13,6 +13,7 @@ test("the switches are in the first screen and off at first; the address turns e
   await page.clock.setFixedTime(new Date(2026, 10, 3, 12, 0, 0));
   await page.goto(`/?lang=en&${GRETZKY}`);
   await expect(page.locator("#today-facts .record")).toHaveCount(3);
+  await page.locator('[data-collection="today"]').click();
   expect(await inView(page, '[data-testid="today-options"]')).toBe(true);
   await expect(page.locator("#opt-flags")).not.toBeChecked();
   await expect(page.locator("#opt-trophies")).not.toBeChecked();

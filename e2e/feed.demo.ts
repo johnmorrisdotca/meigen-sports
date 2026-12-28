@@ -31,12 +31,17 @@ for (const language of ["en", "ja"]) {
   expect(fetched.length - menus.length).toBeLessThanOrEqual(8);
   // The day's people are one more request, and they are of many sports.
   expect(fetched.filter((url) => /\/facts\/people\/\d\d-\d\d\.json$/.test(url)).length).toBe(1);
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="people"]').click();
   await expect(page.locator("#people-facts .record").first()).toBeVisible();
   expect(await page.locator("#people-facts .record").count()).toBeGreaterThanOrEqual(10);
   // And the day's events are one more, of many sports too.
   expect(fetched.filter((url) => /\/facts\/events\/\d\d-\d\d\.json$/.test(url)).length).toBe(1);
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="events"]').click();
   await expect(page.locator("#events-facts .record").first()).toBeVisible();
   expect(await page.locator("#events-facts .record").count()).toBeGreaterThanOrEqual(8);
+  await page.locator('[data-collection="random"]').click();
   const before = await page.locator("#random-facts").innerText();
   let changed = false;
   for (let i = 0; i < 5 && !changed; i++) {
@@ -45,6 +50,7 @@ for (const language of ["en", "ja"]) {
     changed = (await page.locator("#random-facts").innerText()) !== before;
   }
   expect(changed).toBe(true);
+  await page.locator("#tab-lookup").click();
   await expect(page.locator("#quote blockquote")).toBeVisible();
   await page.locator("#mode").selectOption("bundled");
   await expect(page.locator("#history .record").first()).toBeVisible();
@@ -70,6 +76,8 @@ test("a club's feed and a person's facts are fetched for their own view only", a
   page.on("request", (request) => requests.push(request.url()));
   await page.goto("/?lang=en");
   await expect(page.locator("#today-facts .record")).toHaveCount(3);
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
   await page.locator(".fav-panel").scrollIntoViewIfNeeded();
   await expect.poll(() => page.locator("#fav-country option").count()).toBeGreaterThan(100);
   await page.locator("#fav-team").pressSequentially("oilers");
@@ -119,15 +127,20 @@ for (const language of ["en", "ja"] as const) {
     await page.goto(`/?lang=${language}`);
     await expect(page.locator("#random-facts .record")).toHaveCount(10);
     await expect(page.locator("#today-facts .record")).toHaveCount(3);
+    await page.locator("#tab-browse").click();
+    await page.locator('[data-collection="random"]').click();
     for (let n = 0; n < 4; n += 1) {
       await expectDated(page, "#random-facts", language);
       await page.locator("#random-reload").click();
       await expect(page.locator("#random-facts .record")).toHaveCount(10);
     }
+    await page.locator('[data-collection="fav"]').click();
     await page.locator("#fav-find").click();
     await expect(page.locator("#fav-facts .record").first()).toBeVisible();
     await expectDated(page, "#fav-facts", language);
-    await expect(page.locator("#showcase-facts .record").first()).toBeVisible();
+    await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="showcase"]').click();
+  await expect(page.locator("#showcase-facts .record").first()).toBeVisible();
     await expectDated(page, "#showcase-facts", language);
     // Today's card is about today, so its facts may say "today", "N years ago today" or "on this day"; none prints a placeholder or a bare "null".
     for (const text of await page.locator("#today-facts .record > p:first-child").allInnerTexts()) {
@@ -141,6 +154,8 @@ test("with the feeds unreachable the offline set is worded the same way: full da
   await page.goto("/?lang=en");
   await expect(page.locator("#random-facts .record")).toHaveCount(10);
   await expect(page.locator("#feed-note")).toContainText("bundled offline set");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="random"]').click();
   await expectDated(page, "#random-facts", "en");
 });
 test("manifest and source notices are public files; unknown paths stay 404", async ({ request }) => {

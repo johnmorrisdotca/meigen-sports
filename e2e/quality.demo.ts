@@ -6,7 +6,7 @@ test.use({ timezoneId: "UTC", colorScheme: "light" });
 const views = [
   {
     name: "Today",
-    url: "/?lang=en&scheme=light&fact=0",
+    url: "/?lang=en&scheme=light&fact=0#browse",
     ready: "#today-facts .record[data-current]",
     screenshot: ".today-card",
     file: "today.png",

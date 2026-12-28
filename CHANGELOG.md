@@ -4,6 +4,10 @@ Changes to the package are recorded here. Dates use ISO 8601.
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-28
+
+- The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1.
+
 ## [1.2.0] - 2026-12-22
 
 - Search quotations and sports history by kind in English, Japanese and French, with tag IDs and counts in the feeds.

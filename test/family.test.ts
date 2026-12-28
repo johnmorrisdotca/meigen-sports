@@ -22,7 +22,7 @@ test("it lists this package and each family entry has a Japanese name and a pitc
 test("this package is on npm: the header has its npm pill and the footer does not say otherwise", () => {
   assert.ok(!template.FAMILY_NOT_ON_NPM.includes(id));
   assert.ok(template.familyHeader({ id }).includes(`https://www.npmjs.com/package/@johnmorrisdotca/${id}`));
-  assert.ok(!template.familyFooter({ id }).includes("Not on npm yet"));
+  assert.ok(!template.familyFooter({ id, creditsHref: "sources.html" }).includes("Not on npm yet"));
 });
 
 test("the demo page is made with the family's header and footer", () => {

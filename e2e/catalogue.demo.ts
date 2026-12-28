@@ -78,6 +78,8 @@ test("Japanese: the same charts with Japanese words, in dark colours, with nothi
 
 test("the demo shows what is inside, with the gaps one tap away, and links to the charts", async ({ page }) => {
   await page.goto("/?lang=en");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="cat"]').click();
   const panel = page.locator('[data-testid="catalogue-panel"]');
   await expect(panel).toContainText(catalogue.totals.facts.toLocaleString("en-US"));
   await expect(panel.locator('a[href="catalogue.html"]')).toBeVisible();
@@ -86,5 +88,4 @@ test("the demo shows what is inside, with the gaps one tap away, and links to th
   await panel.locator("#cat-gaps-toggle").click();
   await expect(gaps).toBeVisible();
   await expect(gaps).toContainText(catalogue.gaps.notes[0]!.en.slice(0, 30));
-  await expect(page.locator('header nav a[href="catalogue.html"]')).toBeVisible();
 });

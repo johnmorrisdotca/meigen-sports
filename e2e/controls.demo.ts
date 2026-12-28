@@ -77,7 +77,7 @@ test("the header's language picker and theme switch answer, and keep their choic
   await page.locator("kazoku-language-picker .opener").click();
   await page.locator('kazoku-language-picker [data-v="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
-  await expect(page.locator("kazoku-page-header")).toContainText("スポーツの引用と過去の今日の出来事");
+  await expect(page.locator("header .intro")).toContainText("出典を確認したスポーツの引用と、過去の今日の出来事。");
   await expect(page.locator("#unreviewed")).toBeVisible();
   await expect(page).toHaveURL(/lang=ja/);
   await menu.click();
