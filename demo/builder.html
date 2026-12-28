@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <!--frame:head-->
+  <link rel="stylesheet" href="family.css" />
   <link rel="stylesheet" href="styles.css" />
   <style>
     :root { color-scheme: light dark; --bg: #f6f4ee; --ink: #1b2a24; --muted: #4a5a53; --card: #fff; --line: #b9b3a3; --accent: #2f5d4a; --tab: #1b2a24; --tab-ink: #fff; }
@@ -14,7 +15,7 @@
     h1 { font-size: 1.6rem; margin: 0 0 4px; }
     p { margin: 0 0 10px; max-width: 70ch; }
     .lede, .note { color: var(--muted); }
-    a { color: var(--accent); }
+    main > p a, .layout a { color: var(--accent); }
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     .layout { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
     @media (min-width: 900px) { .layout { grid-template-columns: 320px minmax(0, 1fr); align-items: start; } .controls { position: sticky; top: 8px; } }
@@ -22,8 +23,6 @@
     .row { margin: 0 0 8px; }
     .row b { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 3px; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chips button { font: inherit; font-size: .88rem; font-weight: 700; min-height: 48px; padding: 0 12px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
-    .chips button[aria-pressed="true"] { border-color: var(--tab); background: var(--tab); color: var(--tab-ink); }
     .fields { display: flex; gap: 8px; }
     .fields label { display: grid; gap: 2px; font-size: .8rem; color: var(--muted); flex: 1; }
     .fields input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; min-height: 48px; width: 100%; }
@@ -37,7 +36,7 @@
   <main>
     <!--frame:header-->
     <p><a href="./" data-copy="demo">← The demo</a></p>
-    <h1 data-copy="heading">Build a card, copy the code</h1>
+    <h2 data-copy="heading">Build a card, copy the code</h2>
     <p class="lede" data-copy="lede"></p>
     <div class="layout">
       <div class="controls" id="controls" data-testid="controls"></div>
@@ -49,7 +48,7 @@
     </div>
     <!--frame:credits-->
   </main>
-  <script type="module" src="kazoku-parts.js"></script>
+  <!--family:script-->
   <script type="module" src="builder.js"></script>
 </body>
 </html>

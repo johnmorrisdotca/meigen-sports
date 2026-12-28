@@ -1,4 +1,9 @@
 {
+  "credits": {
+    "en": "The source notes list each quotation, event and licence.",
+    "ja": "出典のページに、引用、出来事、ライセンスをまとめています。",
+    "href": "https://johnmorrisdotca.github.io/meigen-sports/sources.html"
+  },
   "job": "Sports quotations and on-this-day history for JavaScript",
   "pitch": {
     "en": "Source-verified sports quotations and on-this-day history: facts for every day of the year, calendar pages in eighteen looks, and four ways to lay a day out.",

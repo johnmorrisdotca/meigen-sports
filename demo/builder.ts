@@ -126,6 +126,7 @@ const rows = CHOICES.map((choice) => {
   for (const value of choice.values) {
     const button = document.createElement("button");
     button.type = "button";
+    button.className = "fam-chip";
     button.dataset["value"] = value;
     button.addEventListener("click", () => { (state as unknown as Record<string, string>)[choice.key] = value; draw(); });
     chips.append(button);

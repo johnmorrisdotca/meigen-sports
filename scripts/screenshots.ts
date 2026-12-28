@@ -61,6 +61,8 @@ try {
   {
    const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2, reducedMotion: "reduce" });
    await page.goto(`http://127.0.0.1:${port}/?lang=en&flags=1&sport=wheelchair-tennis`);
+   await page.locator("#tab-browse").click();
+   await page.locator('[data-collection="fav"]').click();
    await page.locator("#fav-facts .record").first().waitFor();
    await page.waitForLoadState("networkidle");
    const box = (await page.locator("#fav-facts").first().boundingBox())!;

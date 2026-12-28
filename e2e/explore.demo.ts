@@ -32,8 +32,11 @@ for (const scheme of ["light", "dark"] as const) {
       await page.emulateMedia({ colorScheme: scheme });
       await page.goto(`/?lang=en&cloth=${cloth}`);
       await expect(page.locator("#today-facts .record")).toHaveCount(3);
-      await page.locator("details.feed-filters summary").click();
-      const all = await contrastOf(page, CONTROLS);
+      await expect(page.locator(".feed-filters")).toBeVisible();
+      const filters = await contrastOf(page, CONTROLS);
+      await page.locator("#tab-browse").click();
+      await page.locator('[data-collection="fav"]').click();
+      const all = [...filters, ...await contrastOf(page, CONTROLS)];
       expect(all.length).toBeGreaterThan(20);
       for (const row of all) expect(row.ratio, `${row.selector}: ${row.color} on ${row.background}`).toBeGreaterThanOrEqual(4.5);
       // And never the near-black fill the favourites had on the light theme: a light theme's controls are light.
@@ -62,6 +65,7 @@ test("the year of the fact on the card is beside the day, and the sentence says 
 test("the card's words are never clipped on the right, at any width", async ({ page, isMobile }) => {
   test.skip(isMobile === true, "the phone's width is its own width: the desk sizes are the ones that can clip");
   await page.goto("/?lang=en");
+  await page.locator("#tab-browse").click();
   await expect(page.locator("#today-facts .record")).toHaveCount(3);
   for (const width of [900, 1100, 1280, 1600, 1920]) {
     await page.setViewportSize({ width, height: 900 });
@@ -89,6 +93,8 @@ test("a country, a decade and a day filter the favourites, and every choice is i
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/?lang=en");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
   await page.locator(".fav-panel").scrollIntoViewIfNeeded();
   await expect.poll(() => page.locator("#fav-country option").count()).toBeGreaterThan(100);
   await page.locator("#fav-country").selectOption("RO");
@@ -101,7 +107,10 @@ test("a country, a decade and a day filter the favourites, and every choice is i
   await expect(page.locator("#fav-facts .record [data-testid=fact-tags]").first()).toContainText("decade:1990s");
   for (const tags of await page.locator("#fav-facts .record [data-testid=fact-tags]").allTextContents()) { expect(tags).toContain("decade:1990s"); expect(tags).toContain("country:RO"); }
   // The calendar for one country: the date above, and "only that day".
+  await page.locator("#tab-lookup").click();
   await page.locator("#date").fill("2024-03-04"); await page.locator("#date").dispatchEvent("change");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
   await page.locator("#fav-decade").selectOption("");
   await page.locator("#fav-day").check();
   await expect(page).toHaveURL(/day=1/);
@@ -120,6 +129,8 @@ test("a country, a decade and a day filter the favourites, and every choice is i
 
 test("favourites search accepts a Japanese kind phrase and restores it from the address", async ({ page }) => {
   await page.goto("/?lang=en");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
   const search = page.getByRole("combobox", { name: "Search by kind" });
   await search.fill("引退");
   await page.locator("#fav-find").click();
@@ -134,7 +145,9 @@ test("favourites search accepts a Japanese kind phrase and restores it from the 
 test("the league menu names every league in full, in English and in Japanese, never a bare code", async ({ page }) => {
   for (const lang of ["en", "ja"]) {
     await page.goto(`/?lang=${lang}`);
-    await page.locator(".fav-panel").scrollIntoViewIfNeeded();
+    await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
+  await page.locator(".fav-panel").scrollIntoViewIfNeeded();
     await expect.poll(() => page.locator("#fav-league option").count()).toBeGreaterThan(10);
     const labels = (await page.locator("#fav-league option").allTextContents()).map((text) => text.replace(/ \([\d,]+\)$/, ""));
     for (const name of ["National Association", "American Association", "Union Association", "Players' League", "Federal League", "World Cup", "NHL"]) expect(labels, lang).toContain(name);
@@ -144,6 +157,8 @@ test("the league menu names every league in full, in English and in Japanese, ne
 
 test("a person and a club are picked by name, and the address keeps them", async ({ page }) => {
   await page.goto("/?lang=en");
+  await page.locator("#tab-browse").click();
+  await page.locator('[data-collection="fav"]').click();
   await page.locator(".fav-panel").scrollIntoViewIfNeeded();
   await expect.poll(() => page.locator("#fav-country option").count()).toBeGreaterThan(100);
   const person = page.locator("#fav-person");

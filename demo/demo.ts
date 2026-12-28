@@ -1,3 +1,4 @@
+import { startCollections } from "./collections.ts";
 import { createAddressState } from "@johnmorrisdotca/kazoku-ui/address-state";
 import { CALENDAR_THEME_LABELS, CALENDAR_THEMES, calendarIcon, calendarThemeOf, calendarWeekend, dateNote, displayKind, displayLayoutOf, displayMarkup, DISPLAY_LAYOUTS, factsFor, PICK_MODES, pickFacts, quoteForDate, rankFeed, renderRun, tagsOf, wikipediaUrl } from "../src/index.ts";
 import { quotes } from "../src/data/quotes.ts";
@@ -214,7 +215,7 @@ function drawIconGallery() {
   iconGallery.replaceChildren(...CALENDAR_THEMES.map((theme) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.className = "icon-swatch";
+    button.className = "icon-swatch fam-chip";
     button.dataset.testid = `icon-${theme}`;
     button.dataset.theme = theme;
     if (theme === active) button.setAttribute("aria-current", "true");
@@ -293,7 +294,7 @@ function showToday() {
   leafYear.textContent = records[todayIndex]?.dataset.year ?? "";
   drawLeaf();
   todayDots.replaceChildren(...records.map((_, at) => {
-    const dot = document.createElement("button"); dot.type = "button"; dot.dataset.testid = `today-dot-${at}`;
+    const dot = document.createElement("button"); dot.type = "button"; dot.className = "fam-button"; dot.dataset.testid = `today-dot-${at}`;
     dot.setAttribute("aria-label", familyLang.word("todayDot").replace("{n}", String(at + 1)));
     if (at === todayIndex) dot.setAttribute("aria-current", "true");
     dot.addEventListener("click", () => { todayIndex = at; todayPlaying = false; todayHover = false; showToday(); todayAddress(); });
@@ -465,6 +466,8 @@ const explore = startExplore({
 });
 document.querySelector("#random-reload")!.addEventListener("click", () => { void renderRandom(); });
 window.addEventListener("meigen-language", () => { void render(); void renderRandom(); void renderShowcase(); explore.refreshMenus(); });
+startCollections((key) => familyLang.word(key), addressed);
+
 void OFFLINE_BUILD;
 void render();
 void renderRandom();
